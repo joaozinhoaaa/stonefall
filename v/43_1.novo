@@ -1,0 +1,96 @@
+shader_type spatial;
+
+// Rocha da mina, projetada nos tres eixos, com chao de terra batida.
+// COLOR: r = sombra dos cantos, g = luz do dia (1 na boca), b = altura.
+#include "nature.gdshaderinc"
+
+uniform sampler2D rock_c : source_color, filter_linear_mipmap_anisotropic, repeat_enable;
+uniform sampler2D rock_n : hint_normal, filter_linear_mipmap_anisotropic, repeat_enable;
+uniform sampler2D dirt_c : source_color, filter_linear_mipmap_anisotropic, repeat_enable;
+uniform sampler2D dirt_n : hint_normal, filter_linear_mipmap_anisotropic, repeat_enable;
+uniform vec3 mood = vec3(1.0);
+uniform vec3 mineral = vec3(1.0, 0.7, 0.2);
+
+varying vec3 spot;
+varying vec3 facing;
+varying vec2 at; // no mundo: o chao da boca continua o desenho da ilha
+
+void vertex() {
+	spot = VERTEX;
+	facing = NORMAL;
+	at = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xz;
+}
+
+// Igual ao chao da ilha (terrain.gdshader).
+const mat2 TURN = mat2(vec2(0.79, 0.61), vec2(-0.61, 0.79));
+
+vec4 varied(sampler2D tex, vec2 uv, float pick) {
+	return mix(texture(tex, uv), texture(tex, TURN * uv * 0.63 + 0.37), pick);
+}
+
+vec3 unpack(vec4 texel) {
+	vec2 xy = texel.rg * 2.0 - 1.0;
+	return vec3(xy, sqrt(max(1.0 - dot(xy, xy), 0.0)));
+}
+
+void fragment() {
+	vec3 n = normalize(facing);
+	vec3 blend = pow(abs(n), vec3(5.0));
+	blend /= blend.x + blend.y + blend.z;
+	vec3 p = spot * 0.34;
+	vec2 ux = p.zy * vec2(1.0, -1.0);
+	vec2 uy = p.xz;
+	vec2 uz = p.xy * vec2(1.0, -1.0) + 0.37;
+	vec4 rock = texture(rock_c, ux) * blend.x + texture(rock_c, uy) * blend.y + texture(rock_c, uz) * blend.z;
+	// Normais dos tres lados, somadas a normal da malha.
+	vec3 nx = unpack(texture(rock_n, ux));
+	vec3 ny = unpack(texture(rock_n, uy));
+	vec3 nz = unpack(texture(rock_n, uz));
+	vec3 bump = vec3(0.0, nx.y, nx.x) * blend.x + vec3(ny.x, 0.0, -ny.y) * blend.y + vec3(nz.x, nz.y, 0.0) * blend.z;
+
+	float wide = n_noise(spot.xz * 0.5 + spot.y * 0.8);
+	float grey = dot(rock.rgb, vec3(0.36, 0.40, 0.24));
+	float day = COLOR.g;
+	vec3 color = mix(rock.rgb, vec3(grey), 0.55) * mix(mood, vec3(1.0), day) * mix(0.72, 1.12, wide);
+	float rough = mix(0.62, 0.92, smoothstep(0.35, 0.6, wide));
+
+	// Manchas umidas que escorrem pela parede.
+	float damp = smoothstep(0.55, 0.8, n_noise(vec2(spot.x + spot.z, spot.y * 0.22) * 1.1)) * (1.0 - day);
+	color *= mix(1.0, 0.62, damp);
+	rough = mix(rough, 0.30, damp);
+
+	// Pintinhas do minerio desta mina.
+	vec2 grain = (blend.x > 0.5 ? spot.zy : (blend.y > 0.5 ? spot.xz : spot.xy)) * 38.0;
+	vec2 cell = floor(grain);
+	float speck = step(0.95, n_hash(cell)) * smoothstep(0.55, 0.8, n_noise(spot.xy * 0.9 + spot.z * 0.7)) * (1.0 - day);
+	// Cada lasca tem tamanho, giro e borda proprios.
+	float turn = n_hash(cell + 7.3) * 6.283;
+	vec2 chip = mat2(vec2(cos(turn), sin(turn)), vec2(-sin(turn), cos(turn))) * (fract(grain) - 0.5);
+	chip.x *= 1.0 + 2.2 * n_hash(cell + 3.1);
+	float edge = length(chip) + (n_noise(grain * 5.0) - 0.5) * 0.30;
+	float reach = mix(0.10, 0.34, n_hash(cell + 5.7));
+	speck *= smoothstep(reach, reach - 0.08, edge) * mix(0.35, 1.0, n_noise(grain * 9.0));
+	color = mix(color, mineral * 0.8, speck);
+
+	// Chao pisado.
+	float ground = smoothstep(0.72, 0.90, n.y + (grey - 0.2) * 0.4) * smoothstep(0.16, 0.05, COLOR.b);
+	float pick = smoothstep(0.35, 0.65, n_noise(at * 0.55 + 40.0));
+	float broad = n_noise(at * 0.35);
+	float open = smoothstep(-3.5, -0.6, spot.z);
+	ground = max(ground, open * smoothstep(0.75, 0.88, n.y) * smoothstep(0.16, 0.05, COLOR.b));
+	vec4 dirt = varied(dirt_c, at * 0.45, pick);
+	vec3 soil = dirt.rgb * mix(vec3(0.40, 0.52, 0.60), vec3(0.47, 0.52, 0.55), day) * mix(mix(mood, vec3(1.0), 0.4) * 0.8, vec3(1.0), day);
+	color = mix(color, soil * mix(mix(0.8, 1.08, wide), mix(0.82, 1.05, broad), open), ground);
+	vec3 soft = unpack(varied(dirt_n, at * 0.45, pick));
+	bump = mix(bump, transpose(mat3(MODEL_MATRIX)) * vec3(soft.x, 0.0, -soft.y), ground);
+	float corner = mix(COLOR.r, 1.0, open * ground);
+	rough = mix(rough, 0.95, ground);
+
+	ALBEDO = color * mix(0.55, 1.0, corner);
+	AO = corner;
+	AO_LIGHT_AFFECT = 0.25;
+	NORMAL = normalize((VIEW_MATRIX * MODEL_MATRIX * vec4(normalize(n + bump * 1.1), 0.0)).xyz);
+	ROUGHNESS = mix(rough, 0.25, speck);
+	SPECULAR = mix(mix(0.35, 0.25, open * ground), 0.8, speck);
+	EMISSION = mineral * speck * 0.10;
+}
