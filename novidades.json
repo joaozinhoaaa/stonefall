@@ -1,5 +1,17 @@
 [
 	{
+		"build": 78,
+		"items": [
+			"A primeira mina agora é de bronze. O ouro foi para o terreno do oeste.",
+			"Minérios novos nos terrenos: jade, topázio, safira, tanzanita, alexandrita e o raro diamante negro.",
+			"O enxofre virou fósforo, a pedra vermelha que pega fogo. A receita da pólvora é a mesma.",
+			"Ninguém perde nada: robôs, trilhos, carrinhos e o que estava guardado continuam com você.",
+			"Imagens novas dos itens na mochila, nas lojas e no baú.",
+			"Corrigido: o robô às vezes travava ao lado do carrinho, com o cesto cheio."
+		],
+		"title": "12 minas, 12 minérios"
+	},
+	{
 		"build": 77,
 		"items": [
 			"Os robôs não passam mais por dentro do carrinho: dão a volta nele e saem da frente quando ele vem.",
@@ -131,24 +143,5 @@
 			"Robôs não caem mais quando você morre."
 		],
 		"title": "Guardas de cara nova"
-	},
-	{
-		"build": 63,
-		"items": [
-			"A vida agora só se recupera na sua própria ilha: depois de 5 minutos sem levar dano, ou logo depois de usar uma bandana. A sua cama e a sua lareira acesa curam na hora.",
-			"Na ilha dos outros, só a bandana cura.",
-			"A batida agora soa como o que você acertou: ferro nos robôs, madeira, terra ou pedra.",
-			"A mochila cheia cabe inteira na tela.",
-			"No servidor, a sua ilha agora fica guardada lá, e não só no seu PC.",
-			"Em Configurações > Jogo dá para copiar o código da sua ilha e abrir ela em outro computador. Não mostre esse código a ninguém.",
-			"As janelas da casa abrem para cima: chegue perto e aperte E. Dá para atirar pelo vão, mas a folha e o vidro param a bala.",
-			"Robô organizador: busca o que enche os baús das minas e guarda arrumado na sua casa. Compre com o gerente dos guardas.",
-			"Mesa de craft de cara nova: mais espaço, categorias maiores e tudo que falta bem visível.",
-			"Os robôs mineradores agora despejam o minério no baú e no carrinho com as mãos, sem entrar neles.",
-			"A bancada da mina ganhou abas: Robôs e Carrinho.",
-			"Segundo carrinho engatado no primeiro: leva o dobro por viagem.",
-			"Carrinho mais rápido, em três níveis."
-		],
-		"title": "Carrinhos e ilha guardada"
 	}
 ]
