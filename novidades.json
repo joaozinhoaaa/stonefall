@@ -1,5 +1,12 @@
 [
 	{
+		"build": 74,
+		"items": [
+			"As caixas na frente da fábrica não ficam mais voando."
+		],
+		"title": "Caixas no lugar"
+	},
+	{
 		"build": 73,
 		"items": [
 			"Botão direito numa pilha da mochila: escolha quantos separar ou jogar fora.",
@@ -154,13 +161,5 @@
 			"O que for roubado nesse tempo é descontado quando o dono volta."
 		],
 		"title": "Ilha aberta no servidor"
-	},
-	{
-		"build": 59,
-		"items": [
-			"Se o dono sair da sala com um invasor na ilha, os guardas continuam lutando.",
-			"Guarda quebrado enquanto o dono estava fora aparece quebrado quando ele volta."
-		],
-		"title": "Guardas não desistem"
 	}
 ]
