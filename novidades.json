@@ -1,5 +1,13 @@
 [
 	{
+		"build": 82,
+		"items": [
+			"Agora cabem 8 pessoas em cada servidor.",
+			"\"Jogar agora\" não pisca mais a tela quando não há servidor no ar."
+		],
+		"title": "Salas para 8"
+	},
+	{
 		"build": 81,
 		"items": [
 			"O servidor do Stonefall está de mudança para uma máquina que fica ligada o dia inteiro."
@@ -135,16 +143,5 @@
 			"Quem já tinha a linha de diamante completa ganhou os trilhos novos de graça."
 		],
 		"title": "A ilha cresce para onde você quiser"
-	},
-	{
-		"build": 67,
-		"items": [
-			"Uma ilha no mar com minérios que só existem lá: ametista e opala de fogo.",
-			"Chegue de barco e escolha entrar sozinho ou com o seu grupo. A ilha é a mesma para todas as salas.",
-			"Lá todo mundo pode atacar todo mundo. Quem morre perde a mochila inteira, e a picareta volta a ser a primeira.",
-			"Cada pedra de lá demora 10 minutos para voltar e dá um minério por vez.",
-			"A ilha abre assim que os servidores dela estiverem ligados."
-		],
-		"title": "A ilha especial"
 	}
 ]
