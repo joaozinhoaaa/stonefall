@@ -1,5 +1,16 @@
 [
 	{
+		"build": 87,
+		"items": [
+			"Ilha especial cercada por boias: entre e saia pelos 4 portões no mar. Em PVP ninguém foge, espere a briga acabar.",
+			"Ilha especial em grupo: quem está perto vai todo mundo junto, ou ninguém vai. Se alguém do seu lado apertar N, o grupo fica; quem está longe não atrapalha.",
+			"O mar agora tem fim: atrás das ilhas a neblina fecha e o barco volta.",
+			"As janelas da fábrica agora abrem e fecham, e dá para pular por elas com Espaço: invasores também podem entrar por ali!",
+			"A placa do elevador agora é sólida, a tela de carregamento ficou mais limpa e o jogo tem ícone novo."
+		],
+		"title": "Boias, fim do mar e janelas da fábrica"
+	},
+	{
 		"build": 86,
 		"items": [
 			"O robô organizador agora entra na fábrica e põe a carga no baú que você escolher num mapa 3D; tenha até três, cada um com sua rota, nível e salário.",
@@ -159,16 +170,5 @@
 			"Nos baús também: botão direito escolhe quantos guardar ou pegar."
 		],
 		"title": "Divida suas pilhas"
-	},
-	{
-		"build": 72,
-		"items": [
-			"Um galpão novo no oeste da ilha. Libere a mina de enxofre para poder comprar.",
-			"Monte esteiras, baús e máquinas onde quiser. As máquinas fabricam sozinhas.",
-			"Amplie a fábrica para trás, para a esquerda e para a direita.",
-			"O robô organizador pode levar o minério direto para a fábrica.",
-			"Cuidado: invasores também roubam os baús da fábrica."
-		],
-		"title": "A fábrica chegou"
 	}
 ]
