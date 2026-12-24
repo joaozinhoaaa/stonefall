@@ -1,5 +1,12 @@
 [
 	{
+		"build": 81,
+		"items": [
+			"O servidor do Stonefall está de mudança para uma máquina que fica ligada o dia inteiro."
+		],
+		"title": "Servidor 24 horas"
+	},
+	{
 		"build": 80,
 		"items": [
 			"O ferreiro agora é um homem de verdade: forte, careca, de barba grisalha e avental de couro.",
@@ -139,13 +146,5 @@
 			"A ilha abre assim que os servidores dela estiverem ligados."
 		],
 		"title": "A ilha especial"
-	},
-	{
-		"build": 66,
-		"items": [
-			"A administração do jogo pode mandar um aviso para todo mundo: ele desce na placa de madeira, no alto da tela.",
-			"O servidor ganhou ferramentas contra trapaça e mau comportamento."
-		],
-		"title": "Avisos do servidor"
 	}
 ]
