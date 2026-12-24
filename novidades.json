@@ -1,5 +1,19 @@
 [
 	{
+		"build": 83,
+		"items": [
+			"Elevador na mina de jade: compre na bancada dela e desça direto ao salão do fundo, sozinho ou com amigos.",
+			"Ampliar a fábrica ficou como ampliar a ilha: veja ela de cima e escolha o lado no +.",
+			"Acabaram as quinas: com a ala de trás e uma do lado, o canto entre elas vem de graça. Quem já ampliou ganha na hora.",
+			"O cais de todas as ilhas agora fica de frente para o meio do mar, onde estão a ilha principal e a especial.",
+			"O carrinho saiu da loja: a bancada da mina já monta a linha inteira.",
+			"O baú e a porta de casa só abrem se você estiver virado para eles.",
+			"Sala aberta no próprio PC saiu do menu: ela usava outro save. As salas com código, com a sua ilha de sempre, vêm aí.",
+			"Um jogo aberto por computador: tentar abrir outro avisa e volta para o que já está aberto."
+		],
+		"title": "Elevador e fábrica vista de cima"
+	},
+	{
 		"build": 82,
 		"items": [
 			"Agora cabem 8 pessoas em cada servidor.",
@@ -133,15 +147,5 @@
 			"Saiu versão nova? Abra Esc, Novidades, e veja o que mudou antes mesmo de reiniciar o jogo."
 		],
 		"title": "Novidades antes de atualizar"
-	},
-	{
-		"build": 68,
-		"items": [
-			"Na hora de expandir, a câmera sobe e mostra a ilha de cima: escolha o + do lado que você quer.",
-			"Três terrenos novos: noroeste, sudoeste e sudeste, cada um com uma mina para liberar.",
-			"A mina de diamante ficou bem mais funda: 48 trilhos e uma ponte sobre o salão.",
-			"Quem já tinha a linha de diamante completa ganhou os trilhos novos de graça."
-		],
-		"title": "A ilha cresce para onde você quiser"
 	}
 ]
