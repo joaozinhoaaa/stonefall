@@ -1,5 +1,19 @@
 [
 	{
+		"build": 86,
+		"items": [
+			"O robô organizador agora entra na fábrica e põe a carga no baú que você escolher num mapa 3D; tenha até três, cada um com sua rota, nível e salário.",
+			"O gerente dos guardas virou o Organizador da ilha, com as abas Comprar e Gerenciar, e mostra por que cada robô parou.",
+			"Chegou o robô vendedor: com a mina de topázio liberada, ele busca os minérios que você escolher, vende na barraca e fica mais rápido a cada nível.",
+			"Nome, ícone e madeira dos menus com desenho novo.",
+			"Jogue só com os amigos: em Multiplayer, clique em Criar sala e passe o código. A sua ilha é a mesma de sempre, em qualquer sala.",
+			"Atualização comum não derruba mais ninguém: o servidor só reinicia quando todos saem. Só as importantes avisam e reiniciam.",
+			"Chegou perto da ilha especial? O seu grupo inteiro recebe o convite na tela: é só apertar Y para entrar junto, de onde estiver.",
+			"Placa de madeira nova no alto da tela com a ilha em que você está e as regras dela."
+		],
+		"title": "Organizador, vendedor e cara nova"
+	},
+	{
 		"build": 85,
 		"items": [
 			"Nova árvore de linha na sua ilha: libere, compre a tesoura na loja e colha o algodão, ou ponha até 2 robôs para colher por você.",
@@ -156,12 +170,5 @@
 			"Cuidado: invasores também roubam os baús da fábrica."
 		],
 		"title": "A fábrica chegou"
-	},
-	{
-		"build": 71,
-		"items": [
-			"O jogo apaga sozinho as versões antigas que baixou e guarda só a atual e a anterior."
-		],
-		"title": "Menos espaço no PC"
 	}
 ]
