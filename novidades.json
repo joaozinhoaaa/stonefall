@@ -1,5 +1,12 @@
 [
 	{
+		"build": 71,
+		"items": [
+			"O jogo apaga sozinho as versões antigas que baixou e guarda só a atual e a anterior."
+		],
+		"title": "Menos espaço no PC"
+	},
+	{
 		"build": 70,
 		"items": [
 			"Corrigido: o servidor podia ficar parado numa versão antiga."
@@ -155,19 +162,5 @@
 			"O jogo pergunta antes de você sair da sala ou fechar."
 		],
 		"title": "Robôs de guarda"
-	},
-	{
-		"build": 56,
-		"items": [
-			"Cada terreno comprado ganha uma mina: esmeralda no norte, ouro no oeste, enxofre no leste e rubi no sul.",
-			"Alarme na mesa de craft: entregue ao gerente e todo roubo naquela mina avisa você.",
-			"Desativador: coloque na bancada da mina de outra pessoa. O alarme dela desliga em 1 minuto e meio.",
-			"A loja e a bancada não vendem mais robô, carrinho ou trilho além do que cabe nas suas minas.",
-			"Iate com senha só liga para quem acertar a senha. O dono e o grupo dele não precisam digitar.",
-			"Quem invade a sua casa também pode roubar a mesa de craft.",
-			"Porta arrombada fica pelo menos 5 minutos aberta: só depois disso o dono consegue consertar.",
-			"Passos refeitos, mais pesados e naturais."
-		],
-		"title": "Minas novas e alarme"
 	}
 ]
