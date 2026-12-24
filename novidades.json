@@ -1,5 +1,16 @@
 [
 	{
+		"build": 80,
+		"items": [
+			"O ferreiro agora é um homem de verdade: forte, careca, de barba grisalha e avental de couro.",
+			"O vulcão da ilha especial tem lava escorrendo das fendas, com poças, fumaça e brasas.",
+			"A loja não vende mais trilho: a bancada de cada mina já monta a linha inteira. Os que você tem continuam valendo.",
+			"A loja de peças da fábrica cabe inteira na tela.",
+			"Cuidado: a lava queima quem encostar, e quem morre nela perde tudo da mochila."
+		],
+		"title": "Ferreiro de verdade e lava que queima"
+	},
+	{
 		"build": 79,
 		"items": [
 			"As minas entraram em ordem: bronze, ouro, esmeralda, jade e fósforo na ilha; da de topázio à de diamante negro, nas expansões.",
@@ -136,16 +147,5 @@
 			"O servidor ganhou ferramentas contra trapaça e mau comportamento."
 		],
 		"title": "Avisos do servidor"
-	},
-	{
-		"build": 65,
-		"items": [
-			"Um ferreiro abriu a oficina na subida do morro da mina de rubi, de frente para a mina de ouro.",
-			"É com ele que se conserta e melhora a picareta, que saiu da loja.",
-			"Melhorar agora pede dinheiro e minério. Vale o que está na mochila e nos baús da casa.",
-			"Quatro picaretas novas: titânio, obsidiana, imperial e meteorito.",
-			"Todas as picaretas ganharam cabos de verdade: madeira, couro, corda e aço."
-		],
-		"title": "O ferreiro chegou"
 	}
 ]
