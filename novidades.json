@@ -1,5 +1,17 @@
 [
 	{
+		"build": 75,
+		"items": [
+			"O barco agora encosta no cais da ilha especial. Acabou a barreira invisível.",
+			"Um portão mostra se a ilha está aberta. Aperte E para escolher como entrar.",
+			"Painel novo: solo ou dupla e grupo, com quem vai junto e o que você pode perder.",
+			"Caiu na água? Suba no cais com E.",
+			"Fora da mina não se ouve mais o barulho dos robôs lá embaixo.",
+			"Correndo e olhando para baixo, o pescoço não aparece mais."
+		],
+		"title": "Cais da ilha especial"
+	},
+	{
 		"build": 74,
 		"items": [
 			"As caixas na frente da fábrica não ficam mais voando."
@@ -153,13 +165,5 @@
 			"Barco novo vem sem gasolina: abasteça com um galão."
 		],
 		"title": "Inventário dos guardas"
-	},
-	{
-		"build": 60,
-		"items": [
-			"No servidor, a ilha de quem sai também continua aberta se houver alguém de fora do grupo por perto.",
-			"O que for roubado nesse tempo é descontado quando o dono volta."
-		],
-		"title": "Ilha aberta no servidor"
 	}
 ]
