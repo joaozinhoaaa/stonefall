@@ -1,5 +1,16 @@
 [
 	{
+		"build": 73,
+		"items": [
+			"Botão direito numa pilha da mochila: escolha quantos separar ou jogar fora.",
+			"Segure Shift e arraste para levar só a metade.",
+			"Solte uma pilha em cima de outra igual para juntar.",
+			"Arrastar para fora joga só aquela pilha, e não tudo.",
+			"Nos baús também: botão direito escolhe quantos guardar ou pegar."
+		],
+		"title": "Divida suas pilhas"
+	},
+	{
 		"build": 72,
 		"items": [
 			"Um galpão novo no oeste da ilha. Libere a mina de enxofre para poder comprar.",
@@ -151,16 +162,5 @@
 			"Guarda quebrado enquanto o dono estava fora aparece quebrado quando ele volta."
 		],
 		"title": "Guardas não desistem"
-	},
-	{
-		"build": 58,
-		"items": [
-			"Os barcos agora gastam gasolina. O galão se faz na mesa de craft, com enxofre e pólvora, ou se compra no cais.",
-			"Abasteça com o galão na mão, olhando para o bocal na popa. Sem gasolina, dá para remar.",
-			"O barco de madeira ganhou um bauzinho.",
-			"Dá para ficar em pé e pular no barco sem cair na água.",
-			"Um PC pode manter a sala aberta sem ninguém jogando nele."
-		],
-		"title": "Gasolina e servidor"
 	}
 ]
