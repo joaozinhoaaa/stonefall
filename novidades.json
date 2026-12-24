@@ -1,5 +1,20 @@
 [
 	{
+		"build": 84,
+		"items": [
+			"O guincho do elevador puxa e solta a corda de verdade, com motor, correia e fumaça. Todo mundo na ilha vê.",
+			"Não aparece mais água no poço do elevador, nem sol dentro das minas dos terrenos novos.",
+			"As madeiras do corredor do elevador, o robô organizador e os vigias agora têm corpo: não dá para atravessar.",
+			"Clique em um item da mochila e ele vai direto para a mão.",
+			"Na fábrica, vire qualquer peça com a bolinha do mouse ou a tecla de recarregar, e olhe para a máquina para ver o que tem dentro.",
+			"As peças da fábrica agora vão nas duas mãos.",
+			"Em Configurações, Som e voz, escolha qual microfone usar.",
+			"Ao expandir a ilha, a mina do terreno é surpresa.",
+			"O robô não trava mais ao ir empurrar o carrinho."
+		],
+		"title": "Elevador, fábrica e robôs"
+	},
+	{
 		"build": 83,
 		"items": [
 			"Elevador na mina de jade: compre na bancada dela e desça direto ao salão do fundo, sozinho ou com amigos.",
@@ -140,12 +155,5 @@
 			"Corrigido: o servidor podia ficar parado numa versão antiga."
 		],
 		"title": "Servidor sempre atualizado"
-	},
-	{
-		"build": 69,
-		"items": [
-			"Saiu versão nova? Abra Esc, Novidades, e veja o que mudou antes mesmo de reiniciar o jogo."
-		],
-		"title": "Novidades antes de atualizar"
 	}
 ]
