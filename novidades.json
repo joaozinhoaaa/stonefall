@@ -1,5 +1,15 @@
 [
 	{
+		"build": 88,
+		"items": [
+			"A árvore de linha mudou para a subida do morro da esmeralda, com cerca, porteira e uma bancada embaixo da placa.",
+			"Os robôs colhedores estão maiores, sobem de nível, encostam a tesoura na linha e vão para outro tufo quando você corta o deles.",
+			"Colher à mão agora dá XP, a tesoura ficou firme na mão e os galhos são sólidos.",
+			"As telas de comprar robôs da mina e da árvore estão novas."
+		],
+		"title": "Árvore de linha de cara nova"
+	},
+	{
 		"build": 87,
 		"items": [
 			"Ilha especial cercada por boias: entre e saia pelos 4 portões no mar. Em PVP ninguém foge, espere a briga acabar.",
@@ -159,16 +169,5 @@
 			"As caixas na frente da fábrica não ficam mais voando."
 		],
 		"title": "Caixas no lugar"
-	},
-	{
-		"build": 73,
-		"items": [
-			"Botão direito numa pilha da mochila: escolha quantos separar ou jogar fora.",
-			"Segure Shift e arraste para levar só a metade.",
-			"Solte uma pilha em cima de outra igual para juntar.",
-			"Arrastar para fora joga só aquela pilha, e não tudo.",
-			"Nos baús também: botão direito escolhe quantos guardar ou pegar."
-		],
-		"title": "Divida suas pilhas"
 	}
 ]
