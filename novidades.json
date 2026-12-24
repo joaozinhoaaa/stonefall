@@ -1,5 +1,13 @@
 [
 	{
+		"build": 77,
+		"items": [
+			"Os robôs não passam mais por dentro do carrinho: dão a volta nele e saem da frente quando ele vem.",
+			"Na mina de diamante, os robôs não atravessam mais a rampa nem os pés da ponte."
+		],
+		"title": "Robôs respeitam paredes e carrinho"
+	},
+	{
 		"build": 76,
 		"items": [
 			"Corrigido: quem jogava pela primeira vez não conseguia entrar no servidor.",
@@ -142,20 +150,5 @@
 			"Carrinho mais rápido, em três níveis."
 		],
 		"title": "Carrinhos e ilha guardada"
-	},
-	{
-		"build": 62,
-		"items": [
-			"A mochila agora tem peso: cada item pesa, e o limite é em quilos.",
-			"Cada espaço guarda uma pilha: 64 pedras, 32 ouros ou 16 diamantes, por exemplo.",
-			"Começa com uma fileira de espaços, e cada melhoria abre mais uma.",
-			"O mapa tem zoom: use a roda do mouse e arraste para andar por ele.",
-			"Os seus robôs de guarda aparecem no mapa, inclusive os quebrados e os desligados.",
-			"Quando sai versão nova com o jogo aberto, uma placa de madeira desce e avisa.",
-			"O jogo abre com a cor do mar, sem a tela verde escura.",
-			"Corrigido: a pedra que rachava e não quebrava nunca quando havia muitas quebradas na mina.",
-			"Quando um guarda atira, os outros largam a ronda e vêm correndo ajudar."
-		],
-		"title": "Mochila de verdade"
 	}
 ]
