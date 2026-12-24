@@ -1,12 +1,27 @@
 [
 	{
+		"build": 85,
+		"items": [
+			"Nova árvore de linha na sua ilha: libere, compre a tesoura na loja e colha o algodão, ou ponha até 2 robôs para colher por você.",
+			"A linha agora entra na bandana, no remédio de estamina e no colete.",
+			"Só o R vira as peças da fábrica: a bolinha do mouse voltou a trocar o item da mão.",
+			"Minas e terrenos agora seguem a ordem: para comprar o próximo, é preciso já ter liberado a mina anterior.",
+			"Ao entrar num servidor aparece sempre o nome dele, nunca o endereço.",
+			"O primeiro robô de cada mina continua barato; do segundo em diante, cada um custa bem mais.",
+			"Gerente dos Trabalhadores com duas abas: comprar robô e gerenciar, um robô de cada vez.",
+			"A dica de guardar no baú só aparece quando você tem o que guardar.",
+			"Chegar de barco ou nadando na ilha de um amigo ficou bem mais suave: a ilha já está completa quando você pisa no cais."
+		],
+		"title": "Árvore de linha e chegada nas ilhas"
+	},
+	{
 		"build": 84,
 		"items": [
 			"O guincho do elevador puxa e solta a corda de verdade, com motor, correia e fumaça. Todo mundo na ilha vê.",
 			"Não aparece mais água no poço do elevador, nem sol dentro das minas dos terrenos novos.",
 			"As madeiras do corredor do elevador, o robô organizador e os vigias agora têm corpo: não dá para atravessar.",
 			"Clique em um item da mochila e ele vai direto para a mão.",
-			"Na fábrica, vire qualquer peça com a bolinha do mouse ou a tecla de recarregar, e olhe para a máquina para ver o que tem dentro.",
+			"Na fábrica, olhe para qualquer peça e aperte R para virar, e olhe para a máquina para ver o que tem dentro.",
 			"As peças da fábrica agora vão nas duas mãos.",
 			"Em Configurações, Som e voz, escolha qual microfone usar.",
 			"Ao expandir a ilha, a mina do terreno é surpresa.",
@@ -148,12 +163,5 @@
 			"O jogo apaga sozinho as versões antigas que baixou e guarda só a atual e a anterior."
 		],
 		"title": "Menos espaço no PC"
-	},
-	{
-		"build": 70,
-		"items": [
-			"Corrigido: o servidor podia ficar parado numa versão antiga."
-		],
-		"title": "Servidor sempre atualizado"
 	}
 ]
