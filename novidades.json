@@ -1,5 +1,16 @@
 [
 	{
+		"build": 76,
+		"items": [
+			"Corrigido: quem jogava pela primeira vez não conseguia entrar no servidor.",
+			"As ilhas não passam mais da moldura do mapa quando você dá zoom.",
+			"O zoom ficou suave, e o mapa não se perde mais no mar vazio.",
+			"Quem está fora da parte que você vê vira uma seta na borda.",
+			"O telhado do ferreiro ficou firme: dá para subir e andar nele."
+		],
+		"title": "Entrada corrigida e mapa melhor"
+	},
+	{
 		"build": 75,
 		"items": [
 			"O barco agora encosta no cais da ilha especial. Acabou a barreira invisível.",
@@ -146,24 +157,5 @@
 			"Quando um guarda atira, os outros largam a ronda e vêm correndo ajudar."
 		],
 		"title": "Mochila de verdade"
-	},
-	{
-		"build": 61,
-		"items": [
-			"O guarda tem inventário: arraste a arma e o colete da sua mochila para ele, e de volta.",
-			"Colete novo na mesa de craft: o guarda leva metade do dano.",
-			"Dá para abrir o inventário de cada guarda pelo gerente, dentro de casa.",
-			"Os guardas agora se dividem e vigiam a ilha inteira, longe uns dos outros.",
-			"Os dois robôs que vêm com a ilha agora são só vigias. Para atirar, dê uma arma a eles.",
-			"Com o barco vazio, sentar em qualquer banco já pilota.",
-			"O baú do barco abre com ele andando.",
-			"Mochila com lugar fixo: arraste um item para trocar de lugar. O que chega vai para o próximo espaço vazio.",
-			"Barraca de venda de cara nova, em lista.",
-			"Balas de pistola e cartuchos saíram da loja: agora só na mesa de craft.",
-			"As mochilas maiores ficaram mais caras: $300, $2.500 e $15.000.",
-			"Dá para levantar com o barco andando. Se era você no motor, ele vai parando.",
-			"Barco novo vem sem gasolina: abasteça com um galão."
-		],
-		"title": "Inventário dos guardas"
 	}
 ]
