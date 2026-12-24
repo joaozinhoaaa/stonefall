@@ -1,5 +1,12 @@
 [
 	{
+		"build": 70,
+		"items": [
+			"Corrigido: o servidor podia ficar parado numa versão antiga."
+		],
+		"title": "Servidor sempre atualizado"
+	},
+	{
 		"build": 69,
 		"items": [
 			"Saiu versão nova? Abra Esc, Novidades, e veja o que mudou antes mesmo de reiniciar o jogo."
@@ -162,16 +169,5 @@
 			"Passos refeitos, mais pesados e naturais."
 		],
 		"title": "Minas novas e alarme"
-	},
-	{
-		"build": 55,
-		"items": [
-			"Ao comprar uma expansão, um drone mostra a sua ilha crescendo. Pule com a tecla de usar.",
-			"Levar tiro faz sangrar. Faça a bandana na mesa de craft para estancar.",
-			"Remédio de estamina: por 5 minutos o seu máximo vai a 150.",
-			"“Bala de pistola” com o nome certo na loja, na mesa e na mochila.",
-			"A vida se recupera sozinha bem mais devagar. A cama continua rápida."
-		],
-		"title": "Sangue frio"
 	}
 ]
