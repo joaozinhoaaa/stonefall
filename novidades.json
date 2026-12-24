@@ -1,0 +1,177 @@
+[
+	{
+		"build": 69,
+		"items": [
+			"Saiu versão nova? Abra Esc, Novidades, e veja o que mudou antes mesmo de reiniciar o jogo."
+		],
+		"title": "Novidades antes de atualizar"
+	},
+	{
+		"build": 68,
+		"items": [
+			"Na hora de expandir, a câmera sobe e mostra a ilha de cima: escolha o + do lado que você quer.",
+			"Três terrenos novos: noroeste, sudoeste e sudeste, cada um com uma mina para liberar.",
+			"A mina de diamante ficou bem mais funda: 48 trilhos e uma ponte sobre o salão.",
+			"Quem já tinha a linha de diamante completa ganhou os trilhos novos de graça."
+		],
+		"title": "A ilha cresce para onde você quiser"
+	},
+	{
+		"build": 67,
+		"items": [
+			"Uma ilha no mar com minérios que só existem lá: ametista e opala de fogo.",
+			"Chegue de barco e escolha entrar sozinho ou com o seu grupo. A ilha é a mesma para todas as salas.",
+			"Lá todo mundo pode atacar todo mundo. Quem morre perde a mochila inteira, e a picareta volta a ser a primeira.",
+			"Cada pedra de lá demora 10 minutos para voltar e dá um minério por vez.",
+			"A ilha abre assim que os servidores dela estiverem ligados."
+		],
+		"title": "A ilha especial"
+	},
+	{
+		"build": 66,
+		"items": [
+			"A administração do jogo pode mandar um aviso para todo mundo: ele desce na placa de madeira, no alto da tela.",
+			"O servidor ganhou ferramentas contra trapaça e mau comportamento."
+		],
+		"title": "Avisos do servidor"
+	},
+	{
+		"build": 65,
+		"items": [
+			"Um ferreiro abriu a oficina na subida do morro da mina de rubi, de frente para a mina de ouro.",
+			"É com ele que se conserta e melhora a picareta, que saiu da loja.",
+			"Melhorar agora pede dinheiro e minério. Vale o que está na mochila e nos baús da casa.",
+			"Quatro picaretas novas: titânio, obsidiana, imperial e meteorito.",
+			"Todas as picaretas ganharam cabos de verdade: madeira, couro, corda e aço."
+		],
+		"title": "O ferreiro chegou"
+	},
+	{
+		"build": 64,
+		"items": [
+			"Os robôs vigias agora parecem vigias: quepe, distintivo, rádio e lanterna. A mochila sumiu.",
+			"Os guardas ganharam capacete, placas e uniforme azul-escuro.",
+			"Aperte E no seu robô de guarda para ligar ou desligar ele ali mesmo.",
+			"Robô desligado fica de cabeça baixa e com um alerta em cima do nome.",
+			"Nos dois gerentes, o botão Guardar robô leva um robô para a mochila e põe de volta, sem perder as melhorias.",
+			"Robôs não caem mais quando você morre."
+		],
+		"title": "Guardas de cara nova"
+	},
+	{
+		"build": 63,
+		"items": [
+			"A vida agora só se recupera na sua própria ilha: depois de 5 minutos sem levar dano, ou logo depois de usar uma bandana. A sua cama e a sua lareira acesa curam na hora.",
+			"Na ilha dos outros, só a bandana cura.",
+			"A batida agora soa como o que você acertou: ferro nos robôs, madeira, terra ou pedra.",
+			"A mochila cheia cabe inteira na tela.",
+			"No servidor, a sua ilha agora fica guardada lá, e não só no seu PC.",
+			"Em Configurações > Jogo dá para copiar o código da sua ilha e abrir ela em outro computador. Não mostre esse código a ninguém.",
+			"As janelas da casa abrem para cima: chegue perto e aperte E. Dá para atirar pelo vão, mas a folha e o vidro param a bala.",
+			"Robô organizador: busca o que enche os baús das minas e guarda arrumado na sua casa. Compre com o gerente dos guardas.",
+			"Mesa de craft de cara nova: mais espaço, categorias maiores e tudo que falta bem visível.",
+			"Os robôs mineradores agora despejam o minério no baú e no carrinho com as mãos, sem entrar neles.",
+			"A bancada da mina ganhou abas: Robôs e Carrinho.",
+			"Segundo carrinho engatado no primeiro: leva o dobro por viagem.",
+			"Carrinho mais rápido, em três níveis."
+		],
+		"title": "Carrinhos e ilha guardada"
+	},
+	{
+		"build": 62,
+		"items": [
+			"A mochila agora tem peso: cada item pesa, e o limite é em quilos.",
+			"Cada espaço guarda uma pilha: 64 pedras, 32 ouros ou 16 diamantes, por exemplo.",
+			"Começa com uma fileira de espaços, e cada melhoria abre mais uma.",
+			"O mapa tem zoom: use a roda do mouse e arraste para andar por ele.",
+			"Os seus robôs de guarda aparecem no mapa, inclusive os quebrados e os desligados.",
+			"Quando sai versão nova com o jogo aberto, uma placa de madeira desce e avisa.",
+			"O jogo abre com a cor do mar, sem a tela verde escura.",
+			"Corrigido: a pedra que rachava e não quebrava nunca quando havia muitas quebradas na mina.",
+			"Quando um guarda atira, os outros largam a ronda e vêm correndo ajudar."
+		],
+		"title": "Mochila de verdade"
+	},
+	{
+		"build": 61,
+		"items": [
+			"O guarda tem inventário: arraste a arma e o colete da sua mochila para ele, e de volta.",
+			"Colete novo na mesa de craft: o guarda leva metade do dano.",
+			"Dá para abrir o inventário de cada guarda pelo gerente, dentro de casa.",
+			"Os guardas agora se dividem e vigiam a ilha inteira, longe uns dos outros.",
+			"Os dois robôs que vêm com a ilha agora são só vigias. Para atirar, dê uma arma a eles.",
+			"Com o barco vazio, sentar em qualquer banco já pilota.",
+			"O baú do barco abre com ele andando.",
+			"Mochila com lugar fixo: arraste um item para trocar de lugar. O que chega vai para o próximo espaço vazio.",
+			"Barraca de venda de cara nova, em lista.",
+			"Balas de pistola e cartuchos saíram da loja: agora só na mesa de craft.",
+			"As mochilas maiores ficaram mais caras: $300, $2.500 e $15.000.",
+			"Dá para levantar com o barco andando. Se era você no motor, ele vai parando.",
+			"Barco novo vem sem gasolina: abasteça com um galão."
+		],
+		"title": "Inventário dos guardas"
+	},
+	{
+		"build": 60,
+		"items": [
+			"No servidor, a ilha de quem sai também continua aberta se houver alguém de fora do grupo por perto.",
+			"O que for roubado nesse tempo é descontado quando o dono volta."
+		],
+		"title": "Ilha aberta no servidor"
+	},
+	{
+		"build": 59,
+		"items": [
+			"Se o dono sair da sala com um invasor na ilha, os guardas continuam lutando.",
+			"Guarda quebrado enquanto o dono estava fora aparece quebrado quando ele volta."
+		],
+		"title": "Guardas não desistem"
+	},
+	{
+		"build": 58,
+		"items": [
+			"Os barcos agora gastam gasolina. O galão se faz na mesa de craft, com enxofre e pólvora, ou se compra no cais.",
+			"Abasteça com o galão na mão, olhando para o bocal na popa. Sem gasolina, dá para remar.",
+			"O barco de madeira ganhou um bauzinho.",
+			"Dá para ficar em pé e pular no barco sem cair na água.",
+			"Um PC pode manter a sala aberta sem ninguém jogando nele."
+		],
+		"title": "Gasolina e servidor"
+	},
+	{
+		"build": 57,
+		"items": [
+			"Dois robôs de guarda com pistola rondam toda ilha. Eles veem para a frente e escutam passos, tiros e explosões.",
+			"O gerente dos guardas fica dentro de casa e vende vigias, que só avisam. Use a tecla de usar no robô para dar a ele uma pistola ou um fuzil.",
+			"Quem sai da sala com um invasor por perto não salva mais o baú: a ilha só fecha quando o invasor for embora.",
+			"Quem é do grupo e está na ilha de quem saiu volta para a própria casa.",
+			"O jogo pergunta antes de você sair da sala ou fechar."
+		],
+		"title": "Robôs de guarda"
+	},
+	{
+		"build": 56,
+		"items": [
+			"Cada terreno comprado ganha uma mina: esmeralda no norte, ouro no oeste, enxofre no leste e rubi no sul.",
+			"Alarme na mesa de craft: entregue ao gerente e todo roubo naquela mina avisa você.",
+			"Desativador: coloque na bancada da mina de outra pessoa. O alarme dela desliga em 1 minuto e meio.",
+			"A loja e a bancada não vendem mais robô, carrinho ou trilho além do que cabe nas suas minas.",
+			"Iate com senha só liga para quem acertar a senha. O dono e o grupo dele não precisam digitar.",
+			"Quem invade a sua casa também pode roubar a mesa de craft.",
+			"Porta arrombada fica pelo menos 5 minutos aberta: só depois disso o dono consegue consertar.",
+			"Passos refeitos, mais pesados e naturais."
+		],
+		"title": "Minas novas e alarme"
+	},
+	{
+		"build": 55,
+		"items": [
+			"Ao comprar uma expansão, um drone mostra a sua ilha crescendo. Pule com a tecla de usar.",
+			"Levar tiro faz sangrar. Faça a bandana na mesa de craft para estancar.",
+			"Remédio de estamina: por 5 minutos o seu máximo vai a 150.",
+			"“Bala de pistola” com o nome certo na loja, na mesa e na mochila.",
+			"A vida se recupera sozinha bem mais devagar. A cama continua rápida."
+		],
+		"title": "Sangue frio"
+	}
+]
