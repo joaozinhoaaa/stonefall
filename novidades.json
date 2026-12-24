@@ -1,5 +1,16 @@
 [
 	{
+		"build": 72,
+		"items": [
+			"Um galpão novo no oeste da ilha. Libere a mina de enxofre para poder comprar.",
+			"Monte esteiras, baús e máquinas onde quiser. As máquinas fabricam sozinhas.",
+			"Amplie a fábrica para trás, para a esquerda e para a direita.",
+			"O robô organizador pode levar o minério direto para a fábrica.",
+			"Cuidado: invasores também roubam os baús da fábrica."
+		],
+		"title": "A fábrica chegou"
+	},
+	{
 		"build": 71,
 		"items": [
 			"O jogo apaga sozinho as versões antigas que baixou e guarda só a atual e a anterior."
@@ -151,16 +162,5 @@
 			"Um PC pode manter a sala aberta sem ninguém jogando nele."
 		],
 		"title": "Gasolina e servidor"
-	},
-	{
-		"build": 57,
-		"items": [
-			"Dois robôs de guarda com pistola rondam toda ilha. Eles veem para a frente e escutam passos, tiros e explosões.",
-			"O gerente dos guardas fica dentro de casa e vende vigias, que só avisam. Use a tecla de usar no robô para dar a ele uma pistola ou um fuzil.",
-			"Quem sai da sala com um invasor por perto não salva mais o baú: a ilha só fecha quando o invasor for embora.",
-			"Quem é do grupo e está na ilha de quem saiu volta para a própria casa.",
-			"O jogo pergunta antes de você sair da sala ou fechar."
-		],
-		"title": "Robôs de guarda"
 	}
 ]
