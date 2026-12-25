@@ -1,5 +1,13 @@
 [
 	{
+		"build": 93,
+		"items": [
+			"Dê um nome à sua ilha: ele aparece na placa de madeira do cais, no mapa e para quem visita. Para trocar, aperte E na placa.",
+			"Quem começa agora chega de vagonete, vindo do mar até o lado da casa."
+		],
+		"title": "O nome da sua ilha"
+	},
+	{
 		"build": 92,
 		"items": [
 			"Cada robô agora tem nome e cor! Escolha na hora da compra ou mude de graça no gerente e na bancada da árvore de linha.",
@@ -160,17 +168,5 @@
 			"Seu boneco se inclina e pega o minério da caixa com a mão antes de guardar na mochila."
 		],
 		"title": "Robôs com nível e minas em ordem"
-	},
-	{
-		"build": 78,
-		"items": [
-			"A primeira mina agora é de bronze. O ouro foi para o terreno do oeste.",
-			"Minérios novos nos terrenos: jade, topázio, safira, tanzanita, alexandrita e o raro diamante negro.",
-			"O enxofre virou fósforo, a pedra vermelha que pega fogo. A receita da pólvora é a mesma.",
-			"Ninguém perde nada: robôs, trilhos, carrinhos e o que estava guardado continuam com você.",
-			"Imagens novas dos itens na mochila, nas lojas e no baú.",
-			"Corrigido: o robô às vezes travava ao lado do carrinho, com o cesto cheio."
-		],
-		"title": "12 minas, 12 minérios"
 	}
 ]
