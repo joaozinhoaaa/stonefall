@@ -1,5 +1,16 @@
 [
 	{
+		"build": 95,
+		"items": [
+			"Nova forja no caminho da casa: junte minério e carvão, bata o metal na bigorna e faça barras, trilhos, carrinho e picaretas melhores.",
+			"Picareta gastando? Conserte na forja com um pouco de minério, sem gastar dinheiro. O ferreiro continua consertando também.",
+			"Um barqueiro aparece no seu cais com as encomendas do dia: entregue minérios, ganhe um pouco mais e veja ele sumir na névoa. Só para quem quiser um extra.",
+			"Cuidado com a praia: chegando rápido demais o barco encalha na areia, e aí é descer e empurrar (com um amigo vai mais rápido!).",
+			"Seus barcos e os do seu grupo aparecem no mapa. Se o barco já está na ilha, o vendedor do cais mostra onde."
+		],
+		"title": "Forja, encomendas e barco na areia"
+	},
+	{
 		"build": 94,
 		"items": [
 			"Mapa do tesouro: minerando à mão, você pode achar pedaços de um mapa antigo. Junte três, siga o pergaminho até o X e abra o baú escondido na sua ilha!",
@@ -149,16 +160,5 @@
 			"O servidor do Stonefall está de mudança para uma máquina que fica ligada o dia inteiro."
 		],
 		"title": "Servidor 24 horas"
-	},
-	{
-		"build": 80,
-		"items": [
-			"O ferreiro agora é um homem de verdade: forte, careca, de barba grisalha e avental de couro.",
-			"O vulcão da ilha especial tem lava escorrendo das fendas, com poças, fumaça e brasas.",
-			"A loja não vende mais trilho: a bancada de cada mina já monta a linha inteira. Os que você tem continuam valendo.",
-			"A loja de peças da fábrica cabe inteira na tela.",
-			"Cuidado: a lava queima quem encostar, e quem morre nela perde tudo da mochila."
-		],
-		"title": "Ferreiro de verdade e lava que queima"
 	}
 ]
