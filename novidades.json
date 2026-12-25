@@ -1,5 +1,12 @@
 [
 	{
+		"build": 99,
+		"items": [
+			"Quem começa agora não nasce com a picareta na mão: ela está no chão, em frente à casa. Dê o nome à ilha, pegue a picareta e aí sim abra a primeira mina."
+		],
+		"title": "A primeira picareta"
+	},
+	{
 		"build": 98,
 		"items": [
 			"O aviso de atualização agora só desce quando as novidades da versão já estão aqui em Esc, Novidades."
@@ -141,20 +148,5 @@
 			"Chegar de barco ou nadando na ilha de um amigo ficou bem mais suave: a ilha já está completa quando você pisa no cais."
 		],
 		"title": "Árvore de linha e chegada nas ilhas"
-	},
-	{
-		"build": 84,
-		"items": [
-			"O guincho do elevador puxa e solta a corda de verdade, com motor, correia e fumaça. Todo mundo na ilha vê.",
-			"Não aparece mais água no poço do elevador, nem sol dentro das minas dos terrenos novos.",
-			"As madeiras do corredor do elevador, o robô organizador e os vigias agora têm corpo: não dá para atravessar.",
-			"Clique em um item da mochila e ele vai direto para a mão.",
-			"Na fábrica, olhe para qualquer peça e aperte R para virar, e olhe para a máquina para ver o que tem dentro.",
-			"As peças da fábrica agora vão nas duas mãos.",
-			"Em Configurações, Som e voz, escolha qual microfone usar.",
-			"Ao expandir a ilha, a mina do terreno é surpresa.",
-			"O robô não trava mais ao ir empurrar o carrinho."
-		],
-		"title": "Elevador, fábrica e robôs"
 	}
 ]
