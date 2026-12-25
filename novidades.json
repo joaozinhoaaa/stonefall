@@ -1,5 +1,14 @@
 [
 	{
+		"build": 109,
+		"items": [
+			"Correndo, o braço balança inteiro, com o cotovelo dobrado. Ele não estica mais.",
+			"A bancada de uma mina bloqueada só mostra o que falta para liberar. Robô e carrinho aparecem depois que ela abre.",
+			"No Gerente dos Trabalhadores, o robozinho fica parado, com as marcas amarelas no lugar. Arraste para girar."
+		],
+		"title": "Braço firme na corrida"
+	},
+	{
 		"build": 108,
 		"items": [
 			"O corrimão da escada da roleta agora segura você dos dois lados."
@@ -124,13 +133,5 @@
 			"Seus barcos e os do seu grupo aparecem no mapa. Se o barco já está na ilha, o vendedor do cais mostra onde."
 		],
 		"title": "Forja, encomendas e barco na areia"
-	},
-	{
-		"build": 94,
-		"items": [
-			"Mapa do tesouro: minerando à mão, você pode achar pedaços de um mapa antigo. Junte três, siga o pergaminho até o X e abra o baú escondido na sua ilha!",
-			"No fundo da mina de bronze apareceu uma grade trancada: libere a mina de carvão por $ 75 e veja o que tem lá dentro."
-		],
-		"title": "Mapa do tesouro e mina de carvão"
 	}
 ]
