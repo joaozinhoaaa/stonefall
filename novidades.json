@@ -1,5 +1,16 @@
 [
 	{
+		"build": 90,
+		"items": [
+			"Ampliar a fábrica agora tem cena: uma equipe chega com tábuas e ferramentas e constrói a ala na sua frente. E o interior ficou livre, sem pilares no caminho.",
+			"O salário dos robôs virou uma plaquinha pequena, embaixo à direita.",
+			"Todos os avisos agora são plaquinhas de madeira: mochila cheia, invasão, fim do mar, zona de PVP e a munição.",
+			"Clicou num item da mochila? Ele vai só para a sua mão. A barra 1, 2 e 3 fica do jeito que você arrumou; para pôr nela, arraste.",
+			"De vez em quando uma pedra da mina de bronze brilha: quebre e ache uma lasca de esmeralda, rubi ou diamante, um gostinho das outras minas."
+		],
+		"title": "Obra na fábrica, lascas raras e madeira"
+	},
+	{
 		"build": 89,
 		"items": [
 			"O salário dos robôs agora desce numa placa de madeira pendurada nas correntes, igual ao aviso de atualização.",
@@ -161,17 +172,5 @@
 			"O telhado do ferreiro ficou firme: dá para subir e andar nele."
 		],
 		"title": "Entrada corrigida e mapa melhor"
-	},
-	{
-		"build": 75,
-		"items": [
-			"O barco agora encosta no cais da ilha especial. Acabou a barreira invisível.",
-			"Um portão mostra se a ilha está aberta. Aperte E para escolher como entrar.",
-			"Painel novo: solo ou dupla e grupo, com quem vai junto e o que você pode perder.",
-			"Caiu na água? Suba no cais com E.",
-			"Fora da mina não se ouve mais o barulho dos robôs lá embaixo.",
-			"Correndo e olhando para baixo, o pescoço não aparece mais."
-		],
-		"title": "Cais da ilha especial"
 	}
 ]
