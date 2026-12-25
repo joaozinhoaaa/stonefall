@@ -1,5 +1,17 @@
 [
 	{
+		"build": 115,
+		"items": [
+			"Agora são 13 picaretas, uma por mina: começa na de bronze, passa para a de ferro e vai até a de diamante negro.",
+			"Cada picareta é um pouco melhor que a anterior e soma 1,5% de chance de vir minério a mais.",
+			"Cada uma usa o minério da mina dela, o da mina de antes e um pouco de ferro. A sua picareta antiga virou uma equivalente da lista nova.",
+			"Os robôs das cinco minas da ilha trazem bem mais minério por vez, então agora compensa comprar.",
+			"A mina de ouro passou a custar $ 240.",
+			"A ilha especial, a do PVP, agora é só para quem está no nível 7 ou mais."
+		],
+		"title": "Uma picareta por mina"
+	},
+	{
 		"build": 114,
 		"items": [
 			"A bancada das minas ficou nova: a mina, o robozinho e o carrinho aparecem em 3D, e você vê o que cada melhoria muda antes de comprar.",
@@ -127,13 +139,5 @@
 			"Corrigido: às vezes, ao entrar na ilha especial, o jogo mandava você de volta para a sua ilha. Acontecia quando ele se atualizava no meio do caminho."
 		],
 		"title": "Viagem até o fim"
-	},
-	{
-		"build": 100,
-		"items": [
-			"Na primeira vez que a sua picareta quebra, as dicas, a seta e a placa de metas passam a mostrar só como consertar: aonde ir, quanto custa e o que apertar.",
-			"Se você já tem a forja e o material, a seta leva até ela, sem gastar dinheiro."
-		],
-		"title": "Quebrou? Conserte!"
 	}
 ]
