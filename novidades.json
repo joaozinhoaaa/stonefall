@@ -1,5 +1,13 @@
 [
 	{
+		"build": 114,
+		"items": [
+			"A bancada das minas ficou nova: a mina, o robozinho e o carrinho aparecem em 3D, e você vê o que cada melhoria muda antes de comprar.",
+			"Ao liberar uma mina, as tábuas caem e o minério salta na tela."
+		],
+		"title": "Bancada das minas"
+	},
+	{
 		"build": 113,
 		"items": [
 			"Um canteiro de obras apareceu no mar: com a mina de fósforo aberta, fale com o Mestre de obras na praia e compre a plataforma de petróleo.",
@@ -127,12 +135,5 @@
 			"Se você já tem a forja e o material, a seta leva até ela, sem gastar dinheiro."
 		],
 		"title": "Quebrou? Conserte!"
-	},
-	{
-		"build": 99,
-		"items": [
-			"Quem começa agora não nasce com a picareta na mão: ela está no chão, em frente à casa. Dê o nome à ilha, pegue a picareta e aí sim abra a primeira mina."
-		],
-		"title": "A primeira picareta"
 	}
 ]
