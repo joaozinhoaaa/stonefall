@@ -1,5 +1,18 @@
 [
 	{
+		"build": 102,
+		"items": [
+			"O trilho agora é você quem constrói: o ferreiro forja os trilhos e o carrinho, e você encaixa um por um dentro da mina, onde a marca azul mostrar. A bancada só liga a energia.",
+			"A forja virou parte do ferreiro, no mesmo menu. Quem tinha pago para acender a antiga recebeu o dinheiro de volta.",
+			"Enquanto o ferreiro melhora ou conserta a picareta, ela fica com ele. Terminou de bater, volta para a sua mão.",
+			"A mina de carvão agora abre bem em frente a quem desce a mina de bronze e segue reto.",
+			"A roleta subiu o morro, e os prêmios mudam todo dia.",
+			"A placa com o nome da ilha cresceu, e a de metas diminuiu. Para conhecer a sua casa, basta entrar nela.",
+			"Não dá mais para atravessar o robô da árvore de linha nem a placa da ilha."
+		],
+		"title": "Mãos à obra"
+	},
+	{
 		"build": 101,
 		"items": [
 			"Corrigido: às vezes, ao entrar na ilha especial, o jogo mandava você de volta para a sua ilha. Acontecia quando ele se atualizava no meio do caminho."
@@ -123,16 +136,5 @@
 			"As telas de comprar robôs da mina e da árvore estão novas."
 		],
 		"title": "Árvore de linha de cara nova"
-	},
-	{
-		"build": 87,
-		"items": [
-			"Ilha especial cercada por boias: entre e saia pelos 4 portões no mar. Em PVP ninguém foge, espere a briga acabar.",
-			"Ilha especial em grupo: quem está perto vai todo mundo junto, ou ninguém vai. Se alguém do seu lado apertar N, o grupo fica; quem está longe não atrapalha.",
-			"O mar agora tem fim: atrás das ilhas a neblina fecha e o barco volta.",
-			"As janelas da fábrica agora abrem e fecham, e dá para pular por elas com Espaço: invasores também podem entrar por ali!",
-			"A placa do elevador agora é sólida, a tela de carregamento ficou mais limpa e o jogo tem ícone novo."
-		],
-		"title": "Boias, fim do mar e janelas da fábrica"
 	}
 ]
