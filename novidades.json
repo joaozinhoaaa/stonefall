@@ -1,5 +1,14 @@
 [
 	{
+		"build": 111,
+		"items": [
+			"Os robôs das minas ficaram bem mais caros: o primeiro custa metade do preço da mina.",
+			"Cavar em mina melhor dá mais XP: 10% a mais a cada mina.",
+			"O salão da mina de bronze ganhou mais 4 pedras de minério."
+		],
+		"title": "Robôs e bronze"
+	},
+	{
 		"build": 110,
 		"items": [
 			"O primeiro robô da mina de ouro agora custa $ 120."
@@ -119,15 +128,5 @@
 			"Cada tiro certo dá 1 XP ao guarda. Subindo de nível, até o 10, a mira dele melhora. O nível aparece em cima dele e no inventário."
 		],
 		"title": "Guardas com nível"
-	},
-	{
-		"build": 96,
-		"items": [
-			"Sua casa agora cresce com você: a cada 5 níveis, até o 50, os trabalhadores chegam e constroem uma parte nova, do quarto ao mirante no alto da torre!",
-			"Vender minério na barraca também dá XP.",
-			"Cuidado com o teto: de vez em quando um corredor da mina desmorona. Quebre as pedras com a picareta para abrir a passagem e pegar os minérios que ficaram ali.",
-			"Olhando para baixo enquanto anda, a mão não atravessa mais a barriga nem a perna."
-		],
-		"title": "A casa que cresce com você"
 	}
 ]
