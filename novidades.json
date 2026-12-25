@@ -1,5 +1,14 @@
 [
 	{
+		"build": 103,
+		"items": [
+			"O organizador da ilha foi refeito: agora é uma oficina, com o robô ao vivo no meio e todos os outros na prateleira. Clique num deles para trocar e arraste para girar.",
+			"Ligue e desligue na alavanca, mude a rota na seta de madeira e troque o jeito de trabalhar com um clique.",
+			"Os robôs que você ainda não tem aparecem como sombra, com o preço."
+		],
+		"title": "Oficina dos robôs"
+	},
+	{
 		"build": 102,
 		"items": [
 			"O trilho agora é você quem constrói: o ferreiro forja os trilhos e o carrinho, e você encaixa um por um dentro da mina, onde a marca azul mostrar. A bancada só liga a energia.",
@@ -126,15 +135,5 @@
 			"Pegou algo de um baú? Uma plaquinha embaixo à direita mostra o item e a quantidade."
 		],
 		"title": "Placas de madeira e atualização mais esperta"
-	},
-	{
-		"build": 88,
-		"items": [
-			"A árvore de linha mudou para a subida do morro da esmeralda, com cerca, porteira e uma bancada embaixo da placa.",
-			"Os robôs colhedores estão maiores, sobem de nível, encostam a tesoura na linha e vão para outro tufo quando você corta o deles.",
-			"Colher à mão agora dá XP, a tesoura ficou firme na mão e os galhos são sólidos.",
-			"As telas de comprar robôs da mina e da árvore estão novas."
-		],
-		"title": "Árvore de linha de cara nova"
 	}
 ]

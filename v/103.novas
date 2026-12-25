@@ -1,0 +1,139 @@
+[
+	{
+		"build": 103,
+		"items": [
+			"O organizador da ilha foi refeito: agora é uma oficina, com o robô ao vivo no meio e todos os outros na prateleira. Clique num deles para trocar e arraste para girar.",
+			"Ligue e desligue na alavanca, mude a rota na seta de madeira e troque o jeito de trabalhar com um clique.",
+			"Os robôs que você ainda não tem aparecem como sombra, com o preço."
+		],
+		"title": "Oficina dos robôs"
+	},
+	{
+		"build": 102,
+		"items": [
+			"O trilho agora é você quem constrói: o ferreiro forja os trilhos e o carrinho, e você encaixa um por um dentro da mina, onde a marca azul mostrar. A bancada só liga a energia.",
+			"A forja virou parte do ferreiro, no mesmo menu. Quem tinha pago para acender a antiga recebeu o dinheiro de volta.",
+			"Enquanto o ferreiro melhora ou conserta a picareta, ela fica com ele. Terminou de bater, volta para a sua mão.",
+			"A mina de carvão agora abre bem em frente a quem desce a mina de bronze e segue reto.",
+			"A roleta subiu o morro, e os prêmios mudam todo dia.",
+			"A placa com o nome da ilha cresceu, e a de metas diminuiu. Para conhecer a sua casa, basta entrar nela.",
+			"Não dá mais para atravessar o robô da árvore de linha nem a placa da ilha."
+		],
+		"title": "Mãos à obra"
+	},
+	{
+		"build": 101,
+		"items": [
+			"Corrigido: às vezes, ao entrar na ilha especial, o jogo mandava você de volta para a sua ilha. Acontecia quando ele se atualizava no meio do caminho."
+		],
+		"title": "Viagem até o fim"
+	},
+	{
+		"build": 100,
+		"items": [
+			"Na primeira vez que a sua picareta quebra, as dicas, a seta e a placa de metas passam a mostrar só como consertar: aonde ir, quanto custa e o que apertar.",
+			"Se você já tem a forja e o material, a seta leva até ela, sem gastar dinheiro."
+		],
+		"title": "Quebrou? Conserte!"
+	},
+	{
+		"build": 99,
+		"items": [
+			"Quem começa agora não nasce com a picareta na mão: ela está no chão, em frente à casa. Dê o nome à ilha, pegue a picareta e aí sim abra a primeira mina."
+		],
+		"title": "A primeira picareta"
+	},
+	{
+		"build": 98,
+		"items": [
+			"O aviso de atualização agora só desce quando as novidades da versão já estão aqui em Esc, Novidades."
+		],
+		"title": "Novidades sempre em dia"
+	},
+	{
+		"build": 97,
+		"items": [
+			"Os guardas da ilha acertam bem mais tiros.",
+			"Cada tiro certo dá 1 XP ao guarda. Subindo de nível, até o 10, a mira dele melhora. O nível aparece em cima dele e no inventário."
+		],
+		"title": "Guardas com nível"
+	},
+	{
+		"build": 96,
+		"items": [
+			"Sua casa agora cresce com você: a cada 5 níveis, até o 50, os trabalhadores chegam e constroem uma parte nova, do quarto ao mirante no alto da torre!",
+			"Vender minério na barraca também dá XP.",
+			"Cuidado com o teto: de vez em quando um corredor da mina desmorona. Quebre as pedras com a picareta para abrir a passagem e pegar os minérios que ficaram ali.",
+			"Olhando para baixo enquanto anda, a mão não atravessa mais a barriga nem a perna."
+		],
+		"title": "A casa que cresce com você"
+	},
+	{
+		"build": 95,
+		"items": [
+			"Nova forja no caminho da casa: junte minério e carvão, bata o metal na bigorna e faça barras, trilhos, carrinho e picaretas melhores.",
+			"Picareta gastando? Conserte na forja com um pouco de minério, sem gastar dinheiro. O ferreiro continua consertando também.",
+			"Um barqueiro aparece no seu cais com as encomendas do dia: entregue minérios, ganhe um pouco mais e veja ele sumir na névoa. Só para quem quiser um extra.",
+			"Cuidado com a praia: chegando rápido demais o barco encalha na areia, e aí é descer e empurrar (com um amigo vai mais rápido!).",
+			"Seus barcos e os do seu grupo aparecem no mapa. Se o barco já está na ilha, o vendedor do cais mostra onde."
+		],
+		"title": "Forja, encomendas e barco na areia"
+	},
+	{
+		"build": 94,
+		"items": [
+			"Mapa do tesouro: minerando à mão, você pode achar pedaços de um mapa antigo. Junte três, siga o pergaminho até o X e abra o baú escondido na sua ilha!",
+			"No fundo da mina de bronze apareceu uma grade trancada: libere a mina de carvão por $ 75 e veja o que tem lá dentro."
+		],
+		"title": "Mapa do tesouro e mina de carvão"
+	},
+	{
+		"build": 93,
+		"items": [
+			"Dê um nome à sua ilha: ele aparece na placa de madeira do cais, no mapa e para quem visita. Para trocar, aperte E na placa.",
+			"Quem começa agora chega de vagonete, vindo do mar até o lado da casa."
+		],
+		"title": "O nome da sua ilha"
+	},
+	{
+		"build": 92,
+		"items": [
+			"Cada robô agora tem nome e cor! Escolha na hora da compra ou mude de graça no gerente e na bancada da árvore de linha.",
+			"O nome aparece na plaquinha em cima dele, para todo mundo, e nunca se repete na sua ilha.",
+			"Quando um robô sobe de nível, ele faz uma dancinha e comemora.",
+			"A árvore de linha ganhou porteira vermelha virada para a mina de bronze, com a bancada à direita, e a cerca quebrou bem na caixa: dá para pegar a linha sem entrar."
+		],
+		"title": "Robôs com nome e cor, e a árvore de linha"
+	},
+	{
+		"build": 91,
+		"items": [
+			"Nova placa de metas no canto da tela: veja o próximo objetivo, quanto falta e ganhe XP e um dinheirinho ao cumprir.",
+			"As dicas do começo agora ensinam o básico (robô, casa, loja, trilho, vigias e fábrica) e depois deixam você jogar em paz.",
+			"Roleta do dia! Saindo de casa, à direita, no morro do bronze: gire uma vez por dia, de graça, e leve um prêmio."
+		],
+		"title": "Metas e roleta do dia"
+	},
+	{
+		"build": 90,
+		"items": [
+			"Ampliar a fábrica agora tem cena: uma equipe chega com tábuas e ferramentas e constrói a ala na sua frente. E o interior ficou livre, sem pilares no caminho.",
+			"O salário dos robôs virou uma plaquinha pequena, embaixo à direita.",
+			"Todos os avisos agora são plaquinhas de madeira: mochila cheia, invasão, fim do mar, zona de PVP e a munição.",
+			"Clicou num item da mochila? Ele vai só para a sua mão. A barra 1, 2 e 3 fica do jeito que você arrumou; para pôr nela, arraste.",
+			"De vez em quando uma pedra da mina de bronze brilha: quebre e ache uma lasca de esmeralda, rubi ou diamante, um gostinho das outras minas."
+		],
+		"title": "Obra na fábrica, lascas raras e madeira"
+	},
+	{
+		"build": 89,
+		"items": [
+			"O salário dos robôs agora desce numa placa de madeira pendurada nas correntes, igual ao aviso de atualização.",
+			"A dica de baixo (\"Seu dinheiro já dá…\") ganhou uma plaquinha de madeira.",
+			"A primeira picareta melhor ficou bem mais barata: $ 40, 2 ferros e 5 bronzes.",
+			"O aviso de atualização só desce quando a versão nova já está baixada no seu PC: é só reiniciar.",
+			"Pegou algo de um baú? Uma plaquinha embaixo à direita mostra o item e a quantidade."
+		],
+		"title": "Placas de madeira e atualização mais esperta"
+	}
+]
