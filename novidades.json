@@ -1,5 +1,20 @@
 [
 	{
+		"build": 105,
+		"items": [
+			"Desmoronamento: não trava mais o jogo e agora fecha o caminho de verdade, até o teto. Uma seta mostra onde quebrar.",
+			"A mina de carvão solta bem mais carvão e menos pedra, e virou meta antes da mina de ouro.",
+			"Toda martelada dos robôs na pedra faz barulho, e a rachadura tem o som dela.",
+			"Robôs mineradores e vigias agora podem ser guardados no baú de casa. Ladrão não leva robô guardado.",
+			"O Gerente dos Trabalhadores ganhou a oficina nova, com o robozinho ao vivo e as melhorias ligadas ao corpo dele. Comprar robô, só na mesa lá em cima.",
+			"O organizador da ilha tem duas divisões: vigias e seguranças, e automações da base.",
+			"O robô vendedor agora recebe salário: $ 100 a cada 10 minutos ligado.",
+			"O menu do ferreiro cabe inteiro na janela pequena. Não sabe como melhorar a picareta? Aperte H.",
+			"No primeiro giro da vida, a roleta dá XP ou 10 moedas. Os prêmios grandes ficam para os próximos dias."
+		],
+		"title": "Pedra, carvão e salário"
+	},
+	{
 		"build": 104,
 		"items": [
 			"A sua mão ficou mais real: dedos arredondados, unhas, dobras e pele, e agora ela fecha direito no cabo.",
@@ -121,16 +136,5 @@
 			"Roleta do dia! Saindo de casa, à direita, no morro do bronze: gire uma vez por dia, de graça, e leve um prêmio."
 		],
 		"title": "Metas e roleta do dia"
-	},
-	{
-		"build": 90,
-		"items": [
-			"Ampliar a fábrica agora tem cena: uma equipe chega com tábuas e ferramentas e constrói a ala na sua frente. E o interior ficou livre, sem pilares no caminho.",
-			"O salário dos robôs virou uma plaquinha pequena, embaixo à direita.",
-			"Todos os avisos agora são plaquinhas de madeira: mochila cheia, invasão, fim do mar, zona de PVP e a munição.",
-			"Clicou num item da mochila? Ele vai só para a sua mão. A barra 1, 2 e 3 fica do jeito que você arrumou; para pôr nela, arraste.",
-			"De vez em quando uma pedra da mina de bronze brilha: quebre e ache uma lasca de esmeralda, rubi ou diamante, um gostinho das outras minas."
-		],
-		"title": "Obra na fábrica, lascas raras e madeira"
 	}
 ]
