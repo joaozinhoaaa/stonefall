@@ -1,5 +1,12 @@
 [
 	{
+		"build": 108,
+		"items": [
+			"O corrimão da escada da roleta agora segura você dos dois lados."
+		],
+		"title": "Escada da roleta"
+	},
+	{
 		"build": 107,
 		"items": [
 			"O jogo ficou bem mais leve em ilha grande, com muitos robôs: mais quadros por segundo e menos engasgos.",
@@ -125,13 +132,5 @@
 			"No fundo da mina de bronze apareceu uma grade trancada: libere a mina de carvão por $ 75 e veja o que tem lá dentro."
 		],
 		"title": "Mapa do tesouro e mina de carvão"
-	},
-	{
-		"build": 93,
-		"items": [
-			"Dê um nome à sua ilha: ele aparece na placa de madeira do cais, no mapa e para quem visita. Para trocar, aperte E na placa.",
-			"Quem começa agora chega de vagonete, vindo do mar até o lado da casa."
-		],
-		"title": "O nome da sua ilha"
 	}
 ]
