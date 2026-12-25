@@ -1,5 +1,13 @@
 [
 	{
+		"build": 97,
+		"items": [
+			"Os guardas da ilha acertam bem mais tiros.",
+			"Cada tiro certo dá 1 XP ao guarda. Subindo de nível, até o 10, a mira dele melhora. O nível aparece em cima dele e no inventário."
+		],
+		"title": "Guardas com nível"
+	},
+	{
 		"build": 96,
 		"items": [
 			"Sua casa agora cresce com você: a cada 5 níveis, até o 50, os trabalhadores chegam e constroem uma parte nova, do quarto ao mirante no alto da torre!",
@@ -155,13 +163,5 @@
 			"Um jogo aberto por computador: tentar abrir outro avisa e volta para o que já está aberto."
 		],
 		"title": "Elevador e fábrica vista de cima"
-	},
-	{
-		"build": 82,
-		"items": [
-			"Agora cabem 8 pessoas em cada servidor.",
-			"\"Jogar agora\" não pisca mais a tela quando não há servidor no ar."
-		],
-		"title": "Salas para 8"
 	}
 ]
