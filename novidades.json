@@ -1,5 +1,12 @@
 [
 	{
+		"build": 98,
+		"items": [
+			"O aviso de atualização agora só desce quando as novidades da versão já estão aqui em Esc, Novidades."
+		],
+		"title": "Novidades sempre em dia"
+	},
+	{
 		"build": 97,
 		"items": [
 			"Os guardas da ilha acertam bem mais tiros.",
@@ -149,19 +156,5 @@
 			"O robô não trava mais ao ir empurrar o carrinho."
 		],
 		"title": "Elevador, fábrica e robôs"
-	},
-	{
-		"build": 83,
-		"items": [
-			"Elevador na mina de jade: compre na bancada dela e desça direto ao salão do fundo, sozinho ou com amigos.",
-			"Ampliar a fábrica ficou como ampliar a ilha: veja ela de cima e escolha o lado no +.",
-			"Acabaram as quinas: com a ala de trás e uma do lado, o canto entre elas vem de graça. Quem já ampliou ganha na hora.",
-			"O cais de todas as ilhas agora fica de frente para o meio do mar, onde estão a ilha principal e a especial.",
-			"O carrinho saiu da loja: a bancada da mina já monta a linha inteira.",
-			"O baú e a porta de casa só abrem se você estiver virado para eles.",
-			"Sala aberta no próprio PC saiu do menu: ela usava outro save. As salas com código, com a sua ilha de sempre, vêm aí.",
-			"Um jogo aberto por computador: tentar abrir outro avisa e volta para o que já está aberto."
-		],
-		"title": "Elevador e fábrica vista de cima"
 	}
 ]

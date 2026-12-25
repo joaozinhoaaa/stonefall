@@ -1,0 +1,160 @@
+[
+	{
+		"build": 98,
+		"items": [
+			"O aviso de atualização agora só desce quando as novidades da versão já estão aqui em Esc, Novidades."
+		],
+		"title": "Novidades sempre em dia"
+	},
+	{
+		"build": 97,
+		"items": [
+			"Os guardas da ilha acertam bem mais tiros.",
+			"Cada tiro certo dá 1 XP ao guarda. Subindo de nível, até o 10, a mira dele melhora. O nível aparece em cima dele e no inventário."
+		],
+		"title": "Guardas com nível"
+	},
+	{
+		"build": 96,
+		"items": [
+			"Sua casa agora cresce com você: a cada 5 níveis, até o 50, os trabalhadores chegam e constroem uma parte nova, do quarto ao mirante no alto da torre!",
+			"Vender minério na barraca também dá XP.",
+			"Cuidado com o teto: de vez em quando um corredor da mina desmorona. Quebre as pedras com a picareta para abrir a passagem e pegar os minérios que ficaram ali.",
+			"Olhando para baixo enquanto anda, a mão não atravessa mais a barriga nem a perna."
+		],
+		"title": "A casa que cresce com você"
+	},
+	{
+		"build": 95,
+		"items": [
+			"Nova forja no caminho da casa: junte minério e carvão, bata o metal na bigorna e faça barras, trilhos, carrinho e picaretas melhores.",
+			"Picareta gastando? Conserte na forja com um pouco de minério, sem gastar dinheiro. O ferreiro continua consertando também.",
+			"Um barqueiro aparece no seu cais com as encomendas do dia: entregue minérios, ganhe um pouco mais e veja ele sumir na névoa. Só para quem quiser um extra.",
+			"Cuidado com a praia: chegando rápido demais o barco encalha na areia, e aí é descer e empurrar (com um amigo vai mais rápido!).",
+			"Seus barcos e os do seu grupo aparecem no mapa. Se o barco já está na ilha, o vendedor do cais mostra onde."
+		],
+		"title": "Forja, encomendas e barco na areia"
+	},
+	{
+		"build": 94,
+		"items": [
+			"Mapa do tesouro: minerando à mão, você pode achar pedaços de um mapa antigo. Junte três, siga o pergaminho até o X e abra o baú escondido na sua ilha!",
+			"No fundo da mina de bronze apareceu uma grade trancada: libere a mina de carvão por $ 75 e veja o que tem lá dentro."
+		],
+		"title": "Mapa do tesouro e mina de carvão"
+	},
+	{
+		"build": 93,
+		"items": [
+			"Dê um nome à sua ilha: ele aparece na placa de madeira do cais, no mapa e para quem visita. Para trocar, aperte E na placa.",
+			"Quem começa agora chega de vagonete, vindo do mar até o lado da casa."
+		],
+		"title": "O nome da sua ilha"
+	},
+	{
+		"build": 92,
+		"items": [
+			"Cada robô agora tem nome e cor! Escolha na hora da compra ou mude de graça no gerente e na bancada da árvore de linha.",
+			"O nome aparece na plaquinha em cima dele, para todo mundo, e nunca se repete na sua ilha.",
+			"Quando um robô sobe de nível, ele faz uma dancinha e comemora.",
+			"A árvore de linha ganhou porteira vermelha virada para a mina de bronze, com a bancada à direita, e a cerca quebrou bem na caixa: dá para pegar a linha sem entrar."
+		],
+		"title": "Robôs com nome e cor, e a árvore de linha"
+	},
+	{
+		"build": 91,
+		"items": [
+			"Nova placa de metas no canto da tela: veja o próximo objetivo, quanto falta e ganhe XP e um dinheirinho ao cumprir.",
+			"As dicas do começo agora ensinam o básico (robô, casa, loja, trilho, vigias e fábrica) e depois deixam você jogar em paz.",
+			"Roleta do dia! Saindo de casa, à direita, no morro do bronze: gire uma vez por dia, de graça, e leve um prêmio."
+		],
+		"title": "Metas e roleta do dia"
+	},
+	{
+		"build": 90,
+		"items": [
+			"Ampliar a fábrica agora tem cena: uma equipe chega com tábuas e ferramentas e constrói a ala na sua frente. E o interior ficou livre, sem pilares no caminho.",
+			"O salário dos robôs virou uma plaquinha pequena, embaixo à direita.",
+			"Todos os avisos agora são plaquinhas de madeira: mochila cheia, invasão, fim do mar, zona de PVP e a munição.",
+			"Clicou num item da mochila? Ele vai só para a sua mão. A barra 1, 2 e 3 fica do jeito que você arrumou; para pôr nela, arraste.",
+			"De vez em quando uma pedra da mina de bronze brilha: quebre e ache uma lasca de esmeralda, rubi ou diamante, um gostinho das outras minas."
+		],
+		"title": "Obra na fábrica, lascas raras e madeira"
+	},
+	{
+		"build": 89,
+		"items": [
+			"O salário dos robôs agora desce numa placa de madeira pendurada nas correntes, igual ao aviso de atualização.",
+			"A dica de baixo (\"Seu dinheiro já dá…\") ganhou uma plaquinha de madeira.",
+			"A primeira picareta melhor ficou bem mais barata: $ 40, 2 ferros e 5 bronzes.",
+			"O aviso de atualização só desce quando a versão nova já está baixada no seu PC: é só reiniciar.",
+			"Pegou algo de um baú? Uma plaquinha embaixo à direita mostra o item e a quantidade."
+		],
+		"title": "Placas de madeira e atualização mais esperta"
+	},
+	{
+		"build": 88,
+		"items": [
+			"A árvore de linha mudou para a subida do morro da esmeralda, com cerca, porteira e uma bancada embaixo da placa.",
+			"Os robôs colhedores estão maiores, sobem de nível, encostam a tesoura na linha e vão para outro tufo quando você corta o deles.",
+			"Colher à mão agora dá XP, a tesoura ficou firme na mão e os galhos são sólidos.",
+			"As telas de comprar robôs da mina e da árvore estão novas."
+		],
+		"title": "Árvore de linha de cara nova"
+	},
+	{
+		"build": 87,
+		"items": [
+			"Ilha especial cercada por boias: entre e saia pelos 4 portões no mar. Em PVP ninguém foge, espere a briga acabar.",
+			"Ilha especial em grupo: quem está perto vai todo mundo junto, ou ninguém vai. Se alguém do seu lado apertar N, o grupo fica; quem está longe não atrapalha.",
+			"O mar agora tem fim: atrás das ilhas a neblina fecha e o barco volta.",
+			"As janelas da fábrica agora abrem e fecham, e dá para pular por elas com Espaço: invasores também podem entrar por ali!",
+			"A placa do elevador agora é sólida, a tela de carregamento ficou mais limpa e o jogo tem ícone novo."
+		],
+		"title": "Boias, fim do mar e janelas da fábrica"
+	},
+	{
+		"build": 86,
+		"items": [
+			"O robô organizador agora entra na fábrica e põe a carga no baú que você escolher num mapa 3D; tenha até três, cada um com sua rota, nível e salário.",
+			"O gerente dos guardas virou o Organizador da ilha, com as abas Comprar e Gerenciar, e mostra por que cada robô parou.",
+			"Chegou o robô vendedor: com a mina de topázio liberada, ele busca os minérios que você escolher, vende na barraca e fica mais rápido a cada nível.",
+			"Nome, ícone e madeira dos menus com desenho novo.",
+			"Jogue só com os amigos: em Multiplayer, clique em Criar sala e passe o código. A sua ilha é a mesma de sempre, em qualquer sala.",
+			"Atualização comum não derruba mais ninguém: o servidor só reinicia quando todos saem. Só as importantes avisam e reiniciam.",
+			"Chegou perto da ilha especial? O seu grupo inteiro recebe o convite na tela: é só apertar Y para entrar junto, de onde estiver.",
+			"Placa de madeira nova no alto da tela com a ilha em que você está e as regras dela."
+		],
+		"title": "Organizador, vendedor e cara nova"
+	},
+	{
+		"build": 85,
+		"items": [
+			"Nova árvore de linha na sua ilha: libere, compre a tesoura na loja e colha o algodão, ou ponha até 2 robôs para colher por você.",
+			"A linha agora entra na bandana, no remédio de estamina e no colete.",
+			"Só o R vira as peças da fábrica: a bolinha do mouse voltou a trocar o item da mão.",
+			"Minas e terrenos agora seguem a ordem: para comprar o próximo, é preciso já ter liberado a mina anterior.",
+			"Ao entrar num servidor aparece sempre o nome dele, nunca o endereço.",
+			"O primeiro robô de cada mina continua barato; do segundo em diante, cada um custa bem mais.",
+			"Gerente dos Trabalhadores com duas abas: comprar robô e gerenciar, um robô de cada vez.",
+			"A dica de guardar no baú só aparece quando você tem o que guardar.",
+			"Chegar de barco ou nadando na ilha de um amigo ficou bem mais suave: a ilha já está completa quando você pisa no cais."
+		],
+		"title": "Árvore de linha e chegada nas ilhas"
+	},
+	{
+		"build": 84,
+		"items": [
+			"O guincho do elevador puxa e solta a corda de verdade, com motor, correia e fumaça. Todo mundo na ilha vê.",
+			"Não aparece mais água no poço do elevador, nem sol dentro das minas dos terrenos novos.",
+			"As madeiras do corredor do elevador, o robô organizador e os vigias agora têm corpo: não dá para atravessar.",
+			"Clique em um item da mochila e ele vai direto para a mão.",
+			"Na fábrica, olhe para qualquer peça e aperte R para virar, e olhe para a máquina para ver o que tem dentro.",
+			"As peças da fábrica agora vão nas duas mãos.",
+			"Em Configurações, Som e voz, escolha qual microfone usar.",
+			"Ao expandir a ilha, a mina do terreno é surpresa.",
+			"O robô não trava mais ao ir empurrar o carrinho."
+		],
+		"title": "Elevador, fábrica e robôs"
+	}
+]
