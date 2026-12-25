@@ -1,5 +1,13 @@
 [
 	{
+		"build": 107,
+		"items": [
+			"O jogo ficou bem mais leve em ilha grande, com muitos robôs: mais quadros por segundo e menos engasgos.",
+			"Entrar na ilha ficou mais rápido, e salvar pesa menos."
+		],
+		"title": "Jogo mais leve"
+	},
+	{
 		"build": 106,
 		"items": [
 			"A mão foi refeita: unhas de verdade, dobras nos dedos, nós, veias e pele que reage à luz.",
@@ -125,15 +133,5 @@
 			"Quem começa agora chega de vagonete, vindo do mar até o lado da casa."
 		],
 		"title": "O nome da sua ilha"
-	},
-	{
-		"build": 92,
-		"items": [
-			"Cada robô agora tem nome e cor! Escolha na hora da compra ou mude de graça no gerente e na bancada da árvore de linha.",
-			"O nome aparece na plaquinha em cima dele, para todo mundo, e nunca se repete na sua ilha.",
-			"Quando um robô sobe de nível, ele faz uma dancinha e comemora.",
-			"A árvore de linha ganhou porteira vermelha virada para a mina de bronze, com a bancada à direita, e a cerca quebrou bem na caixa: dá para pegar a linha sem entrar."
-		],
-		"title": "Robôs com nome e cor, e a árvore de linha"
 	}
 ]
