@@ -1,0 +1,136 @@
+[
+	{
+		"build": 112,
+		"items": [
+			"Itens que só a fábrica faz: fuzil, desativador, kit de conserto, colete reforçado e galão grande. Eles aparecem na mesa de craft com um selo.",
+			"O salão principal de todas as minas ganhou mais 4 pedras de minério.",
+			"Toda mina dá ferro, e quanto melhor a mina, mais ferro aparece.",
+			"O jogo agora fecha na hora.",
+			"O primeiro mapa do tesouro agora sai rápido, em uns 10 minutos minerando.",
+			"No Gerente dos Trabalhadores, uma placa de madeira mostra a vantagem do nível de cada robô e o que melhora no próximo."
+		],
+		"title": "Só na fábrica"
+	},
+	{
+		"build": 111,
+		"items": [
+			"Os robôs das minas ficaram bem mais caros: o primeiro custa metade do preço da mina.",
+			"Cavar em mina melhor dá mais XP: 10% a mais a cada mina.",
+			"O salão da mina de bronze ganhou mais 4 pedras de minério."
+		],
+		"title": "Robôs e bronze"
+	},
+	{
+		"build": 110,
+		"items": [
+			"O primeiro robô da mina de ouro agora custa $ 120."
+		],
+		"title": "Robô da mina de ouro"
+	},
+	{
+		"build": 109,
+		"items": [
+			"Correndo, o braço balança inteiro, com o cotovelo dobrado. Ele não estica mais.",
+			"A bancada de uma mina bloqueada só mostra o que falta para liberar. Robô e carrinho aparecem depois que ela abre.",
+			"No Gerente dos Trabalhadores, o robozinho fica parado, com as marcas amarelas no lugar. Arraste para girar."
+		],
+		"title": "Braço firme na corrida"
+	},
+	{
+		"build": 108,
+		"items": [
+			"O corrimão da escada da roleta agora segura você dos dois lados."
+		],
+		"title": "Escada da roleta"
+	},
+	{
+		"build": 107,
+		"items": [
+			"O jogo ficou bem mais leve em ilha grande, com muitos robôs: mais quadros por segundo e menos engasgos.",
+			"Entrar na ilha ficou mais rápido, e salvar pesa menos."
+		],
+		"title": "Jogo mais leve"
+	},
+	{
+		"build": 106,
+		"items": [
+			"A mão foi refeita: unhas de verdade, dobras nos dedos, nós, veias e pele que reage à luz.",
+			"Segurando minério, a mão agora abre em volta da pedra, em vez de sumir dentro dela."
+		],
+		"title": "Mão de verdade"
+	},
+	{
+		"build": 105,
+		"items": [
+			"Desmoronamento: não trava mais o jogo e agora fecha o caminho de verdade, até o teto. Uma seta mostra onde quebrar.",
+			"A mina de carvão solta bem mais carvão e menos pedra, e virou meta antes da mina de ouro.",
+			"Toda martelada dos robôs na pedra faz barulho, e a rachadura tem o som dela.",
+			"Robôs mineradores e vigias agora podem ser guardados no baú de casa. Ladrão não leva robô guardado.",
+			"O Gerente dos Trabalhadores ganhou a oficina nova, com o robozinho ao vivo e as melhorias ligadas ao corpo dele. Comprar robô, só na mesa lá em cima.",
+			"O organizador da ilha tem duas divisões: vigias e seguranças, e automações da base.",
+			"O robô vendedor agora recebe salário: $ 100 a cada 10 minutos ligado.",
+			"O menu do ferreiro cabe inteiro na janela pequena. Não sabe como melhorar a picareta? Aperte H.",
+			"No primeiro giro da vida, a roleta dá XP ou 10 moedas. Os prêmios grandes ficam para os próximos dias."
+		],
+		"title": "Pedra, carvão e salário"
+	},
+	{
+		"build": 104,
+		"items": [
+			"A sua mão ficou mais real: dedos arredondados, unhas, dobras e pele, e agora ela fecha direito no cabo.",
+			"A corrida foi refeita: o punho não entorta mais e o balanço acompanha os passos."
+		],
+		"title": "Mão nova"
+	},
+	{
+		"build": 103,
+		"items": [
+			"O organizador da ilha foi refeito: agora é uma oficina, com o robô ao vivo no meio e todos os outros na prateleira. Clique num deles para trocar e arraste para girar.",
+			"Ligue e desligue na alavanca, mude a rota na seta de madeira e troque o jeito de trabalhar com um clique.",
+			"Os robôs que você ainda não tem aparecem como sombra, com o preço."
+		],
+		"title": "Oficina dos robôs"
+	},
+	{
+		"build": 102,
+		"items": [
+			"O trilho agora é você quem constrói: o ferreiro forja os trilhos e o carrinho, e você encaixa um por um dentro da mina, onde a marca azul mostrar. A bancada só liga a energia.",
+			"A forja virou parte do ferreiro, no mesmo menu. Quem tinha pago para acender a antiga recebeu o dinheiro de volta.",
+			"Enquanto o ferreiro melhora ou conserta a picareta, ela fica com ele. Terminou de bater, volta para a sua mão.",
+			"A mina de carvão agora abre bem em frente a quem desce a mina de bronze e segue reto.",
+			"A roleta subiu o morro, e os prêmios mudam todo dia.",
+			"A placa com o nome da ilha cresceu, e a de metas diminuiu. Para conhecer a sua casa, basta entrar nela.",
+			"Não dá mais para atravessar o robô da árvore de linha nem a placa da ilha."
+		],
+		"title": "Mãos à obra"
+	},
+	{
+		"build": 101,
+		"items": [
+			"Corrigido: às vezes, ao entrar na ilha especial, o jogo mandava você de volta para a sua ilha. Acontecia quando ele se atualizava no meio do caminho."
+		],
+		"title": "Viagem até o fim"
+	},
+	{
+		"build": 100,
+		"items": [
+			"Na primeira vez que a sua picareta quebra, as dicas, a seta e a placa de metas passam a mostrar só como consertar: aonde ir, quanto custa e o que apertar.",
+			"Se você já tem a forja e o material, a seta leva até ela, sem gastar dinheiro."
+		],
+		"title": "Quebrou? Conserte!"
+	},
+	{
+		"build": 99,
+		"items": [
+			"Quem começa agora não nasce com a picareta na mão: ela está no chão, em frente à casa. Dê o nome à ilha, pegue a picareta e aí sim abra a primeira mina."
+		],
+		"title": "A primeira picareta"
+	},
+	{
+		"build": 98,
+		"items": [
+			"O aviso de atualização agora só desce quando as novidades da versão já estão aqui em Esc, Novidades."
+		],
+		"title": "Novidades sempre em dia"
+	}
+]

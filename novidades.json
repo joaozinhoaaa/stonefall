@@ -1,5 +1,17 @@
 [
 	{
+		"build": 112,
+		"items": [
+			"Itens que só a fábrica faz: fuzil, desativador, kit de conserto, colete reforçado e galão grande. Eles aparecem na mesa de craft com um selo.",
+			"O salão principal de todas as minas ganhou mais 4 pedras de minério.",
+			"Toda mina dá ferro, e quanto melhor a mina, mais ferro aparece.",
+			"O jogo agora fecha na hora.",
+			"O primeiro mapa do tesouro agora sai rápido, em uns 10 minutos minerando.",
+			"No Gerente dos Trabalhadores, uma placa de madeira mostra a vantagem do nível de cada robô e o que melhora no próximo."
+		],
+		"title": "Só na fábrica"
+	},
+	{
 		"build": 111,
 		"items": [
 			"Os robôs das minas ficaram bem mais caros: o primeiro custa metade do preço da mina.",
@@ -120,13 +132,5 @@
 			"O aviso de atualização agora só desce quando as novidades da versão já estão aqui em Esc, Novidades."
 		],
 		"title": "Novidades sempre em dia"
-	},
-	{
-		"build": 97,
-		"items": [
-			"Os guardas da ilha acertam bem mais tiros.",
-			"Cada tiro certo dá 1 XP ao guarda. Subindo de nível, até o 10, a mira dele melhora. O nível aparece em cima dele e no inventário."
-		],
-		"title": "Guardas com nível"
 	}
 ]
