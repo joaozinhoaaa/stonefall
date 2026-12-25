@@ -1,5 +1,12 @@
 [
 	{
+		"build": 101,
+		"items": [
+			"Corrigido: às vezes, ao entrar na ilha especial, o jogo mandava você de volta para a sua ilha. Acontecia quando ele se atualizava no meio do caminho."
+		],
+		"title": "Viagem até o fim"
+	},
+	{
 		"build": 100,
 		"items": [
 			"Na primeira vez que a sua picareta quebra, as dicas, a seta e a placa de metas passam a mostrar só como consertar: aonde ir, quanto custa e o que apertar.",
@@ -127,19 +134,5 @@
 			"A placa do elevador agora é sólida, a tela de carregamento ficou mais limpa e o jogo tem ícone novo."
 		],
 		"title": "Boias, fim do mar e janelas da fábrica"
-	},
-	{
-		"build": 86,
-		"items": [
-			"O robô organizador agora entra na fábrica e põe a carga no baú que você escolher num mapa 3D; tenha até três, cada um com sua rota, nível e salário.",
-			"O gerente dos guardas virou o Organizador da ilha, com as abas Comprar e Gerenciar, e mostra por que cada robô parou.",
-			"Chegou o robô vendedor: com a mina de topázio liberada, ele busca os minérios que você escolher, vende na barraca e fica mais rápido a cada nível.",
-			"Nome, ícone e madeira dos menus com desenho novo.",
-			"Jogue só com os amigos: em Multiplayer, clique em Criar sala e passe o código. A sua ilha é a mesma de sempre, em qualquer sala.",
-			"Atualização comum não derruba mais ninguém: o servidor só reinicia quando todos saem. Só as importantes avisam e reiniciam.",
-			"Chegou perto da ilha especial? O seu grupo inteiro recebe o convite na tela: é só apertar Y para entrar junto, de onde estiver.",
-			"Placa de madeira nova no alto da tela com a ilha em que você está e as regras dela."
-		],
-		"title": "Organizador, vendedor e cara nova"
 	}
 ]
