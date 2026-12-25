@@ -1,5 +1,13 @@
 [
 	{
+		"build": 106,
+		"items": [
+			"A mão foi refeita: unhas de verdade, dobras nos dedos, nós, veias e pele que reage à luz.",
+			"Segurando minério, a mão agora abre em volta da pedra, em vez de sumir dentro dela."
+		],
+		"title": "Mão de verdade"
+	},
+	{
 		"build": 105,
 		"items": [
 			"Desmoronamento: não trava mais o jogo e agora fecha o caminho de verdade, até o teto. Uma seta mostra onde quebrar.",
@@ -127,14 +135,5 @@
 			"A árvore de linha ganhou porteira vermelha virada para a mina de bronze, com a bancada à direita, e a cerca quebrou bem na caixa: dá para pegar a linha sem entrar."
 		],
 		"title": "Robôs com nome e cor, e a árvore de linha"
-	},
-	{
-		"build": 91,
-		"items": [
-			"Nova placa de metas no canto da tela: veja o próximo objetivo, quanto falta e ganhe XP e um dinheirinho ao cumprir.",
-			"As dicas do começo agora ensinam o básico (robô, casa, loja, trilho, vigias e fábrica) e depois deixam você jogar em paz.",
-			"Roleta do dia! Saindo de casa, à direita, no morro do bronze: gire uma vez por dia, de graça, e leve um prêmio."
-		],
-		"title": "Metas e roleta do dia"
 	}
 ]
