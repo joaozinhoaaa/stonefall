@@ -1,0 +1,137 @@
+[
+	{
+		"build": 117,
+		"items": [
+			"Ir à ilha especial não fecha mais a sua ilha: ela continua no servidor, e a sua vaga fica guardada até você voltar."
+		],
+		"title": "A sua ilha espera por você"
+	},
+	{
+		"build": 116,
+		"items": [
+			"Os guardas agora acertam quem sobe no telhado: eles se afastam da casa até achar um lugar de onde dê para mirar."
+		],
+		"title": "Guardas no telhado"
+	},
+	{
+		"build": 115,
+		"items": [
+			"Agora são 13 picaretas, uma por mina: começa na de bronze, passa para a de ferro e vai até a de diamante negro.",
+			"Cada picareta é um pouco melhor que a anterior e soma 1,5% de chance de vir minério a mais.",
+			"Cada uma usa o minério da mina dela, o da mina de antes e um pouco de ferro. A sua picareta antiga virou uma equivalente da lista nova.",
+			"Os robôs das cinco minas da ilha trazem bem mais minério por vez, então agora compensa comprar.",
+			"A mina de ouro passou a custar $ 240.",
+			"A ilha especial, a do PVP, agora é só para quem está no nível 7 ou mais."
+		],
+		"title": "Uma picareta por mina"
+	},
+	{
+		"build": 114,
+		"items": [
+			"A bancada das minas ficou nova: a mina, o robozinho e o carrinho aparecem em 3D, e você vê o que cada melhoria muda antes de comprar.",
+			"Ao liberar uma mina, as tábuas caem e o minério salta na tela."
+		],
+		"title": "Bancada das minas"
+	},
+	{
+		"build": 113,
+		"items": [
+			"Um canteiro de obras apareceu no mar: com a mina de fósforo aberta, fale com o Mestre de obras na praia e compre a plataforma de petróleo.",
+			"Você assiste à plataforma sendo montada, e quem estiver na sua ilha vê junto.",
+			"Os terrenos do rubi e da safira agora ficam atrás da fábrica: a Praia da fábrica e, depois dela, a Praia do poente."
+		],
+		"title": "Plataforma de petróleo"
+	},
+	{
+		"build": 112,
+		"items": [
+			"Itens que só a fábrica faz: fuzil, desativador, kit de conserto, colete reforçado e galão grande. Eles aparecem na mesa de craft com um selo.",
+			"O salão principal de todas as minas ganhou mais 4 pedras de minério.",
+			"Toda mina dá ferro, e quanto melhor a mina, mais ferro aparece.",
+			"O jogo agora fecha na hora.",
+			"O primeiro mapa do tesouro agora sai rápido, em uns 10 minutos minerando.",
+			"No Gerente dos Trabalhadores, uma placa de madeira mostra a vantagem do nível de cada robô e o que melhora no próximo."
+		],
+		"title": "Só na fábrica"
+	},
+	{
+		"build": 111,
+		"items": [
+			"Os robôs das minas ficaram bem mais caros: o primeiro custa metade do preço da mina.",
+			"Cavar em mina melhor dá mais XP: 10% a mais a cada mina.",
+			"O salão da mina de bronze ganhou mais 4 pedras de minério."
+		],
+		"title": "Robôs e bronze"
+	},
+	{
+		"build": 110,
+		"items": [
+			"O primeiro robô da mina de ouro agora custa $ 120."
+		],
+		"title": "Robô da mina de ouro"
+	},
+	{
+		"build": 109,
+		"items": [
+			"Correndo, o braço balança inteiro, com o cotovelo dobrado. Ele não estica mais.",
+			"A bancada de uma mina bloqueada só mostra o que falta para liberar. Robô e carrinho aparecem depois que ela abre.",
+			"No Gerente dos Trabalhadores, o robozinho fica parado, com as marcas amarelas no lugar. Arraste para girar."
+		],
+		"title": "Braço firme na corrida"
+	},
+	{
+		"build": 108,
+		"items": [
+			"O corrimão da escada da roleta agora segura você dos dois lados."
+		],
+		"title": "Escada da roleta"
+	},
+	{
+		"build": 107,
+		"items": [
+			"O jogo ficou bem mais leve em ilha grande, com muitos robôs: mais quadros por segundo e menos engasgos.",
+			"Entrar na ilha ficou mais rápido, e salvar pesa menos."
+		],
+		"title": "Jogo mais leve"
+	},
+	{
+		"build": 106,
+		"items": [
+			"A mão foi refeita: unhas de verdade, dobras nos dedos, nós, veias e pele que reage à luz.",
+			"Segurando minério, a mão agora abre em volta da pedra, em vez de sumir dentro dela."
+		],
+		"title": "Mão de verdade"
+	},
+	{
+		"build": 105,
+		"items": [
+			"Desmoronamento: não trava mais o jogo e agora fecha o caminho de verdade, até o teto. Uma seta mostra onde quebrar.",
+			"A mina de carvão solta bem mais carvão e menos pedra, e virou meta antes da mina de ouro.",
+			"Toda martelada dos robôs na pedra faz barulho, e a rachadura tem o som dela.",
+			"Robôs mineradores e vigias agora podem ser guardados no baú de casa. Ladrão não leva robô guardado.",
+			"O Gerente dos Trabalhadores ganhou a oficina nova, com o robozinho ao vivo e as melhorias ligadas ao corpo dele. Comprar robô, só na mesa lá em cima.",
+			"O organizador da ilha tem duas divisões: vigias e seguranças, e automações da base.",
+			"O robô vendedor agora recebe salário: $ 100 a cada 10 minutos ligado.",
+			"O menu do ferreiro cabe inteiro na janela pequena. Não sabe como melhorar a picareta? Aperte H.",
+			"No primeiro giro da vida, a roleta dá XP ou 10 moedas. Os prêmios grandes ficam para os próximos dias."
+		],
+		"title": "Pedra, carvão e salário"
+	},
+	{
+		"build": 104,
+		"items": [
+			"A sua mão ficou mais real: dedos arredondados, unhas, dobras e pele, e agora ela fecha direito no cabo.",
+			"A corrida foi refeita: o punho não entorta mais e o balanço acompanha os passos."
+		],
+		"title": "Mão nova"
+	},
+	{
+		"build": 103,
+		"items": [
+			"O organizador da ilha foi refeito: agora é uma oficina, com o robô ao vivo no meio e todos os outros na prateleira. Clique num deles para trocar e arraste para girar.",
+			"Ligue e desligue na alavanca, mude a rota na seta de madeira e troque o jeito de trabalhar com um clique.",
+			"Os robôs que você ainda não tem aparecem como sombra, com o preço."
+		],
+		"title": "Oficina dos robôs"
+	}
+]

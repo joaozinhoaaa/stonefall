@@ -1,5 +1,12 @@
 [
 	{
+		"build": 117,
+		"items": [
+			"Ir à ilha especial não fecha mais a sua ilha: ela continua no servidor, e a sua vaga fica guardada até você voltar."
+		],
+		"title": "A sua ilha espera por você"
+	},
+	{
 		"build": 116,
 		"items": [
 			"Os guardas agora acertam quem sobe no telhado: eles se afastam da casa até achar um lugar de onde dê para mirar."
@@ -126,18 +133,5 @@
 			"Os robôs que você ainda não tem aparecem como sombra, com o preço."
 		],
 		"title": "Oficina dos robôs"
-	},
-	{
-		"build": 102,
-		"items": [
-			"O trilho agora é você quem constrói: o ferreiro forja os trilhos e o carrinho, e você encaixa um por um dentro da mina, onde a marca azul mostrar. A bancada só liga a energia.",
-			"A forja virou parte do ferreiro, no mesmo menu. Quem tinha pago para acender a antiga recebeu o dinheiro de volta.",
-			"Enquanto o ferreiro melhora ou conserta a picareta, ela fica com ele. Terminou de bater, volta para a sua mão.",
-			"A mina de carvão agora abre bem em frente a quem desce a mina de bronze e segue reto.",
-			"A roleta subiu o morro, e os prêmios mudam todo dia.",
-			"A placa com o nome da ilha cresceu, e a de metas diminuiu. Para conhecer a sua casa, basta entrar nela.",
-			"Não dá mais para atravessar o robô da árvore de linha nem a placa da ilha."
-		],
-		"title": "Mãos à obra"
 	}
 ]
