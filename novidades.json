@@ -1,5 +1,15 @@
 [
 	{
+		"build": 92,
+		"items": [
+			"Cada robô agora tem nome e cor! Escolha na hora da compra ou mude de graça no gerente e na bancada da árvore de linha.",
+			"O nome aparece na plaquinha em cima dele, para todo mundo, e nunca se repete na sua ilha.",
+			"Quando um robô sobe de nível, ele faz uma dancinha e comemora.",
+			"A árvore de linha ganhou porteira vermelha virada para a mina de bronze, com a bancada à direita, e a cerca quebrou bem na caixa: dá para pegar a linha sem entrar."
+		],
+		"title": "Robôs com nome e cor, e a árvore de linha"
+	},
+	{
 		"build": 91,
 		"items": [
 			"Nova placa de metas no canto da tela: veja o próximo objetivo, quanto falta e ganhe XP e um dinheirinho ao cumprir.",
@@ -162,13 +172,5 @@
 			"Corrigido: o robô às vezes travava ao lado do carrinho, com o cesto cheio."
 		],
 		"title": "12 minas, 12 minérios"
-	},
-	{
-		"build": 77,
-		"items": [
-			"Os robôs não passam mais por dentro do carrinho: dão a volta nele e saem da frente quando ele vem.",
-			"Na mina de diamante, os robôs não atravessam mais a rampa nem os pés da ponte."
-		],
-		"title": "Robôs respeitam paredes e carrinho"
 	}
 ]
