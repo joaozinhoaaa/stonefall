@@ -1,5 +1,13 @@
 [
 	{
+		"build": 104,
+		"items": [
+			"A sua mão ficou mais real: dedos arredondados, unhas, dobras e pele, e agora ela fecha direito no cabo.",
+			"A corrida foi refeita: o punho não entorta mais e o balanço acompanha os passos."
+		],
+		"title": "Mão nova"
+	},
+	{
 		"build": 103,
 		"items": [
 			"O organizador da ilha foi refeito: agora é uma oficina, com o robô ao vivo no meio e todos os outros na prateleira. Clique num deles para trocar e arraste para girar.",
@@ -124,16 +132,5 @@
 			"De vez em quando uma pedra da mina de bronze brilha: quebre e ache uma lasca de esmeralda, rubi ou diamante, um gostinho das outras minas."
 		],
 		"title": "Obra na fábrica, lascas raras e madeira"
-	},
-	{
-		"build": 89,
-		"items": [
-			"O salário dos robôs agora desce numa placa de madeira pendurada nas correntes, igual ao aviso de atualização.",
-			"A dica de baixo (\"Seu dinheiro já dá…\") ganhou uma plaquinha de madeira.",
-			"A primeira picareta melhor ficou bem mais barata: $ 40, 2 ferros e 5 bronzes.",
-			"O aviso de atualização só desce quando a versão nova já está baixada no seu PC: é só reiniciar.",
-			"Pegou algo de um baú? Uma plaquinha embaixo à direita mostra o item e a quantidade."
-		],
-		"title": "Placas de madeira e atualização mais esperta"
 	}
 ]
