@@ -1,5 +1,14 @@
 [
 	{
+		"build": 91,
+		"items": [
+			"Nova placa de metas no canto da tela: veja o próximo objetivo, quanto falta e ganhe XP e um dinheirinho ao cumprir.",
+			"As dicas do começo agora ensinam o básico (robô, casa, loja, trilho, vigias e fábrica) e depois deixam você jogar em paz.",
+			"Roleta do dia! Saindo de casa, à direita, no morro do bronze: gire uma vez por dia, de graça, e leve um prêmio."
+		],
+		"title": "Metas e roleta do dia"
+	},
+	{
 		"build": 90,
 		"items": [
 			"Ampliar a fábrica agora tem cena: uma equipe chega com tábuas e ferramentas e constrói a ala na sua frente. E o interior ficou livre, sem pilares no caminho.",
@@ -161,16 +170,5 @@
 			"Na mina de diamante, os robôs não atravessam mais a rampa nem os pés da ponte."
 		],
 		"title": "Robôs respeitam paredes e carrinho"
-	},
-	{
-		"build": 76,
-		"items": [
-			"Corrigido: quem jogava pela primeira vez não conseguia entrar no servidor.",
-			"As ilhas não passam mais da moldura do mapa quando você dá zoom.",
-			"O zoom ficou suave, e o mapa não se perde mais no mar vazio.",
-			"Quem está fora da parte que você vê vira uma seta na borda.",
-			"O telhado do ferreiro ficou firme: dá para subir e andar nele."
-		],
-		"title": "Entrada corrigida e mapa melhor"
 	}
 ]
