@@ -1,5 +1,12 @@
 [
 	{
+		"build": 116,
+		"items": [
+			"Os guardas agora acertam quem sobe no telhado: eles se afastam da casa até achar um lugar de onde dê para mirar."
+		],
+		"title": "Guardas no telhado"
+	},
+	{
 		"build": 115,
 		"items": [
 			"Agora são 13 picaretas, uma por mina: começa na de bronze, passa para a de ferro e vai até a de diamante negro.",
@@ -132,12 +139,5 @@
 			"Não dá mais para atravessar o robô da árvore de linha nem a placa da ilha."
 		],
 		"title": "Mãos à obra"
-	},
-	{
-		"build": 101,
-		"items": [
-			"Corrigido: às vezes, ao entrar na ilha especial, o jogo mandava você de volta para a sua ilha. Acontecia quando ele se atualizava no meio do caminho."
-		],
-		"title": "Viagem até o fim"
 	}
 ]
