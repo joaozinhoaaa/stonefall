@@ -1,5 +1,14 @@
 [
 	{
+		"build": 113,
+		"items": [
+			"Um canteiro de obras apareceu no mar: com a mina de fósforo aberta, fale com o Mestre de obras na praia e compre a plataforma de petróleo.",
+			"Você assiste à plataforma sendo montada, e quem estiver na sua ilha vê junto.",
+			"Os terrenos do rubi e da safira agora ficam atrás da fábrica: a Praia da fábrica e, depois dela, a Praia do poente."
+		],
+		"title": "Plataforma de petróleo"
+	},
+	{
 		"build": 112,
 		"items": [
 			"Itens que só a fábrica faz: fuzil, desativador, kit de conserto, colete reforçado e galão grande. Eles aparecem na mesa de craft com um selo.",
@@ -125,12 +134,5 @@
 			"Quem começa agora não nasce com a picareta na mão: ela está no chão, em frente à casa. Dê o nome à ilha, pegue a picareta e aí sim abra a primeira mina."
 		],
 		"title": "A primeira picareta"
-	},
-	{
-		"build": 98,
-		"items": [
-			"O aviso de atualização agora só desce quando as novidades da versão já estão aqui em Esc, Novidades."
-		],
-		"title": "Novidades sempre em dia"
 	}
 ]
