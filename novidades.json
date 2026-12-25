@@ -1,5 +1,13 @@
 [
 	{
+		"build": 94,
+		"items": [
+			"Mapa do tesouro: minerando à mão, você pode achar pedaços de um mapa antigo. Junte três, siga o pergaminho até o X e abra o baú escondido na sua ilha!",
+			"No fundo da mina de bronze apareceu uma grade trancada: libere a mina de carvão por $ 75 e veja o que tem lá dentro."
+		],
+		"title": "Mapa do tesouro e mina de carvão"
+	},
+	{
 		"build": 93,
 		"items": [
 			"Dê um nome à sua ilha: ele aparece na placa de madeira do cais, no mapa e para quem visita. Para trocar, aperte E na placa.",
@@ -152,21 +160,5 @@
 			"Cuidado: a lava queima quem encostar, e quem morre nela perde tudo da mochila."
 		],
 		"title": "Ferreiro de verdade e lava que queima"
-	},
-	{
-		"build": 79,
-		"items": [
-			"As minas entraram em ordem: bronze, ouro, esmeralda, jade e fósforo na ilha; da de topázio à de diamante negro, nas expansões.",
-			"Cada expansão tem o seu preço: quanto melhor a mina, mais caro o terreno.",
-			"Você já tinha mina de rubi ou de diamante? O que pagou a mais voltou em dinheiro. Robôs e melhorias continuam na mina.",
-			"Os robôs agora têm nível! Cada batida na pedra dá XP, e a plaquinha em cima deles mostra a barra.",
-			"Robô de nível alto trabalha mais rápido e traz mais minério. Do nível 5 em diante, às vezes acha minério de outra mina sua.",
-			"Veja o nível e os bônus de cada robô no Gerente dos Trabalhadores.",
-			"Robô aguenta muito mais: agora são de 4 a 6 horas de trabalho até quebrar sozinho.",
-			"Bancada das minas: o carrinho tem um caminho só, com um botão para o próximo passo.",
-			"Monte a linha inteira de uma vez. O que você já tem é descontado, e ninguém perde melhorias.",
-			"Seu boneco se inclina e pega o minério da caixa com a mão antes de guardar na mochila."
-		],
-		"title": "Robôs com nível e minas em ordem"
 	}
 ]
