@@ -1,5 +1,12 @@
 [
 	{
+		"build": 110,
+		"items": [
+			"O primeiro robô da mina de ouro agora custa $ 120."
+		],
+		"title": "Robô da mina de ouro"
+	},
+	{
 		"build": 109,
 		"items": [
 			"Correndo, o braço balança inteiro, com o cotovelo dobrado. Ele não estica mais.",
@@ -122,16 +129,5 @@
 			"Olhando para baixo enquanto anda, a mão não atravessa mais a barriga nem a perna."
 		],
 		"title": "A casa que cresce com você"
-	},
-	{
-		"build": 95,
-		"items": [
-			"Nova forja no caminho da casa: junte minério e carvão, bata o metal na bigorna e faça barras, trilhos, carrinho e picaretas melhores.",
-			"Picareta gastando? Conserte na forja com um pouco de minério, sem gastar dinheiro. O ferreiro continua consertando também.",
-			"Um barqueiro aparece no seu cais com as encomendas do dia: entregue minérios, ganhe um pouco mais e veja ele sumir na névoa. Só para quem quiser um extra.",
-			"Cuidado com a praia: chegando rápido demais o barco encalha na areia, e aí é descer e empurrar (com um amigo vai mais rápido!).",
-			"Seus barcos e os do seu grupo aparecem no mapa. Se o barco já está na ilha, o vendedor do cais mostra onde."
-		],
-		"title": "Forja, encomendas e barco na areia"
 	}
 ]
