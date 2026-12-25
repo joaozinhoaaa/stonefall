@@ -1,5 +1,13 @@
 [
 	{
+		"build": 100,
+		"items": [
+			"Na primeira vez que a sua picareta quebra, as dicas, a seta e a placa de metas passam a mostrar só como consertar: aonde ir, quanto custa e o que apertar.",
+			"Se você já tem a forja e o material, a seta leva até ela, sem gastar dinheiro."
+		],
+		"title": "Quebrou? Conserte!"
+	},
+	{
 		"build": 99,
 		"items": [
 			"Quem começa agora não nasce com a picareta na mão: ela está no chão, em frente à casa. Dê o nome à ilha, pegue a picareta e aí sim abra a primeira mina."
@@ -133,20 +141,5 @@
 			"Placa de madeira nova no alto da tela com a ilha em que você está e as regras dela."
 		],
 		"title": "Organizador, vendedor e cara nova"
-	},
-	{
-		"build": 85,
-		"items": [
-			"Nova árvore de linha na sua ilha: libere, compre a tesoura na loja e colha o algodão, ou ponha até 2 robôs para colher por você.",
-			"A linha agora entra na bandana, no remédio de estamina e no colete.",
-			"Só o R vira as peças da fábrica: a bolinha do mouse voltou a trocar o item da mão.",
-			"Minas e terrenos agora seguem a ordem: para comprar o próximo, é preciso já ter liberado a mina anterior.",
-			"Ao entrar num servidor aparece sempre o nome dele, nunca o endereço.",
-			"O primeiro robô de cada mina continua barato; do segundo em diante, cada um custa bem mais.",
-			"Gerente dos Trabalhadores com duas abas: comprar robô e gerenciar, um robô de cada vez.",
-			"A dica de guardar no baú só aparece quando você tem o que guardar.",
-			"Chegar de barco ou nadando na ilha de um amigo ficou bem mais suave: a ilha já está completa quando você pisa no cais."
-		],
-		"title": "Árvore de linha e chegada nas ilhas"
 	}
 ]
