@@ -1,5 +1,16 @@
 [
 	{
+		"build": 89,
+		"items": [
+			"O salário dos robôs agora desce numa placa de madeira pendurada nas correntes, igual ao aviso de atualização.",
+			"A dica de baixo (\"Seu dinheiro já dá…\") ganhou uma plaquinha de madeira.",
+			"A primeira picareta melhor ficou bem mais barata: $ 40, 2 ferros e 5 bronzes.",
+			"O aviso de atualização só desce quando a versão nova já está baixada no seu PC: é só reiniciar.",
+			"Pegou algo de um baú? Uma plaquinha embaixo à direita mostra o item e a quantidade."
+		],
+		"title": "Placas de madeira e atualização mais esperta"
+	},
+	{
 		"build": 88,
 		"items": [
 			"A árvore de linha mudou para a subida do morro da esmeralda, com cerca, porteira e uma bancada embaixo da placa.",
@@ -162,12 +173,5 @@
 			"Correndo e olhando para baixo, o pescoço não aparece mais."
 		],
 		"title": "Cais da ilha especial"
-	},
-	{
-		"build": 74,
-		"items": [
-			"As caixas na frente da fábrica não ficam mais voando."
-		],
-		"title": "Caixas no lugar"
 	}
 ]
