@@ -1,5 +1,15 @@
 [
 	{
+		"build": 96,
+		"items": [
+			"Sua casa agora cresce com você: a cada 5 níveis, até o 50, os trabalhadores chegam e constroem uma parte nova, do quarto ao mirante no alto da torre!",
+			"Vender minério na barraca também dá XP.",
+			"Cuidado com o teto: de vez em quando um corredor da mina desmorona. Quebre as pedras com a picareta para abrir a passagem e pegar os minérios que ficaram ali.",
+			"Olhando para baixo enquanto anda, a mão não atravessa mais a barriga nem a perna."
+		],
+		"title": "A casa que cresce com você"
+	},
+	{
 		"build": 95,
 		"items": [
 			"Nova forja no caminho da casa: junte minério e carvão, bata o metal na bigorna e faça barras, trilhos, carrinho e picaretas melhores.",
@@ -153,12 +163,5 @@
 			"\"Jogar agora\" não pisca mais a tela quando não há servidor no ar."
 		],
 		"title": "Salas para 8"
-	},
-	{
-		"build": 81,
-		"items": [
-			"O servidor do Stonefall está de mudança para uma máquina que fica ligada o dia inteiro."
-		],
-		"title": "Servidor 24 horas"
 	}
 ]
