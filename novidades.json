@@ -1,5 +1,14 @@
 [
 	{
+		"build": 121,
+		"items": [
+			"Os robôs não ficam mais presos andando ao lado do carrinho da mina.",
+			"Agora dá para vender e comprar também por trás das barracas.",
+			"O ferreiro mudou de lugar e agora fica de frente para a casa. A bancada da mina de ouro ficou ao lado da mina, virada para a estrada."
+		],
+		"title": "Robôs sem travar no carrinho"
+	},
+	{
 		"build": 120,
 		"items": [
 			"A ilha foi refeita: a casa fica no meio, a venda e a loja ficam em frente à mina de bronze e o ferreiro na beira da estrada do cais.",
@@ -122,13 +131,5 @@
 			"Entrar na ilha ficou mais rápido, e salvar pesa menos."
 		],
 		"title": "Jogo mais leve"
-	},
-	{
-		"build": 106,
-		"items": [
-			"A mão foi refeita: unhas de verdade, dobras nos dedos, nós, veias e pele que reage à luz.",
-			"Segurando minério, a mão agora abre em volta da pedra, em vez de sumir dentro dela."
-		],
-		"title": "Mão de verdade"
 	}
 ]
