@@ -1,5 +1,15 @@
 [
 	{
+		"build": 120,
+		"items": [
+			"A ilha foi refeita: a casa fica no meio, a venda e a loja ficam em frente à mina de bronze e o ferreiro na beira da estrada do cais.",
+			"A casa ganhou um cercado com duas porteiras, uma para o bronze e outra para as lojas e o cais. Ele cresce de graça junto com a casa.",
+			"Dá para trocar o cercado na plaquinha da porteira da frente: madeira reforçada, pedra e ferro, cada um mais difícil de invadir.",
+			"Seus robôs e guardas abrem as porteiras sozinhos. Quem é de fora precisa pular ou quebrar."
+		],
+		"title": "Ilha nova, com cercado"
+	},
+	{
 		"build": 119,
 		"items": [
 			"A roleta do dia agora fica na praça da ilha principal, e aparece no mapa.",
@@ -120,20 +130,5 @@
 			"Segurando minério, a mão agora abre em volta da pedra, em vez de sumir dentro dela."
 		],
 		"title": "Mão de verdade"
-	},
-	{
-		"build": 105,
-		"items": [
-			"Desmoronamento: não trava mais o jogo e agora fecha o caminho de verdade, até o teto. Uma seta mostra onde quebrar.",
-			"A mina de carvão solta bem mais carvão e menos pedra, e virou meta antes da mina de ouro.",
-			"Toda martelada dos robôs na pedra faz barulho, e a rachadura tem o som dela.",
-			"Robôs mineradores e vigias agora podem ser guardados no baú de casa. Ladrão não leva robô guardado.",
-			"O Gerente dos Trabalhadores ganhou a oficina nova, com o robozinho ao vivo e as melhorias ligadas ao corpo dele. Comprar robô, só na mesa lá em cima.",
-			"O organizador da ilha tem duas divisões: vigias e seguranças, e automações da base.",
-			"O robô vendedor agora recebe salário: $ 100 a cada 10 minutos ligado.",
-			"O menu do ferreiro cabe inteiro na janela pequena. Não sabe como melhorar a picareta? Aperte H.",
-			"No primeiro giro da vida, a roleta dá XP ou 10 moedas. Os prêmios grandes ficam para os próximos dias."
-		],
-		"title": "Pedra, carvão e salário"
 	}
 ]
