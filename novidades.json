@@ -1,5 +1,16 @@
 [
 	{
+		"build": 118,
+		"items": [
+			"As ilhas dos jogadores agora formam um círculo em volta da ilha principal, todas à mesma distância e bem espalhadas.",
+			"O guarda com fuzil atira em rajada: 30 tiros, recarrega e atira de novo. Fuja enquanto ele recarrega!",
+			"O quarto da casa ficou completo: cama, baú e uma cômoda para guardar coisas. A cena da casa crescendo começa sem engasgar.",
+			"A plataforma de petróleo saiu do mapa por enquanto.",
+			"A meta dos vigias agora conta ao chegar perto de qualquer um deles."
+		],
+		"title": "Ilhas em círculo e guardas de fuzil"
+	},
+	{
 		"build": 117,
 		"items": [
 			"Ir à ilha especial não fecha mais a sua ilha: ela continua no servidor, e a sua vaga fica guardada até você voltar."
@@ -124,14 +135,5 @@
 			"A corrida foi refeita: o punho não entorta mais e o balanço acompanha os passos."
 		],
 		"title": "Mão nova"
-	},
-	{
-		"build": 103,
-		"items": [
-			"O organizador da ilha foi refeito: agora é uma oficina, com o robô ao vivo no meio e todos os outros na prateleira. Clique num deles para trocar e arraste para girar.",
-			"Ligue e desligue na alavanca, mude a rota na seta de madeira e troque o jeito de trabalhar com um clique.",
-			"Os robôs que você ainda não tem aparecem como sombra, com o preço."
-		],
-		"title": "Oficina dos robôs"
 	}
 ]
