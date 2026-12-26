@@ -1,5 +1,13 @@
 [
 	{
+		"build": 119,
+		"items": [
+			"A roleta do dia agora fica na praça da ilha principal, e aparece no mapa.",
+			"Se você ainda não girou hoje, uma plaquinha avisa em cima da sua meta."
+		],
+		"title": "A roleta foi para a ilha principal"
+	},
+	{
 		"build": 118,
 		"items": [
 			"As ilhas dos jogadores agora formam um círculo em volta da ilha principal, todas à mesma distância e bem espalhadas.",
@@ -127,13 +135,5 @@
 			"No primeiro giro da vida, a roleta dá XP ou 10 moedas. Os prêmios grandes ficam para os próximos dias."
 		],
 		"title": "Pedra, carvão e salário"
-	},
-	{
-		"build": 104,
-		"items": [
-			"A sua mão ficou mais real: dedos arredondados, unhas, dobras e pele, e agora ela fecha direito no cabo.",
-			"A corrida foi refeita: o punho não entorta mais e o balanço acompanha os passos."
-		],
-		"title": "Mão nova"
 	}
 ]
