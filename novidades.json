@@ -1,5 +1,14 @@
 [
 	{
+		"build": 123,
+		"items": [
+			"No ferreiro, a forja agora só faz barras, trilhos e carrinho.",
+			"Melhorar e consertar a picareta ficou tudo na aba Picareta, com minério ou com barras.",
+			"A pedra da mina de jade voltou a encostar no chão."
+		],
+		"title": "Picareta só na parte da picareta"
+	},
+	{
 		"build": 122,
 		"items": [
 			"O ferreiro chegou para o lado e não fica mais em cima da areia do caminho."
@@ -123,12 +132,5 @@
 			"No Gerente dos Trabalhadores, o robozinho fica parado, com as marcas amarelas no lugar. Arraste para girar."
 		],
 		"title": "Braço firme na corrida"
-	},
-	{
-		"build": 108,
-		"items": [
-			"O corrimão da escada da roleta agora segura você dos dois lados."
-		],
-		"title": "Escada da roleta"
 	}
 ]
