@@ -1,5 +1,12 @@
 [
 	{
+		"build": 122,
+		"items": [
+			"O ferreiro chegou para o lado e não fica mais em cima da areia do caminho."
+		],
+		"title": "Ferreiro fora do caminho"
+	},
+	{
 		"build": 121,
 		"items": [
 			"Os robôs não ficam mais presos andando ao lado do carrinho da mina.",
@@ -123,13 +130,5 @@
 			"O corrimão da escada da roleta agora segura você dos dois lados."
 		],
 		"title": "Escada da roleta"
-	},
-	{
-		"build": 107,
-		"items": [
-			"O jogo ficou bem mais leve em ilha grande, com muitos robôs: mais quadros por segundo e menos engasgos.",
-			"Entrar na ilha ficou mais rápido, e salvar pesa menos."
-		],
-		"title": "Jogo mais leve"
 	}
 ]
