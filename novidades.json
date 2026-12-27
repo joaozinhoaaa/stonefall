@@ -1,5 +1,17 @@
 [
 	{
+		"build": 133,
+		"items": [
+			"Cada mina pode ter até seis robôs mineradores: o gerente dela vende dois lugares extras, e são caros.",
+			"Todas as minas têm oito pedras a mais: duas no salão e seis nas salas dos túneis.",
+			"A mochilinha agora é de cada robô: você melhora a de um por vez. Os que você já tem ficam com a que tinham.",
+			"O barqueiro das encomendas diz quanto paga, e você pode recusar as que não quiser.",
+			"Ficou fácil pôr gasolina: com o galão na mão, basta olhar para a parte de trás do barco, também do cais.",
+			"Saiu do mapa a interrogação em cima das ilhas que você ainda não conhece."
+		],
+		"title": "Mais robôs na mina"
+	},
+	{
 		"build": 132,
 		"items": [
 			"A cratera da ilha especial agora tem uma descida: lá embaixo há uma caverna com lava, ametistas e opalas.",
@@ -141,16 +153,5 @@
 			"Se você ainda não girou hoje, uma plaquinha avisa em cima da sua meta."
 		],
 		"title": "A roleta foi para a ilha principal"
-	},
-	{
-		"build": 118,
-		"items": [
-			"As ilhas dos jogadores agora formam um círculo em volta da ilha principal, todas à mesma distância e bem espalhadas.",
-			"O guarda com fuzil atira em rajada: 30 tiros, recarrega e atira de novo. Fuja enquanto ele recarrega!",
-			"O quarto da casa ficou completo: cama, baú e uma cômoda para guardar coisas. A cena da casa crescendo começa sem engasgar.",
-			"A plataforma de petróleo saiu do mapa por enquanto.",
-			"A meta dos vigias agora conta ao chegar perto de qualquer um deles."
-		],
-		"title": "Ilhas em círculo e guardas de fuzil"
 	}
 ]
