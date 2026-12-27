@@ -1,5 +1,13 @@
 [
 	{
+		"build": 128,
+		"items": [
+			"A aba Melhorias da bancada da mina agora também aumenta o carrinho: ele traz mais minério em cada viagem.",
+			"A meta de formar grupo com alguém saiu: dá para seguir todas as metas jogando sozinho."
+		],
+		"title": "Carrinho maior"
+	},
+	{
 		"build": 127,
 		"items": [
 			"Na bancada da mina há uma aba nova, Caixas: aumente o caixote do fundo, onde os robôs deixam o minério, e o baú de cima, onde o carrinho descarrega.",
@@ -124,14 +132,5 @@
 			"Ao liberar uma mina, as tábuas caem e o minério salta na tela."
 		],
 		"title": "Bancada das minas"
-	},
-	{
-		"build": 113,
-		"items": [
-			"Um canteiro de obras apareceu no mar: com a mina de fósforo aberta, fale com o Mestre de obras na praia e compre a plataforma de petróleo.",
-			"Você assiste à plataforma sendo montada, e quem estiver na sua ilha vê junto.",
-			"Os terrenos do rubi e da safira agora ficam atrás da fábrica: a Praia da fábrica e, depois dela, a Praia do poente."
-		],
-		"title": "Plataforma de petróleo"
 	}
 ]
