@@ -1,5 +1,16 @@
 [
 	{
+		"build": 126,
+		"items": [
+			"O mapa do tesouro completo agora mostra onde você está, o caminho até o X e quantos metros faltam.",
+			"Os robôs agora podem achar um pedaço de ferro quando quebram uma pedra (10% de chance). Ele fica na caixa da mina.",
+			"Quanto melhor a sua picareta, maior a chance de vir pedaço de ferro nas pedras que você quebra.",
+			"O ferro que sai das minas agora se chama pedaço de ferro; a barra de ferro continua sendo feita no ferreiro.",
+			"A entrada do jogo ficou mais leve: em PC fraco, a abertura e a chegada a cavalo aliviam sozinhas."
+		],
+		"title": "Siga o mapa do tesouro"
+	},
+	{
 		"build": 125,
 		"items": [
 			"Quem chega na ilha pela primeira vez agora vem a cavalo pela estrada de terra, e não mais no carrinho de trilho.",
@@ -123,14 +134,5 @@
 			"No Gerente dos Trabalhadores, uma placa de madeira mostra a vantagem do nível de cada robô e o que melhora no próximo."
 		],
 		"title": "Só na fábrica"
-	},
-	{
-		"build": 111,
-		"items": [
-			"Os robôs das minas ficaram bem mais caros: o primeiro custa metade do preço da mina.",
-			"Cavar em mina melhor dá mais XP: 10% a mais a cada mina.",
-			"O salão da mina de bronze ganhou mais 4 pedras de minério."
-		],
-		"title": "Robôs e bronze"
 	}
 ]
