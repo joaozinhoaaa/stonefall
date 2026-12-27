@@ -1,5 +1,13 @@
 [
 	{
+		"build": 125,
+		"items": [
+			"Quem chega na ilha pela primeira vez agora vem a cavalo pela estrada de terra, e não mais no carrinho de trilho.",
+			"O cavalo para na porteira, espera um pouco e volta sozinho pela estrada."
+		],
+		"title": "Chegada a cavalo"
+	},
+	{
 		"build": 124,
 		"items": [
 			"As folhas abertas, os postes e a plaquinha da porteira da casa agora seguram quem anda: não dá mais para atravessar.",
@@ -124,12 +132,5 @@
 			"O salão da mina de bronze ganhou mais 4 pedras de minério."
 		],
 		"title": "Robôs e bronze"
-	},
-	{
-		"build": 110,
-		"items": [
-			"O primeiro robô da mina de ouro agora custa $ 120."
-		],
-		"title": "Robô da mina de ouro"
 	}
 ]
