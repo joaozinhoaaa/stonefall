@@ -1,5 +1,21 @@
 [
 	{
+		"build": 132,
+		"items": [
+			"A cratera da ilha especial agora tem uma descida: lá embaixo há uma caverna com lava, ametistas e opalas.",
+			"No gerente dos robôs da mina, escolha o que eles guardam: pedra, minério ou os dois. O que você não quer eles jogam fora.",
+			"Os robôs da árvore de linha ganharam melhorias: pernas, tesoura e fio duplo.",
+			"A porteira fica como você deixou, aberta ou fechada, mesmo saindo e voltando. O vigia só abre uma fechada se for passar por ela, e ela fecha atrás dele.",
+			"Nas encomendas do dia, se você mandar pegar do baú, o barqueiro vai até a sua casa, abre a porta, pega no baú e volta com o caixote.",
+			"O Gerente dos Trabalhadores ganhou no alto a divisão Robô de transporte. Lá você escolhe quando ele sobe com o carrinho: 25%, 50%, 75% ou cheio.",
+			"A oficina, o cômodo que a casa ganha no nível 10, agora tem um baú.",
+			"Ao sair da ilha especial, você volta no cais dela, do lado do seu barco.",
+			"Quando alguém entra com uma versão mais nova, o servidor avisa todo mundo, reinicia e volta atualizado. Só entra quem está na versão dele.",
+			"Levar vários tiros seguidos pesa menos no jogo de quem está apanhando."
+		],
+		"title": "Caverna embaixo da ilha especial"
+	},
+	{
 		"build": 131,
 		"items": [
 			"Um robô só para o transporte leva o minério até o carrinho e sobe com ele. Os mineradores não param mais para isso.",
@@ -136,12 +152,5 @@
 			"A meta dos vigias agora conta ao chegar perto de qualquer um deles."
 		],
 		"title": "Ilhas em círculo e guardas de fuzil"
-	},
-	{
-		"build": 117,
-		"items": [
-			"Ir à ilha especial não fecha mais a sua ilha: ela continua no servidor, e a sua vaga fica guardada até você voltar."
-		],
-		"title": "A sua ilha espera por você"
 	}
 ]
