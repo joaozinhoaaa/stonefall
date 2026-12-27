@@ -1,5 +1,17 @@
 [
 	{
+		"build": 141,
+		"items": [
+			"Os robôs de guarda ganharam uma placa igual à dos mineiros: nível, nome, vida e escudo, tudo fácil de ler.",
+			"No mapa, de longe, a ilha mostra só a casa, as minas abertas e você. Aproxime com a roda do mouse para ver o resto.",
+			"Página inicial nova, com a foto da mina.",
+			"A ilha especial agora é uma só, para quem vai sozinho ou em grupo.",
+			"O menu do Esc e a mesa de craft ficaram transparentes: dá para continuar vendo o jogo atrás.",
+			"A Loja do menu do Esc chega em breve. As roupas continuam no guarda-roupa do quarto."
+		],
+		"title": "Guarda e mapa mais claros"
+	},
+	{
 		"build": 140,
 		"items": [
 			"A pólvora ficou mais difícil: 10 agora levam 15 de fósforo e 10 de pedra.",
@@ -9,7 +21,7 @@
 			"E ficou bem mais grossa, na mão e no ar.",
 			"O alarme das minas e o desativador saíram do jogo. Quem tinha algum recebe o valor em dinheiro.",
 			"A janela da máquina da fábrica não abre mais torta nem sai da tela.",
-			"Menu do Esc novo, com a foto da mina, e a loja de roupas agora também abre por ele.",
+			"Menu do Esc novo, com a foto da mina.",
 			"Mar mais bonito na qualidade Bonita: a ilha aparece refletida na água.",
 			"Mochila cheia na hora de fabricar: agora o jogo avisa em qual baú a peça foi parar.",
 			"Vendeu o que estava na mão? Agora some da mão na hora.",
@@ -237,16 +249,5 @@
 			"Acabou o aviso toda vez que alguém ia para a ilha especial."
 		],
 		"title": "Caixas maiores na mina"
-	},
-	{
-		"build": 126,
-		"items": [
-			"O mapa do tesouro completo agora mostra onde você está, o caminho até o X e quantos metros faltam.",
-			"Os robôs agora podem achar um pedaço de ferro quando quebram uma pedra (10% de chance). Ele fica na caixa da mina.",
-			"Quanto melhor a sua picareta, maior a chance de vir pedaço de ferro nas pedras que você quebra.",
-			"O ferro que sai das minas agora se chama pedaço de ferro; a barra de ferro continua sendo feita no ferreiro.",
-			"A entrada do jogo ficou mais leve: em PC fraco, a abertura e a chegada a cavalo aliviam sozinhas."
-		],
-		"title": "Siga o mapa do tesouro"
 	}
 ]
