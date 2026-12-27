@@ -1,8 +1,15 @@
 [
 	{
+		"build": 143,
+		"items": [
+			"Discord: não mostra mais em que lugar do jogo você está, só o nome, o nível e quantas pessoas tem na sala."
+		],
+		"title": "Discord sem o lugar"
+	},
+	{
 		"build": 142,
 		"items": [
-			"Quem joga com o Discord aberto agora mostra o Stonefall no perfil: o que está fazendo, o nível e quantas pessoas tem na sala.",
+			"Quem joga com o Discord aberto agora mostra o Stonefall no perfil: o nível e quantas pessoas tem na sala.",
 			"Não quer mostrar? Desligue em Configurações, em \"Mostrar no Discord\"."
 		],
 		"title": "Stonefall no Discord"
@@ -238,13 +245,5 @@
 			"Os vigias ficam bravos de verdade com quem invade a ilha."
 		],
 		"title": "Porta no quarto e minério com sentido"
-	},
-	{
-		"build": 128,
-		"items": [
-			"A aba Melhorias da bancada da mina agora também aumenta o carrinho: ele traz mais minério em cada viagem.",
-			"A meta de formar grupo com alguém saiu: dá para seguir todas as metas jogando sozinho."
-		],
-		"title": "Carrinho maior"
 	}
 ]
