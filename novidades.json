@@ -1,5 +1,16 @@
 [
 	{
+		"build": 127,
+		"items": [
+			"Na bancada da mina há uma aba nova, Caixas: aumente o caixote do fundo, onde os robôs deixam o minério, e o baú de cima, onde o carrinho descarrega.",
+			"O caixote do fundo agora tem limite: começa em 300 e chega a 5.000. O que já estava dentro dele continua lá.",
+			"Sair e entrar no jogo não enche mais a vida: você volta com a vida que tinha, e sangrando se estava sangrando.",
+			"O robô não passa mais no caixote à toa: quando a pedra quebra, ele vai direto para a mais perto e só volta para despejar.",
+			"Acabou o aviso toda vez que alguém ia para a ilha especial."
+		],
+		"title": "Caixas maiores na mina"
+	},
+	{
 		"build": 126,
 		"items": [
 			"O mapa do tesouro completo agora mostra onde você está, o caminho até o X e quantos metros faltam.",
@@ -122,17 +133,5 @@
 			"Os terrenos do rubi e da safira agora ficam atrás da fábrica: a Praia da fábrica e, depois dela, a Praia do poente."
 		],
 		"title": "Plataforma de petróleo"
-	},
-	{
-		"build": 112,
-		"items": [
-			"Itens que só a fábrica faz: fuzil, desativador, kit de conserto, colete reforçado e galão grande. Eles aparecem na mesa de craft com um selo.",
-			"O salão principal de todas as minas ganhou mais 4 pedras de minério.",
-			"Toda mina dá ferro, e quanto melhor a mina, mais ferro aparece.",
-			"O jogo agora fecha na hora.",
-			"O primeiro mapa do tesouro agora sai rápido, em uns 10 minutos minerando.",
-			"No Gerente dos Trabalhadores, uma placa de madeira mostra a vantagem do nível de cada robô e o que melhora no próximo."
-		],
-		"title": "Só na fábrica"
 	}
 ]
