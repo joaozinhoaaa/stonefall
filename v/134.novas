@@ -1,0 +1,162 @@
+[
+	{
+		"build": 134,
+		"items": [
+			"O barqueiro das encomendas volta uns 5 minutos depois de ir embora. Se você entregou tudo, ele traz outra lista.",
+			"Na ilha especial o barco não espera mais no cais: chame por ele e aguarde 20 segundos. Quem está perto ouve o sino.",
+			"Para sair da ilha especial é preciso ficar 15 segundos sem levar dano nem atacar.",
+			"Melhorar o carrinho não aumenta mais o baú de cima: cada um tem a sua melhoria. O espaço que você já tinha continua.",
+			"No gerente, cada robozinho da mina agora tem a própria escolha do que pega: tudo, só minério ou só pedra.",
+			"O barco ganhou buzina: aperte G pilotando. A do iate é mais grossa, e quem está por perto ouve.",
+			"A Loja de trocas voltou a caber inteira na tela, com o botão de anunciar."
+		],
+		"title": "O barqueiro vem mais vezes"
+	},
+	{
+		"build": 133,
+		"items": [
+			"Cada mina pode ter até seis robôs mineradores: o gerente dela vende dois lugares extras, e são caros.",
+			"Todas as minas têm oito pedras a mais: duas no salão e seis nas salas dos túneis.",
+			"A mochilinha agora é de cada robô: você melhora a de um por vez. Os que você já tem ficam com a que tinham.",
+			"O barqueiro das encomendas diz quanto paga, e você pode recusar as que não quiser.",
+			"Ficou fácil pôr gasolina: com o galão na mão, basta olhar para a parte de trás do barco, também do cais.",
+			"Saiu do mapa a interrogação em cima das ilhas que você ainda não conhece."
+		],
+		"title": "Mais robôs na mina"
+	},
+	{
+		"build": 132,
+		"items": [
+			"A cratera da ilha especial agora tem uma descida: lá embaixo há uma caverna com lava, ametistas e opalas.",
+			"No gerente dos robôs da mina, escolha o que eles guardam: pedra, minério ou os dois. O que você não quer eles jogam fora.",
+			"Os robôs da árvore de linha ganharam melhorias: pernas, tesoura e fio duplo.",
+			"A porteira fica como você deixou, aberta ou fechada, mesmo saindo e voltando. O vigia só abre uma fechada se for passar por ela, e ela fecha atrás dele.",
+			"Nas encomendas do dia, se você mandar pegar do baú, o barqueiro vai até a sua casa, abre a porta, pega no baú e volta com o caixote.",
+			"O Gerente dos Trabalhadores ganhou no alto a divisão Robô de transporte. Lá você escolhe quando ele sobe com o carrinho: 25%, 50%, 75% ou cheio.",
+			"A oficina, o cômodo que a casa ganha no nível 10, agora tem um baú.",
+			"Ao sair da ilha especial, você volta no cais dela, do lado do seu barco.",
+			"Quando alguém entra com uma versão mais nova, o servidor avisa todo mundo, reinicia e volta atualizado. Só entra quem está na versão dele.",
+			"Levar vários tiros seguidos pesa menos no jogo de quem está apanhando."
+		],
+		"title": "Caverna embaixo da ilha especial"
+	},
+	{
+		"build": 131,
+		"items": [
+			"Um robô só para o transporte leva o minério até o carrinho e sobe com ele. Os mineradores não param mais para isso.",
+			"O caixote do fundo virou a reserva: enquanto o carrinho está fora, os robôs guardam nele, e depois tudo vai para o vagão.",
+			"Caixas e carrinho agora se melhoram num lugar só, na aba Melhorias. No quarto degrau do carrinho vem um segundo vagão.",
+			"Morreu com gente de fora na sua ilha? Você acorda em 30 segundos, depois em 1 minuto, e daí em diante em 3. Sem invasor, continuam os 10 segundos.",
+			"Quem morre acorda sem a picareta: ela fica esperando no baú de casa.",
+			"A mesa de craft cabe também no quarto e nos outros cômodos novos da casa.",
+			"Faca, machadinho e picareta agora batem dentro da água.",
+			"Baixar uma versão nova enquanto você joga pesa menos no computador."
+		],
+		"title": "Robô transportador e invasão mais justa"
+	},
+	{
+		"build": 130,
+		"items": [
+			"O mapa começa coberto de névoa: só a sua ilha aparece. Pegue o barco e chegue perto das outras para descobrir cada uma.",
+			"O mapa não mostra mais quem entrou na sala nem quem saiu dela. As ilhas do seu grupo continuam à vista.",
+			"As ilhas agora formam um círculo, com todos os cais virados para o meio, onde ficam a ilha principal e a especial."
+		],
+		"title": "Névoa no mapa"
+	},
+	{
+		"build": 129,
+		"items": [
+			"O quarto ganhou uma porta: só você e o seu grupo abrem. Para invadir, vai mais um explosivo. O baú principal agora fica sempre na sala.",
+			"Picareta de ouro para frente: um preço só, e feita apenas com barras.",
+			"Os minérios das expansões agora fazem o fuzil, a coronha, o desativador, o colete reforçado e o galão grande. A munição de fuzil leva topázio e só a fábrica faz.",
+			"A mesa de craft faz todas as unidades que você pediu, mesmo com a tela fechada, e mostra quantas faltam.",
+			"Ninguém mais é avisado quando alguém entra ou sai da sala. Ao lado do seu nome aparece quantos estão nela.",
+			"Sair do jogo não perde mais o que os robôs levavam na mochilinha, e a mina se salva sozinha enquanto eles trabalham.",
+			"A plaquinha do robô mostra quanto ele carrega e quanto cabe.",
+			"Robô colocado na mina fica nela: não volta mais para a mochila nem vai para outra mina.",
+			"Os vigias ficam bravos de verdade com quem invade a ilha."
+		],
+		"title": "Porta no quarto e minério com sentido"
+	},
+	{
+		"build": 128,
+		"items": [
+			"A aba Melhorias da bancada da mina agora também aumenta o carrinho: ele traz mais minério em cada viagem.",
+			"A meta de formar grupo com alguém saiu: dá para seguir todas as metas jogando sozinho."
+		],
+		"title": "Carrinho maior"
+	},
+	{
+		"build": 127,
+		"items": [
+			"Na bancada da mina há uma aba nova, Caixas: aumente o caixote do fundo, onde os robôs deixam o minério, e o baú de cima, onde o carrinho descarrega.",
+			"O caixote do fundo agora tem limite: começa em 300 e chega a 5.000. O que já estava dentro dele continua lá.",
+			"Sair e entrar no jogo não enche mais a vida: você volta com a vida que tinha, e sangrando se estava sangrando.",
+			"O robô não passa mais no caixote à toa: quando a pedra quebra, ele vai direto para a mais perto e só volta para despejar.",
+			"Acabou o aviso toda vez que alguém ia para a ilha especial."
+		],
+		"title": "Caixas maiores na mina"
+	},
+	{
+		"build": 126,
+		"items": [
+			"O mapa do tesouro completo agora mostra onde você está, o caminho até o X e quantos metros faltam.",
+			"Os robôs agora podem achar um pedaço de ferro quando quebram uma pedra (10% de chance). Ele fica na caixa da mina.",
+			"Quanto melhor a sua picareta, maior a chance de vir pedaço de ferro nas pedras que você quebra.",
+			"O ferro que sai das minas agora se chama pedaço de ferro; a barra de ferro continua sendo feita no ferreiro.",
+			"A entrada do jogo ficou mais leve: em PC fraco, a abertura e a chegada a cavalo aliviam sozinhas."
+		],
+		"title": "Siga o mapa do tesouro"
+	},
+	{
+		"build": 125,
+		"items": [
+			"Quem chega na ilha pela primeira vez agora vem a cavalo pela estrada de terra, e não mais no carrinho de trilho.",
+			"O cavalo para na porteira, espera um pouco e volta sozinho pela estrada."
+		],
+		"title": "Chegada a cavalo"
+	},
+	{
+		"build": 124,
+		"items": [
+			"As folhas abertas, os postes e a plaquinha da porteira da casa agora seguram quem anda: não dá mais para atravessar.",
+			"O som dos passos ficou bem mais baixo."
+		],
+		"title": "Porteira firme e passos mais baixos"
+	},
+	{
+		"build": 123,
+		"items": [
+			"No ferreiro, a forja agora só faz barras, trilhos e carrinho.",
+			"Melhorar e consertar a picareta ficou tudo na aba Picareta, com minério ou com barras.",
+			"A pedra da mina de jade voltou a encostar no chão."
+		],
+		"title": "Picareta só na parte da picareta"
+	},
+	{
+		"build": 122,
+		"items": [
+			"O ferreiro chegou para o lado e não fica mais em cima da areia do caminho."
+		],
+		"title": "Ferreiro fora do caminho"
+	},
+	{
+		"build": 121,
+		"items": [
+			"Os robôs não ficam mais presos andando ao lado do carrinho da mina.",
+			"Agora dá para vender e comprar também por trás das barracas.",
+			"O ferreiro mudou de lugar e agora fica de frente para a casa. A bancada da mina de ouro ficou ao lado da mina, virada para a estrada."
+		],
+		"title": "Robôs sem travar no carrinho"
+	},
+	{
+		"build": 120,
+		"items": [
+			"A ilha foi refeita: a casa fica no meio, a venda e a loja ficam em frente à mina de bronze e o ferreiro na beira da estrada do cais.",
+			"A casa ganhou um cercado com duas porteiras, uma para o bronze e outra para as lojas e o cais. Ele cresce de graça junto com a casa.",
+			"Dá para trocar o cercado na plaquinha da porteira da frente: madeira reforçada, pedra e ferro, cada um mais difícil de invadir.",
+			"Seus robôs e guardas abrem as porteiras sozinhos. Quem é de fora precisa pular ou quebrar."
+		],
+		"title": "Ilha nova, com cercado"
+	}
+]
