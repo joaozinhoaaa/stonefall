@@ -1,5 +1,33 @@
 [
 	{
+		"build": 139,
+		"items": [
+			"Colete e capacete para você: faça na mesa de craft e vista na mochila, no boneco ao lado dela. Eles seguram parte do dano até quebrar.",
+			"Os reforçados se fazem na fábrica, e todo mundo vê o que você está usando.",
+			"Acessórios para as armas: mira red dot, mira de longo alcance, silenciador, empunhadura e carregador longo. Faça na mesa de craft e na fábrica.",
+			"Com a arma na mão, aperte V para encaixar e tirar as peças.",
+			"Arco com puxada de verdade: a mão busca a flecha, encaixa na corda e puxa até o rosto. Quem segura muito tempo treme, e ao soltar o arco dá um tranco.",
+			"Mirar com o arco já puxa a corda: atire com o outro botão, ou largue a mira para desistir sem gastar a flecha. Sem mirar, nada mudou.",
+			"A flecha deixa um rastro fino no ar e fica fincada por 30 segundos. Chegue perto e pegue de volta: quem pegar primeiro fica com ela.",
+			"Seus amigos agora ficam guardados no servidor, junto com a sua ilha: com o código de recuperação, eles voltam em outro PC.",
+			"Agora dá para usar o arco no barco também: sentado, pilotando ou no convés.",
+			"A flecha e o arco ficaram mais grossos e com mais acabamento.",
+			"Morreu? Agora você escolhe onde acordar: na sala, em outro cômodo da casa ou numa mina sua. Lugar com inimigo dentro aparece como \"Invadido\" e não dá para escolher.",
+			"Baú pequeno: faça na mesa de craft com pedra e ferro e ponha na descida das suas minas e no seu quarto. Guarda duas pilhas, para já acordar com arma, bala e curativo por perto.",
+			"Baú de itens na fábrica: compre na bancada, ponha onde quiser e guarde qualquer coisa nele, até 8 por fábrica. Ele não liga em esteira.",
+			"Embaixo do mar agora é mar de verdade: água por todo lado e um fundo de areia, com pedras e algas.",
+			"Munição um pouco mais difícil: a pólvora leva mais fósforo, e as balas agora levam também um pouco de ferro.",
+			"Tem um encarregado do lado da bancada da fábrica: fale com ele e veja, em primeira pessoa, como montar a sua linha de produção.",
+			"Os robôs de guarda agora usam arco e têm munição própria: clique no guarda para pôr balas ou flechas. Com pouca, ele vai sozinho buscar nos seus baús e na fábrica (menos no baú de entrada).",
+			"Sem munição em lugar nenhum, o guarda avisa você e luta de perto. Os guardas que você já tem começam cheios.",
+			"O invasor agora consegue quebrar o robô transportador, com arma, flecha, golpe, bomba ou no soco (demora mais): ele cai e solta a carga da viagem; conserte com dinheiro ou kit, ou espere 5 minutos que ele volta sozinho.",
+			"O barqueiro das encomendas agora dá a volta na ilha e some lá atrás, dentro das nuvens do fim do mar, em vez de desaparecer no meio da água.",
+			"Bandana mais rápida: machucado, aperte o número dela e você já começa a passar, sem clicar. Trocar de item cancela e não gasta.",
+			"O vendedor do cais está de cara nova."
+		],
+		"title": "Colete e mira"
+	},
+	{
 		"build": 138,
 		"items": [
 			"As roupas agora encaixam direito nos dois personagens: o chapéu não tampa mais os olhos, as alças da mochila seguem o corpo e a gola dos casacos ficou lisa, sem pontas sobrando."
@@ -205,13 +233,5 @@
 			"O cavalo para na porteira, espera um pouco e volta sozinho pela estrada."
 		],
 		"title": "Chegada a cavalo"
-	},
-	{
-		"build": 124,
-		"items": [
-			"As folhas abertas, os postes e a plaquinha da porteira da casa agora seguram quem anda: não dá mais para atravessar.",
-			"O som dos passos ficou bem mais baixo."
-		],
-		"title": "Porteira firme e passos mais baixos"
 	}
 ]
