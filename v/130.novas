@@ -1,0 +1,140 @@
+[
+	{
+		"build": 130,
+		"items": [
+			"O mapa começa coberto de névoa: só a sua ilha aparece. Pegue o barco e chegue perto das outras para descobrir cada uma.",
+			"O mapa não mostra mais quem entrou na sala nem quem saiu dela. As ilhas do seu grupo continuam à vista.",
+			"As ilhas agora formam um círculo, com todos os cais virados para o meio, onde ficam a ilha principal e a especial."
+		],
+		"title": "Névoa no mapa"
+	},
+	{
+		"build": 129,
+		"items": [
+			"O quarto ganhou uma porta: só você e o seu grupo abrem. Para invadir, vai mais um explosivo. O baú principal agora fica sempre na sala.",
+			"Picareta de ouro para frente: um preço só, e feita apenas com barras.",
+			"Os minérios das expansões agora fazem o fuzil, a coronha, o desativador, o colete reforçado e o galão grande. A munição de fuzil leva topázio e só a fábrica faz.",
+			"A mesa de craft faz todas as unidades que você pediu, mesmo com a tela fechada, e mostra quantas faltam.",
+			"Ninguém mais é avisado quando alguém entra ou sai da sala. Ao lado do seu nome aparece quantos estão nela.",
+			"Sair do jogo não perde mais o que os robôs levavam na mochilinha, e a mina se salva sozinha enquanto eles trabalham.",
+			"A plaquinha do robô mostra quanto ele carrega e quanto cabe.",
+			"Robô colocado na mina fica nela: não volta mais para a mochila nem vai para outra mina.",
+			"Os vigias ficam bravos de verdade com quem invade a ilha."
+		],
+		"title": "Porta no quarto e minério com sentido"
+	},
+	{
+		"build": 128,
+		"items": [
+			"A aba Melhorias da bancada da mina agora também aumenta o carrinho: ele traz mais minério em cada viagem.",
+			"A meta de formar grupo com alguém saiu: dá para seguir todas as metas jogando sozinho."
+		],
+		"title": "Carrinho maior"
+	},
+	{
+		"build": 127,
+		"items": [
+			"Na bancada da mina há uma aba nova, Caixas: aumente o caixote do fundo, onde os robôs deixam o minério, e o baú de cima, onde o carrinho descarrega.",
+			"O caixote do fundo agora tem limite: começa em 300 e chega a 5.000. O que já estava dentro dele continua lá.",
+			"Sair e entrar no jogo não enche mais a vida: você volta com a vida que tinha, e sangrando se estava sangrando.",
+			"O robô não passa mais no caixote à toa: quando a pedra quebra, ele vai direto para a mais perto e só volta para despejar.",
+			"Acabou o aviso toda vez que alguém ia para a ilha especial."
+		],
+		"title": "Caixas maiores na mina"
+	},
+	{
+		"build": 126,
+		"items": [
+			"O mapa do tesouro completo agora mostra onde você está, o caminho até o X e quantos metros faltam.",
+			"Os robôs agora podem achar um pedaço de ferro quando quebram uma pedra (10% de chance). Ele fica na caixa da mina.",
+			"Quanto melhor a sua picareta, maior a chance de vir pedaço de ferro nas pedras que você quebra.",
+			"O ferro que sai das minas agora se chama pedaço de ferro; a barra de ferro continua sendo feita no ferreiro.",
+			"A entrada do jogo ficou mais leve: em PC fraco, a abertura e a chegada a cavalo aliviam sozinhas."
+		],
+		"title": "Siga o mapa do tesouro"
+	},
+	{
+		"build": 125,
+		"items": [
+			"Quem chega na ilha pela primeira vez agora vem a cavalo pela estrada de terra, e não mais no carrinho de trilho.",
+			"O cavalo para na porteira, espera um pouco e volta sozinho pela estrada."
+		],
+		"title": "Chegada a cavalo"
+	},
+	{
+		"build": 124,
+		"items": [
+			"As folhas abertas, os postes e a plaquinha da porteira da casa agora seguram quem anda: não dá mais para atravessar.",
+			"O som dos passos ficou bem mais baixo."
+		],
+		"title": "Porteira firme e passos mais baixos"
+	},
+	{
+		"build": 123,
+		"items": [
+			"No ferreiro, a forja agora só faz barras, trilhos e carrinho.",
+			"Melhorar e consertar a picareta ficou tudo na aba Picareta, com minério ou com barras.",
+			"A pedra da mina de jade voltou a encostar no chão."
+		],
+		"title": "Picareta só na parte da picareta"
+	},
+	{
+		"build": 122,
+		"items": [
+			"O ferreiro chegou para o lado e não fica mais em cima da areia do caminho."
+		],
+		"title": "Ferreiro fora do caminho"
+	},
+	{
+		"build": 121,
+		"items": [
+			"Os robôs não ficam mais presos andando ao lado do carrinho da mina.",
+			"Agora dá para vender e comprar também por trás das barracas.",
+			"O ferreiro mudou de lugar e agora fica de frente para a casa. A bancada da mina de ouro ficou ao lado da mina, virada para a estrada."
+		],
+		"title": "Robôs sem travar no carrinho"
+	},
+	{
+		"build": 120,
+		"items": [
+			"A ilha foi refeita: a casa fica no meio, a venda e a loja ficam em frente à mina de bronze e o ferreiro na beira da estrada do cais.",
+			"A casa ganhou um cercado com duas porteiras, uma para o bronze e outra para as lojas e o cais. Ele cresce de graça junto com a casa.",
+			"Dá para trocar o cercado na plaquinha da porteira da frente: madeira reforçada, pedra e ferro, cada um mais difícil de invadir.",
+			"Seus robôs e guardas abrem as porteiras sozinhos. Quem é de fora precisa pular ou quebrar."
+		],
+		"title": "Ilha nova, com cercado"
+	},
+	{
+		"build": 119,
+		"items": [
+			"A roleta do dia agora fica na praça da ilha principal, e aparece no mapa.",
+			"Se você ainda não girou hoje, uma plaquinha avisa em cima da sua meta."
+		],
+		"title": "A roleta foi para a ilha principal"
+	},
+	{
+		"build": 118,
+		"items": [
+			"As ilhas dos jogadores agora formam um círculo em volta da ilha principal, todas à mesma distância e bem espalhadas.",
+			"O guarda com fuzil atira em rajada: 30 tiros, recarrega e atira de novo. Fuja enquanto ele recarrega!",
+			"O quarto da casa ficou completo: cama, baú e uma cômoda para guardar coisas. A cena da casa crescendo começa sem engasgar.",
+			"A plataforma de petróleo saiu do mapa por enquanto.",
+			"A meta dos vigias agora conta ao chegar perto de qualquer um deles."
+		],
+		"title": "Ilhas em círculo e guardas de fuzil"
+	},
+	{
+		"build": 117,
+		"items": [
+			"Ir à ilha especial não fecha mais a sua ilha: ela continua no servidor, e a sua vaga fica guardada até você voltar."
+		],
+		"title": "A sua ilha espera por você"
+	},
+	{
+		"build": 116,
+		"items": [
+			"Os guardas agora acertam quem sobe no telhado: eles se afastam da casa até achar um lugar de onde dê para mirar."
+		],
+		"title": "Guardas no telhado"
+	}
+]

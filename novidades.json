@@ -1,5 +1,14 @@
 [
 	{
+		"build": 130,
+		"items": [
+			"O mapa começa coberto de névoa: só a sua ilha aparece. Pegue o barco e chegue perto das outras para descobrir cada uma.",
+			"O mapa não mostra mais quem entrou na sala nem quem saiu dela. As ilhas do seu grupo continuam à vista.",
+			"As ilhas agora formam um círculo, com todos os cais virados para o meio, onde ficam a ilha principal e a especial."
+		],
+		"title": "Névoa no mapa"
+	},
+	{
 		"build": 129,
 		"items": [
 			"O quarto ganhou uma porta: só você e o seu grupo abrem. Para invadir, vai mais um explosivo. O baú principal agora fica sempre na sala.",
@@ -127,17 +136,5 @@
 			"Os guardas agora acertam quem sobe no telhado: eles se afastam da casa até achar um lugar de onde dê para mirar."
 		],
 		"title": "Guardas no telhado"
-	},
-	{
-		"build": 115,
-		"items": [
-			"Agora são 13 picaretas, uma por mina: começa na de bronze, passa para a de ferro e vai até a de diamante negro.",
-			"Cada picareta é um pouco melhor que a anterior e soma 1,5% de chance de vir minério a mais.",
-			"Cada uma usa o minério da mina dela, o da mina de antes e um pouco de ferro. A sua picareta antiga virou uma equivalente da lista nova.",
-			"Os robôs das cinco minas da ilha trazem bem mais minério por vez, então agora compensa comprar.",
-			"A mina de ouro passou a custar $ 240.",
-			"A ilha especial, a do PVP, agora é só para quem está no nível 7 ou mais."
-		],
-		"title": "Uma picareta por mina"
 	}
 ]
