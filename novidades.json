@@ -1,5 +1,20 @@
 [
 	{
+		"build": 129,
+		"items": [
+			"O quarto ganhou uma porta: só você e o seu grupo abrem. Para invadir, vai mais um explosivo. O baú principal agora fica sempre na sala.",
+			"Picareta de ouro para frente: um preço só, e feita apenas com barras.",
+			"Os minérios das expansões agora fazem o fuzil, a coronha, o desativador, o colete reforçado e o galão grande. A munição de fuzil leva topázio e só a fábrica faz.",
+			"A mesa de craft faz todas as unidades que você pediu, mesmo com a tela fechada, e mostra quantas faltam.",
+			"Ninguém mais é avisado quando alguém entra ou sai da sala. Ao lado do seu nome aparece quantos estão nela.",
+			"Sair do jogo não perde mais o que os robôs levavam na mochilinha, e a mina se salva sozinha enquanto eles trabalham.",
+			"A plaquinha do robô mostra quanto ele carrega e quanto cabe.",
+			"Robô colocado na mina fica nela: não volta mais para a mochila nem vai para outra mina.",
+			"Os vigias ficam bravos de verdade com quem invade a ilha."
+		],
+		"title": "Porta no quarto e minério com sentido"
+	},
+	{
 		"build": 128,
 		"items": [
 			"A aba Melhorias da bancada da mina agora também aumenta o carrinho: ele traz mais minério em cada viagem.",
@@ -124,13 +139,5 @@
 			"A ilha especial, a do PVP, agora é só para quem está no nível 7 ou mais."
 		],
 		"title": "Uma picareta por mina"
-	},
-	{
-		"build": 114,
-		"items": [
-			"A bancada das minas ficou nova: a mina, o robozinho e o carrinho aparecem em 3D, e você vê o que cada melhoria muda antes de comprar.",
-			"Ao liberar uma mina, as tábuas caem e o minério salta na tela."
-		],
-		"title": "Bancada das minas"
 	}
 ]
