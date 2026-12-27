@@ -1,5 +1,13 @@
 [
 	{
+		"build": 124,
+		"items": [
+			"As folhas abertas, os postes e a plaquinha da porteira da casa agora seguram quem anda: não dá mais para atravessar.",
+			"O som dos passos ficou bem mais baixo."
+		],
+		"title": "Porteira firme e passos mais baixos"
+	},
+	{
 		"build": 123,
 		"items": [
 			"No ferreiro, a forja agora só faz barras, trilhos e carrinho.",
@@ -123,14 +131,5 @@
 			"O primeiro robô da mina de ouro agora custa $ 120."
 		],
 		"title": "Robô da mina de ouro"
-	},
-	{
-		"build": 109,
-		"items": [
-			"Correndo, o braço balança inteiro, com o cotovelo dobrado. Ele não estica mais.",
-			"A bancada de uma mina bloqueada só mostra o que falta para liberar. Robô e carrinho aparecem depois que ela abre.",
-			"No Gerente dos Trabalhadores, o robozinho fica parado, com as marcas amarelas no lugar. Arraste para girar."
-		],
-		"title": "Braço firme na corrida"
 	}
 ]
