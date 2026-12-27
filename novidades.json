@@ -1,5 +1,28 @@
 [
 	{
+		"build": 140,
+		"items": [
+			"A pólvora ficou mais difícil: 10 agora levam 15 de fósforo e 10 de pedra.",
+			"O bronze voltou a valer: as picaretas da esmeralda em diante pedem barras de bronze.",
+			"Peças de arma, fuzil, kit de conserto e os reforçados também levam bronze.",
+			"A flecha agora perde força no ar e cai de verdade: atirou para o céu, ela sobe, vira e volta. De longe, mire mais alto.",
+			"E ficou bem mais grossa, na mão e no ar.",
+			"O alarme das minas e o desativador saíram do jogo. Quem tinha algum recebe o valor em dinheiro.",
+			"A janela da máquina da fábrica não abre mais torta nem sai da tela.",
+			"Menu do Esc novo, com a foto da mina, e a loja de roupas agora também abre por ele.",
+			"Mar mais bonito na qualidade Bonita: a ilha aparece refletida na água.",
+			"Mochila cheia na hora de fabricar: agora o jogo avisa em qual baú a peça foi parar.",
+			"Vendeu o que estava na mão? Agora some da mão na hora.",
+			"Quatro mochilas novas na loja: a maior tem 8 fileiras e leva 450 kg.",
+			"Rosto e cabelo novos para o homem e para a mulher.",
+			"Barra de carregar nova, fina e dourada.",
+			"Mesa de craft com visual novo: a peça gira na sua frente, e dá para ver na hora o que falta para fazer cada uma.",
+			"Mesa de craft mais organizada: abas novas de invasão, proteção e acessórios.",
+			"Explosivo e peido de véia agora levam jade, e a mesa mostra o dano de cada um em portas, cercas, baús e gente."
+		],
+		"title": "Mesa de craft nova e mochilas maiores"
+	},
+	{
 		"build": 139,
 		"items": [
 			"Colete e capacete para você: faça na mesa de craft e vista na mochila, no boneco ao lado dela. Eles seguram parte do dano até quebrar.",
@@ -225,13 +248,5 @@
 			"A entrada do jogo ficou mais leve: em PC fraco, a abertura e a chegada a cavalo aliviam sozinhas."
 		],
 		"title": "Siga o mapa do tesouro"
-	},
-	{
-		"build": 125,
-		"items": [
-			"Quem chega na ilha pela primeira vez agora vem a cavalo pela estrada de terra, e não mais no carrinho de trilho.",
-			"O cavalo para na porteira, espera um pouco e volta sozinho pela estrada."
-		],
-		"title": "Chegada a cavalo"
 	}
 ]
