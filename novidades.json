@@ -1,5 +1,27 @@
 [
 	{
+		"build": 135,
+		"items": [
+			"Quando alguém derruba alguém, aparece no canto da tela, embaixo do FPS, quem foi e com que arma.",
+			"O nome da sua ilha aparece em cima dela quando você está longe, também da ilha principal e da especial.",
+			"Antes de reiniciar com gente na sala, o servidor avisa por 5 minutos, com um reloginho ao lado da sua vida.",
+			"Dá para jogar com controle de PS5 ou Xbox: é só ligar e apertar um botão. Os botões e a velocidade da mira ficam nas configurações.",
+			"O colete do robô de guarda agora é um escudo: uma barra azul em cima da vida, que acaba primeiro.",
+			"O tiro do guarda tira o mesmo que o de uma pessoa com a mesma arma, e pode pegar na cabeça. O fuzil dele erra mais.",
+			"Com uma tela aberta, como a de roubar um baú, o clique não atira nem bate mais.",
+			"A picareta não volta mais sozinha para os três espaços de baixo: coloque neles o que quiser.",
+			"A caixa da árvore de linha tem melhoria na bancada: de 150 até 1000 linhas.",
+			"O robô que não guarda pedra carrega ela na mochila e, na hora de despejar, joga a pedra de lado no chão.",
+			"Caiu com a ilha invadida? Se não sobrar ninguém de fora a até 50 metros dela, a espera cai para 10 segundos e a tela avisa.",
+			"Sair e voltar ao jogo enquanto está caído não encurta mais a espera.",
+			"Morreu? Uma plaquinha ao lado da vida lembra que a sua picareta está no baú, até você ir buscar.",
+			"Falta topázio, rubi ou outro minério? A bancada e a forja dizem como conseguir: expandindo a ilha ou abrindo a mina.",
+			"Cair de um lugar alto machuca cerca da metade do que machucava.",
+			"Alguém entrar com o jogo atualizado não reinicia mais a sala dos outros."
+		],
+		"title": "Quem derrubou quem"
+	},
+	{
 		"build": 134,
 		"items": [
 			"O barqueiro das encomendas volta uns 5 minutos depois de ir embora. Se você entregou tudo, ele traz outra lista.",
@@ -148,15 +170,5 @@
 			"O ferreiro mudou de lugar e agora fica de frente para a casa. A bancada da mina de ouro ficou ao lado da mina, virada para a estrada."
 		],
 		"title": "Robôs sem travar no carrinho"
-	},
-	{
-		"build": 120,
-		"items": [
-			"A ilha foi refeita: a casa fica no meio, a venda e a loja ficam em frente à mina de bronze e o ferreiro na beira da estrada do cais.",
-			"A casa ganhou um cercado com duas porteiras, uma para o bronze e outra para as lojas e o cais. Ele cresce de graça junto com a casa.",
-			"Dá para trocar o cercado na plaquinha da porteira da frente: madeira reforçada, pedra e ferro, cada um mais difícil de invadir.",
-			"Seus robôs e guardas abrem as porteiras sozinhos. Quem é de fora precisa pular ou quebrar."
-		],
-		"title": "Ilha nova, com cercado"
 	}
 ]
