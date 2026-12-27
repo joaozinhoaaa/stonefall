@@ -1,0 +1,250 @@
+[
+	{
+		"build": 142,
+		"items": [
+			"Quem joga com o Discord aberto agora mostra o Stonefall no perfil: o que está fazendo, o nível e quantas pessoas tem na sala.",
+			"Não quer mostrar? Desligue em Configurações, em \"Mostrar no Discord\"."
+		],
+		"title": "Stonefall no Discord"
+	},
+	{
+		"build": 141,
+		"items": [
+			"Os robôs de guarda ganharam uma placa igual à dos mineiros: nível, nome, vida e escudo, tudo fácil de ler.",
+			"No mapa, de longe, a ilha mostra só a casa, as minas abertas e você. Aproxime com a roda do mouse para ver o resto.",
+			"Página inicial nova, com a foto da mina.",
+			"A ilha especial agora é uma só, para quem vai sozinho ou em grupo.",
+			"O menu do Esc e a mesa de craft ficaram transparentes: dá para continuar vendo o jogo atrás.",
+			"A Loja do menu do Esc chega em breve. As roupas continuam no guarda-roupa do quarto."
+		],
+		"title": "Guarda e mapa mais claros"
+	},
+	{
+		"build": 140,
+		"items": [
+			"A pólvora ficou mais difícil: 10 agora levam 15 de fósforo e 10 de pedra.",
+			"O bronze voltou a valer: as picaretas da esmeralda em diante pedem barras de bronze.",
+			"Peças de arma, fuzil, kit de conserto e os reforçados também levam bronze.",
+			"A flecha agora perde força no ar e cai de verdade: atirou para o céu, ela sobe, vira e volta. De longe, mire mais alto.",
+			"E ficou bem mais grossa, na mão e no ar.",
+			"O alarme das minas e o desativador saíram do jogo. Quem tinha algum recebe o valor em dinheiro.",
+			"A janela da máquina da fábrica não abre mais torta nem sai da tela.",
+			"Menu do Esc novo, com a foto da mina.",
+			"Mar mais bonito na qualidade Bonita: a ilha aparece refletida na água.",
+			"Mochila cheia na hora de fabricar: agora o jogo avisa em qual baú a peça foi parar.",
+			"Vendeu o que estava na mão? Agora some da mão na hora.",
+			"Quatro mochilas novas na loja: a maior tem 8 fileiras e leva 450 kg.",
+			"Rosto e cabelo novos para o homem e para a mulher.",
+			"Barra de carregar nova, fina e dourada.",
+			"Mesa de craft com visual novo: a peça gira na sua frente, e dá para ver na hora o que falta para fazer cada uma.",
+			"Mesa de craft mais organizada: abas novas de invasão, proteção e acessórios.",
+			"Explosivo e peido de véia agora levam jade, e a mesa mostra o dano de cada um em portas, cercas, baús e gente."
+		],
+		"title": "Mesa de craft nova e mochilas maiores"
+	},
+	{
+		"build": 139,
+		"items": [
+			"Colete e capacete para você: faça na mesa de craft e vista na mochila, no boneco ao lado dela. Eles seguram parte do dano até quebrar.",
+			"Os reforçados se fazem na fábrica, e todo mundo vê o que você está usando.",
+			"Acessórios para as armas: mira red dot, mira de longo alcance, silenciador, empunhadura e carregador longo. Faça na mesa de craft e na fábrica.",
+			"Com a arma na mão, aperte V para encaixar e tirar as peças.",
+			"Arco com puxada de verdade: a mão busca a flecha, encaixa na corda e puxa até o rosto. Quem segura muito tempo treme, e ao soltar o arco dá um tranco.",
+			"Mirar com o arco já puxa a corda: atire com o outro botão, ou largue a mira para desistir sem gastar a flecha. Sem mirar, nada mudou.",
+			"A flecha deixa um rastro fino no ar e fica fincada por 30 segundos. Chegue perto e pegue de volta: quem pegar primeiro fica com ela.",
+			"Seus amigos agora ficam guardados no servidor, junto com a sua ilha: com o código de recuperação, eles voltam em outro PC.",
+			"Agora dá para usar o arco no barco também: sentado, pilotando ou no convés.",
+			"A flecha e o arco ficaram mais grossos e com mais acabamento.",
+			"Morreu? Agora você escolhe onde acordar: na sala, em outro cômodo da casa ou numa mina sua. Lugar com inimigo dentro aparece como \"Invadido\" e não dá para escolher.",
+			"Baú pequeno: faça na mesa de craft com pedra e ferro e ponha na descida das suas minas e no seu quarto. Guarda duas pilhas, para já acordar com arma, bala e curativo por perto.",
+			"Baú de itens na fábrica: compre na bancada, ponha onde quiser e guarde qualquer coisa nele, até 8 por fábrica. Ele não liga em esteira.",
+			"Embaixo do mar agora é mar de verdade: água por todo lado e um fundo de areia, com pedras e algas.",
+			"Munição um pouco mais difícil: a pólvora leva mais fósforo, e as balas agora levam também um pouco de ferro.",
+			"Tem um encarregado do lado da bancada da fábrica: fale com ele e veja, em primeira pessoa, como montar a sua linha de produção.",
+			"Os robôs de guarda agora usam arco e têm munição própria: clique no guarda para pôr balas ou flechas. Com pouca, ele vai sozinho buscar nos seus baús e na fábrica (menos no baú de entrada).",
+			"Sem munição em lugar nenhum, o guarda avisa você e luta de perto. Os guardas que você já tem começam cheios.",
+			"O invasor agora consegue quebrar o robô transportador, com arma, flecha, golpe, bomba ou no soco (demora mais): ele cai e solta a carga da viagem; conserte com dinheiro ou kit, ou espere 5 minutos que ele volta sozinho.",
+			"O barqueiro das encomendas agora dá a volta na ilha e some lá atrás, dentro das nuvens do fim do mar, em vez de desaparecer no meio da água.",
+			"Bandana mais rápida: machucado, aperte o número dela e você já começa a passar, sem clicar. Trocar de item cancela e não gasta.",
+			"O vendedor do cais está de cara nova."
+		],
+		"title": "Colete e mira"
+	},
+	{
+		"build": 138,
+		"items": [
+			"As roupas agora encaixam direito nos dois personagens: o chapéu não tampa mais os olhos, as alças da mochila seguem o corpo e a gola dos casacos ficou lisa, sem pontas sobrando."
+		],
+		"title": "Roupa no lugar"
+	},
+	{
+		"build": 137,
+		"items": [
+			"Guarda-roupa no quarto: com o quarto liberado (nível 5), chegue perto dele e troque de roupa. Chapéus, camisas, casacos, calças, botas, luvas e mochilas em várias cores, algumas de graça. Todo mundo vê a sua roupa.",
+			"Agora tem ferreiro na praça da ilha principal, com tudo o que o da sua ilha faz: melhorar e consertar a picareta, barras, trilhos e carrinho, pelos mesmos preços. Ele usa o que está na sua mochila e nos baús da sua casa.",
+			"Comprou o lugar do quinto ou do sexto robô numa mina? Mais pedras aparecem no salão principal dela, perto do carrinho: três com cada lugar.",
+			"Guarda caído ou parado na porteira não segura mais ela aberta: a porteira fecha sozinha.",
+			"Os baús reforçados mudaram de lugar no gerente: agora ficam ao lado dos vigias, e não mais nas automações.",
+			"Mesa de craft: clique no número e digite quantos quer fazer.",
+			"As balas agora caem um pouco com a distância, como a flecha: de longe, mire um tiquinho acima.",
+			"Com o baú de quem morreu aberto, arraste um item para fora da tela para jogar ele fora.",
+			"O suco de estamina não se perde mais quando o servidor reinicia ou você sai: volta com o tempo que faltava.",
+			"O portão da fábrica não abre mais sozinho: chegue perto e aperte para abrir ou fechar. Os robôs continuam passando.",
+			"Máquina da fábrica com a saída para o lado errado agora vira sozinha para a esteira que sai dela.",
+			"Na fábrica, uma máquina pode mandar o que faz direto para outra: esteira do cano até a máquina da arma, e um baú de entrada no meio, virado para a esteira, traz o resto. A linha não entope mais.",
+			"Os hologramas da ilha principal voltaram a ficar de frente para quem olha.",
+			"A placa de propaganda saiu da ilha principal.",
+			"Pistola, fuzil e escopeta ferem um pouco menos: as brigas duram mais.",
+			"O motor do barco não se ouve mais do outro lado do mapa.",
+			"De mãos vazias, clique para dar soco: quase não machuca, mas todo mundo vê.",
+			"Dá para ouvir quem chega: os passos dos outros ficaram mais altos e vêm do lado certo, correndo se ouve de bem longe. Agachado quase não faz barulho.",
+			"Volumes do jogo acertados: nada mais estoura no ouvido, e a picareta dos robôs ficou mais baixa.",
+			"Controle: ajuda de mira leve. Perto de um alvo, o olhar fica mais lento e acompanha um pouco o movimento dele. Dá para mudar em Configurações, Controles."
+		],
+		"title": "Roupa nova"
+	},
+	{
+		"build": 136,
+		"items": [
+			"O peido de véia chegou: uma bomba pequena e mais barata para derrubar portas e muros. O explosivo ficou mais caro e mais forte.",
+			"Portas e muros têm vida. A porta da casa pode ser de madeira, reforçada ou de ferro, e muro melhor aguenta mais bombas: o de ferro só cai com 4 explosivos.",
+			"Agora todo cômodo com passagem tem porta, e as de dentro ficaram do tamanho da porta da frente.",
+			"No gerente, em Automações da base, dá para trancar todos os baús da ilha. Quem invade precisa arrombar antes de roubar.",
+			"A mesa de craft agora tem fila: ponha até oito pedidos, de itens diferentes, e ela faz um depois do outro enquanto você cuida da ilha.",
+			"O que fica pronto vai para a mochila. Se não couber, vai para o baú da oficina ou o da casa. O X tira um pedido e devolve os ingredientes.",
+			"Arco e flecha! Compre o arco na loja da sua ilha: vem com 8 flechas. Faça mais com linha na mesa de craft. Segure para puxar a corda e solte para atirar.",
+			"Saiu versão nova com gente jogando? A sala continua, e só quem está com o jogo antigo recebe o aviso para fechar e abrir.",
+			"A cerca da árvore de linha agora segura: só se entra pela porteira.",
+			"Dá para trocar os botões do controle: em Configurações, Controles, escolha a ação e aperte o botão novo.",
+			"Novo quadro na praça da ilha principal: veja quem mais derrubou gente e os últimos abates. Conta também a ilha especial.",
+			"Para trocar o cercado, fique de frente para a plaquinha: mirar pela porteira aberta não abre mais.",
+			"Se o servidor reiniciar enquanto você está na ilha especial, a sua ilha continua no mar para os outros.",
+			"O motor dos barcos agora se ouve de bem longe.",
+			"No controle, arrastar o mapa não treme mais os ícones.",
+			"A casa agora cresce só com o seu nível: a compra de casa saiu da loja e das metas. Quem já comprou continua com a dele.",
+			"Aviso de abates novo: quem derrubou, a arma apontando e quem caiu. Fica mais tempo na tela de todo mundo, sem o quadrado branco.",
+			"O nome das pessoas só aparece bem de perto, a uns 3 metros.",
+			"A mina da expansão aparece assim que a obra termina, sem precisar sair e entrar de novo.",
+			"Tiro não atravessa mais a cerca de madeira reforçada.",
+			"Quem é derrubado no mar deixa o baú boiando ali mesmo, e dá para pegar nadando ou de cima do barco.",
+			"Encomendas: marque no papel todos os itens que o barqueiro quer, e ele busca tudo no baú numa viagem só.",
+			"Cada pessoa tem um barco só. Se sobrar mais de um, fica o iate ou o último que você usou, e o outro some quando você entra de novo.",
+			"O mapa marca com um X onde você morreu por último, durante 2 minutos.",
+			"A pistola tira um pouco menos de vida: 5 tiros no corpo para derrubar, e não 4.",
+			"A ilha dos outros volta a ficar coberta de nuvem no mapa quando você sai dela.",
+			"O transportador já vem ajustado para subir com 25% do carrinho, em todas as minas. Dá para mudar na bancada da mina.",
+			"Quem não é do seu grupo não abre mais a sua porteira nem as portas da sua casa, nem por dentro: só quebrando.",
+			"O jogo ficou mais leve em ilhas com muitos robôs e guardas. O visual continua igual."
+		],
+		"title": "Tranque a sua base"
+	},
+	{
+		"build": 135,
+		"items": [
+			"Quando alguém derruba alguém, aparece no canto da tela, embaixo do FPS, quem foi e com que arma.",
+			"O nome da sua ilha aparece em cima dela quando você está longe, também da ilha principal e da especial.",
+			"Antes de reiniciar com gente na sala, o servidor avisa por 5 minutos, com um reloginho ao lado da sua vida.",
+			"Dá para jogar com controle de PS5 ou Xbox: é só ligar e apertar um botão. Os botões e a velocidade da mira ficam nas configurações.",
+			"O colete do robô de guarda agora é um escudo: uma barra azul em cima da vida, que acaba primeiro.",
+			"O tiro do guarda tira o mesmo que o de uma pessoa com a mesma arma, e pode pegar na cabeça. O fuzil dele erra mais.",
+			"Com uma tela aberta, como a de roubar um baú, o clique não atira nem bate mais.",
+			"A picareta não volta mais sozinha para os três espaços de baixo: coloque neles o que quiser.",
+			"A caixa da árvore de linha tem melhoria na bancada: de 150 até 1000 linhas.",
+			"O robô que não guarda pedra carrega ela na mochila e, na hora de despejar, joga a pedra de lado no chão.",
+			"Caiu com a ilha invadida? Se não sobrar ninguém de fora a até 50 metros dela, a espera cai para 10 segundos e a tela avisa.",
+			"Sair e voltar ao jogo enquanto está caído não encurta mais a espera.",
+			"Morreu? A sua picareta vai para o baú de casa: siga a seta e aperte E no baú para pegar de volta.",
+			"Falta topázio, rubi ou outro minério? A bancada e a forja dizem como conseguir: expandindo a ilha ou abrindo a mina.",
+			"Cair de um lugar alto machuca cerca da metade do que machucava.",
+			"Alguém entrar com o jogo atualizado não reinicia mais a sala dos outros."
+		],
+		"title": "Quem derrubou quem"
+	},
+	{
+		"build": 134,
+		"items": [
+			"O barqueiro das encomendas volta uns 5 minutos depois de ir embora. Se você entregou tudo, ele traz outra lista.",
+			"Na ilha especial o barco não espera mais no cais: chame por ele e aguarde 20 segundos. Quem está perto ouve o sino.",
+			"Para sair da ilha especial é preciso ficar 15 segundos sem levar dano nem atacar.",
+			"Melhorar o carrinho não aumenta mais o baú de cima: cada um tem a sua melhoria. O espaço que você já tinha continua.",
+			"No gerente, cada robozinho da mina agora tem a própria escolha do que pega: tudo, só minério ou só pedra.",
+			"O barco ganhou buzina: aperte G pilotando. A do iate é mais grossa, e quem está por perto ouve.",
+			"A Loja de trocas voltou a caber inteira na tela, com o botão de anunciar."
+		],
+		"title": "O barqueiro vem mais vezes"
+	},
+	{
+		"build": 133,
+		"items": [
+			"Cada mina pode ter até seis robôs mineradores: o gerente dela vende dois lugares extras, e são caros.",
+			"Todas as minas têm oito pedras a mais: duas no salão e seis nas salas dos túneis.",
+			"A mochilinha agora é de cada robô: você melhora a de um por vez. Os que você já tem ficam com a que tinham.",
+			"O barqueiro das encomendas diz quanto paga, e você pode recusar as que não quiser.",
+			"Ficou fácil pôr gasolina: com o galão na mão, basta olhar para a parte de trás do barco, também do cais.",
+			"Saiu do mapa a interrogação em cima das ilhas que você ainda não conhece."
+		],
+		"title": "Mais robôs na mina"
+	},
+	{
+		"build": 132,
+		"items": [
+			"A cratera da ilha especial agora tem uma descida: lá embaixo há uma caverna com lava, ametistas e opalas.",
+			"No gerente dos robôs da mina, escolha o que eles guardam: pedra, minério ou os dois. O que você não quer eles jogam fora.",
+			"Os robôs da árvore de linha ganharam melhorias: pernas, tesoura e fio duplo.",
+			"A porteira fica como você deixou, aberta ou fechada, mesmo saindo e voltando. O vigia só abre uma fechada se for passar por ela, e ela fecha atrás dele.",
+			"Nas encomendas do dia, se você mandar pegar do baú, o barqueiro vai até a sua casa, abre a porta, pega no baú e volta com o caixote.",
+			"O Gerente dos Trabalhadores ganhou no alto a divisão Robô de transporte. Lá você escolhe quando ele sobe com o carrinho: 25%, 50%, 75% ou cheio.",
+			"A oficina, o cômodo que a casa ganha no nível 10, agora tem um baú.",
+			"Ao sair da ilha especial, você volta no cais dela, do lado do seu barco.",
+			"Quando alguém entra com uma versão mais nova, o servidor avisa todo mundo, reinicia e volta atualizado. Só entra quem está na versão dele.",
+			"Levar vários tiros seguidos pesa menos no jogo de quem está apanhando."
+		],
+		"title": "Caverna embaixo da ilha especial"
+	},
+	{
+		"build": 131,
+		"items": [
+			"Um robô só para o transporte leva o minério até o carrinho e sobe com ele. Os mineradores não param mais para isso.",
+			"O caixote do fundo virou a reserva: enquanto o carrinho está fora, os robôs guardam nele, e depois tudo vai para o vagão.",
+			"Caixas e carrinho agora se melhoram num lugar só, na aba Melhorias. No quarto degrau do carrinho vem um segundo vagão.",
+			"Morreu com gente de fora na sua ilha? Você acorda em 30 segundos, depois em 1 minuto, e daí em diante em 3. Sem invasor, continuam os 10 segundos.",
+			"Quem morre acorda sem a picareta: ela fica esperando no baú de casa.",
+			"A mesa de craft cabe também no quarto e nos outros cômodos novos da casa.",
+			"Faca, machadinho e picareta agora batem dentro da água.",
+			"Baixar uma versão nova enquanto você joga pesa menos no computador."
+		],
+		"title": "Robô transportador e invasão mais justa"
+	},
+	{
+		"build": 130,
+		"items": [
+			"O mapa começa coberto de névoa: só a sua ilha aparece. Pegue o barco e chegue perto das outras para descobrir cada uma.",
+			"O mapa não mostra mais quem entrou na sala nem quem saiu dela. As ilhas do seu grupo continuam à vista.",
+			"As ilhas agora formam um círculo, com todos os cais virados para o meio, onde ficam a ilha principal e a especial."
+		],
+		"title": "Névoa no mapa"
+	},
+	{
+		"build": 129,
+		"items": [
+			"O quarto ganhou uma porta: só você e o seu grupo abrem. Para invadir, vai mais um explosivo. O baú principal agora fica sempre na sala.",
+			"Picareta de ouro para frente: um preço só, e feita apenas com barras.",
+			"Os minérios das expansões agora fazem o fuzil, a coronha, o desativador, o colete reforçado e o galão grande. A munição de fuzil leva topázio e só a fábrica faz.",
+			"A mesa de craft faz todas as unidades que você pediu, mesmo com a tela fechada, e mostra quantas faltam.",
+			"Ninguém mais é avisado quando alguém entra ou sai da sala. Ao lado do seu nome aparece quantos estão nela.",
+			"Sair do jogo não perde mais o que os robôs levavam na mochilinha, e a mina se salva sozinha enquanto eles trabalham.",
+			"A plaquinha do robô mostra quanto ele carrega e quanto cabe.",
+			"Robô colocado na mina fica nela: não volta mais para a mochila nem vai para outra mina.",
+			"Os vigias ficam bravos de verdade com quem invade a ilha."
+		],
+		"title": "Porta no quarto e minério com sentido"
+	},
+	{
+		"build": 128,
+		"items": [
+			"A aba Melhorias da bancada da mina agora também aumenta o carrinho: ele traz mais minério em cada viagem.",
+			"A meta de formar grupo com alguém saiu: dá para seguir todas as metas jogando sozinho."
+		],
+		"title": "Carrinho maior"
+	}
+]

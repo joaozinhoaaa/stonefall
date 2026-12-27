@@ -1,5 +1,13 @@
 [
 	{
+		"build": 142,
+		"items": [
+			"Quem joga com o Discord aberto agora mostra o Stonefall no perfil: o que está fazendo, o nível e quantas pessoas tem na sala.",
+			"Não quer mostrar? Desligue em Configurações, em \"Mostrar no Discord\"."
+		],
+		"title": "Stonefall no Discord"
+	},
+	{
 		"build": 141,
 		"items": [
 			"Os robôs de guarda ganharam uma placa igual à dos mineiros: nível, nome, vida e escudo, tudo fácil de ler.",
@@ -238,16 +246,5 @@
 			"A meta de formar grupo com alguém saiu: dá para seguir todas as metas jogando sozinho."
 		],
 		"title": "Carrinho maior"
-	},
-	{
-		"build": 127,
-		"items": [
-			"Na bancada da mina há uma aba nova, Caixas: aumente o caixote do fundo, onde os robôs deixam o minério, e o baú de cima, onde o carrinho descarrega.",
-			"O caixote do fundo agora tem limite: começa em 300 e chega a 5.000. O que já estava dentro dele continua lá.",
-			"Sair e entrar no jogo não enche mais a vida: você volta com a vida que tinha, e sangrando se estava sangrando.",
-			"O robô não passa mais no caixote à toa: quando a pedra quebra, ele vai direto para a mais perto e só volta para despejar.",
-			"Acabou o aviso toda vez que alguém ia para a ilha especial."
-		],
-		"title": "Caixas maiores na mina"
 	}
 ]
