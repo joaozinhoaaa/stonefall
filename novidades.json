@@ -1,5 +1,12 @@
 [
 	{
+		"build": 138,
+		"items": [
+			"As roupas agora encaixam direito nos dois personagens: o chapéu não tampa mais os olhos, as alças da mochila seguem o corpo e a gola dos casacos ficou lisa, sem pontas sobrando."
+		],
+		"title": "Roupa no lugar"
+	},
+	{
 		"build": 137,
 		"items": [
 			"Guarda-roupa no quarto: com o quarto liberado (nível 5), chegue perto dele e troque de roupa. Chapéus, camisas, casacos, calças, botas, luvas e mochilas em várias cores, algumas de graça. Todo mundo vê a sua roupa.",
@@ -206,14 +213,5 @@
 			"O som dos passos ficou bem mais baixo."
 		],
 		"title": "Porteira firme e passos mais baixos"
-	},
-	{
-		"build": 123,
-		"items": [
-			"No ferreiro, a forja agora só faz barras, trilhos e carrinho.",
-			"Melhorar e consertar a picareta ficou tudo na aba Picareta, com minério ou com barras.",
-			"A pedra da mina de jade voltou a encostar no chão."
-		],
-		"title": "Picareta só na parte da picareta"
 	}
 ]
