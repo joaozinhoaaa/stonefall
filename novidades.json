@@ -1,5 +1,40 @@
 [
 	{
+		"build": 136,
+		"items": [
+			"O peido de véia chegou: uma bomba pequena e mais barata para derrubar portas e muros. O explosivo ficou mais caro e mais forte.",
+			"Portas e muros têm vida. A porta da casa pode ser de madeira, reforçada ou de ferro, e muro melhor aguenta mais bombas: o de ferro só cai com 4 explosivos.",
+			"Agora todo cômodo com passagem tem porta, e as de dentro ficaram do tamanho da porta da frente.",
+			"No gerente, em Automações da base, dá para trancar todos os baús da ilha. Quem invade precisa arrombar antes de roubar.",
+			"A mesa de craft agora tem fila: ponha até oito pedidos, de itens diferentes, e ela faz um depois do outro enquanto você cuida da ilha.",
+			"O que fica pronto vai para a mochila. Se não couber, vai para o baú da oficina ou o da casa. O X tira um pedido e devolve os ingredientes.",
+			"Arco e flecha! Compre o arco na loja da sua ilha: vem com 8 flechas. Faça mais com linha na mesa de craft. Segure para puxar a corda e solte para atirar.",
+			"Saiu versão nova com gente jogando? A sala continua, e só quem está com o jogo antigo recebe o aviso para fechar e abrir.",
+			"A cerca da árvore de linha agora segura: só se entra pela porteira.",
+			"Dá para trocar os botões do controle: em Configurações, Controles, escolha a ação e aperte o botão novo.",
+			"Novo quadro na praça da ilha principal: veja quem mais derrubou gente e os últimos abates. Conta também a ilha especial.",
+			"Para trocar o cercado, fique de frente para a plaquinha: mirar pela porteira aberta não abre mais.",
+			"Se o servidor reiniciar enquanto você está na ilha especial, a sua ilha continua no mar para os outros.",
+			"O motor dos barcos agora se ouve de bem longe.",
+			"No controle, arrastar o mapa não treme mais os ícones.",
+			"A casa agora cresce só com o seu nível: a compra de casa saiu da loja e das metas. Quem já comprou continua com a dele.",
+			"Aviso de abates novo: quem derrubou, a arma apontando e quem caiu. Fica mais tempo na tela de todo mundo, sem o quadrado branco.",
+			"O nome das pessoas só aparece bem de perto, a uns 3 metros.",
+			"A mina da expansão aparece assim que a obra termina, sem precisar sair e entrar de novo.",
+			"Tiro não atravessa mais a cerca de madeira reforçada.",
+			"Quem é derrubado no mar deixa o baú boiando ali mesmo, e dá para pegar nadando ou de cima do barco.",
+			"Encomendas: marque no papel todos os itens que o barqueiro quer, e ele busca tudo no baú numa viagem só.",
+			"Cada pessoa tem um barco só. Se sobrar mais de um, fica o iate ou o último que você usou, e o outro some quando você entra de novo.",
+			"O mapa marca com um X onde você morreu por último, durante 2 minutos.",
+			"A pistola tira um pouco menos de vida: 5 tiros no corpo para derrubar, e não 4.",
+			"A ilha dos outros volta a ficar coberta de nuvem no mapa quando você sai dela.",
+			"O transportador já vem ajustado para subir com 25% do carrinho, em todas as minas. Dá para mudar na bancada da mina.",
+			"Quem não é do seu grupo não abre mais a sua porteira nem as portas da sua casa, nem por dentro: só quebrando.",
+			"O jogo ficou mais leve em ilhas com muitos robôs e guardas. O visual continua igual."
+		],
+		"title": "Tranque a sua base"
+	},
+	{
 		"build": 135,
 		"items": [
 			"Quando alguém derruba alguém, aparece no canto da tela, embaixo do FPS, quem foi e com que arma.",
@@ -14,7 +49,7 @@
 			"O robô que não guarda pedra carrega ela na mochila e, na hora de despejar, joga a pedra de lado no chão.",
 			"Caiu com a ilha invadida? Se não sobrar ninguém de fora a até 50 metros dela, a espera cai para 10 segundos e a tela avisa.",
 			"Sair e voltar ao jogo enquanto está caído não encurta mais a espera.",
-			"Morreu? Uma plaquinha ao lado da vida lembra que a sua picareta está no baú, até você ir buscar.",
+			"Morreu? A sua picareta vai para o baú de casa: siga a seta e aperte E no baú para pegar de volta.",
 			"Falta topázio, rubi ou outro minério? A bancada e a forja dizem como conseguir: expandindo a ilha ou abrindo a mina.",
 			"Cair de um lugar alto machuca cerca da metade do que machucava.",
 			"Alguém entrar com o jogo atualizado não reinicia mais a sala dos outros."
@@ -161,14 +196,5 @@
 			"O ferreiro chegou para o lado e não fica mais em cima da areia do caminho."
 		],
 		"title": "Ferreiro fora do caminho"
-	},
-	{
-		"build": 121,
-		"items": [
-			"Os robôs não ficam mais presos andando ao lado do carrinho da mina.",
-			"Agora dá para vender e comprar também por trás das barracas.",
-			"O ferreiro mudou de lugar e agora fica de frente para a casa. A bancada da mina de ouro ficou ao lado da mina, virada para a estrada."
-		],
-		"title": "Robôs sem travar no carrinho"
 	}
 ]
