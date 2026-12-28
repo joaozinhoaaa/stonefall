@@ -1,5 +1,13 @@
 [
 	{
+		"build": 174,
+		"items": [
+			"A árvore quebra no tronco e cai de verdade. Quanto mais fina, menos golpes.",
+			"Cuidado: se ela cair em cima de alguém, machuca e empurra."
+		],
+		"title": "Árvores que caem de verdade"
+	},
+	{
 		"build": 173,
 		"items": [
 			"O baú pequeno da mesa de craft agora vai em cima de qualquer piso da casa ou da base. Abra ele para melhorar, até o Cofre II.",
@@ -132,15 +140,5 @@
 			"O mapa mostra a ilha inteira, com o nome dos lugares."
 		],
 		"title": "A ilha especial nova"
-	},
-	{
-		"build": 159,
-		"items": [
-			"Mais FPS na ilha, primeira parte: em monitor rápido, quando o PC não acompanhava, o jogo fazia a mesma conta várias vezes por quadro. Robôs, barcos, cercas e fábrica também pesam menos.",
-			"Saiu do jogo, caiu ou o servidor reiniciou? Ao voltar para o mesmo servidor, você continua no seu grupo, com o mesmo líder.",
-			"Os avisos de robô quebrado e baú cheio se escondem com a tecla End. Se aparecer um aviso novo, eles voltam.",
-			"O aviso da administração ficou pequeno, com um escudo do lado mostrando de quem é."
-		],
-		"title": "Mais FPS, e o grupo não se desfaz"
 	}
 ]
