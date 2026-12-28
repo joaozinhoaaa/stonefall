@@ -1,5 +1,14 @@
 [
 	{
+		"build": 173,
+		"items": [
+			"O baú pequeno da mesa de craft agora vai em cima de qualquer piso da casa ou da base. Abra ele para melhorar, até o Cofre II.",
+			"Ponha até três cadeados no baú. Quem invade precisa resolver o joguinho de cada um; errou três vezes, emperra e avisa você.",
+			"As caixas e o carrinho da mina também aceitam cadeado, na bancada da mina."
+		],
+		"title": "Baús com cadeado"
+	},
+	{
 		"build": 172,
 		"items": [
 			"Agora você constrói na base de quem é do seu grupo: leve o material na mochila e use a tecla de construir na ilha dele. O dono precisa estar no jogo.",
@@ -133,17 +142,5 @@
 			"O aviso da administração ficou pequeno, com um escudo do lado mostrando de quem é."
 		],
 		"title": "Mais FPS, e o grupo não se desfaz"
-	},
-	{
-		"build": 158,
-		"items": [
-			"Mais FPS: a sincronização vertical (VSync) agora começa desligada para todo mundo. Ligada, ela travava em 30 o PC que não segurava 60. Dá para ligar de novo em Configurações, Vídeo.",
-			"O baú abre com a mochila à esquerda e o baú à direita, com os quadradinhos todos à vista.",
-			"O seu grupo aparece numa tábua de madeira só, com você dentro. Quem é líder tem uma coroa em cima do nome.",
-			"Quem chamou a primeira pessoa é líder do grupo, e só o líder convida. No Tab, ele pode passar a liderança para outra pessoa.",
-			"No baú, clique rápido passa o item na hora, sem virar arrasto. Shift + clique passa tudo que você tem daquele item.",
-			"Dentro do baú, arraste cada item para o quadradinho que quiser. O seu baú fica arrumado do jeito que você deixou."
-		],
-		"title": "Mais FPS, e o baú lado a lado"
 	}
 ]
