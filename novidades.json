@@ -1,5 +1,16 @@
 [
 	{
+		"build": 160,
+		"items": [
+			"A ilha especial foi refeita do zero: 300 metros de ponta a ponta, com lagoa, canal, cânion, mirante, bosque, mina velha, barco naufragado e um campo de lava que queima.",
+			"Embaixo dela há uma gruta com duas entradas e minério lá dentro.",
+			"São 10 cais, longe um do outro. Você chega num deles, longe das outras pessoas.",
+			"São 66 pedras com minério, em vez de 36. As de cima demoram mais para voltar.",
+			"O mapa mostra a ilha inteira, com o nome dos lugares."
+		],
+		"title": "A ilha especial nova"
+	},
+	{
 		"build": 159,
 		"items": [
 			"Mais FPS na ilha, primeira parte: em monitor rápido, quando o PC não acompanhava, o jogo fazia a mesma conta várias vezes por quadro. Robôs, barcos, cercas e fábrica também pesam menos.",
@@ -147,18 +158,5 @@
 			"Com a sua base sendo atacada, a cama não cura: só 30 segundos depois do último dano na porta, na cerca, nos baús, nos guardas ou nos robôs."
 		],
 		"title": "Atualização na mesma hora para todos"
-	},
-	{
-		"build": 145,
-		"items": [
-			"O que você larga da mochila agora fica no chão por 5 minutos, e qualquer um pega com E.",
-			"Ao acertar alguém, um guarda ou um robô, você vê quanto da vida tirou e a soma dos golpes seguidos.",
-			"Se a conexão cair e voltar, você continua onde estava na sua ilha, em vez de acordar em casa.",
-			"O braço e a mão são novos, e agora aparecem também quando você olha para baixo.",
-			"Multiplicador do robô: cada carga é um sorteio, e pode vir até o máximo do nível dele.",
-			"As bombas agora se ouvem de longe, até das outras ilhas. O peido de véia também explode alto.",
-			"Portas mais fortes contra o peido de véia: a de madeira cai com 4, a reforçada com 6 e a de ferro com 12. O explosivo grande continua igual."
-		],
-		"title": "Braço novo, itens no chão e bombas mais altas"
 	}
 ]
