@@ -1,5 +1,16 @@
 [
 	{
+		"build": 181,
+		"items": [
+			"Portão duplo: duas folhas e um vão bem mais largo. Aperte 4 de novo na porta.",
+			"Escotilha: um piso que abre para a escada passar. Aperte 2 de novo no piso, ou 8 no telhado.",
+			"Quem começa agora não ganha mais a casa pronta: começa com um acampamento ao lado da loja e constrói a própria base. Quem já joga continua com a casa.",
+			"Mesa de Comando: quem começa sem casa compra na loja, coloca num piso da base e cuida dos vigias e da ilha por ela.",
+			"Quem começa sem casa pode levar o baú, a cama e a mesa de craft para dentro da base: olhe para eles e aperte R."
+		],
+		"title": "Portão duplo, escotilha e um começo novo"
+	},
+	{
 		"build": 180,
 		"items": [
 			"As bases de ferro não mostram mais clarões brancos nem pontos pretos."
@@ -126,19 +137,5 @@
 			"O aviso da roleta não fica mais parado na tela: aparece só de vez em quando."
 		],
 		"title": "Tutoriais e telhado reto"
-	},
-	{
-		"build": 166,
-		"items": [
-			"Construa peça por peça, em qualquer lugar da sua ilha: fundação, piso, parede, janela, porta, mureta, escada, teto e telhado.",
-			"Cada peça melhora aos poucos: madeira, madeira reforçada, pedra e ferro. Também dá para consertar e desmontar.",
-			"Toda árvore da ilha agora dá madeira e nasce de novo.",
-			"O machado e a enxada sobem de nível na bigorna, como a picareta.",
-			"Tiro, flecha, bomba, faca e machado valem na base. Há metas novas para ela.",
-			"No Mac o jogo volta a se atualizar sozinho. Quem já joga no Mac precisa baixar de novo uma vez.",
-			"A base, a madeira e as ferramentas foram feitas pelo Crohn.",
-			"Na ilha especial, a ametista agora vale $ 200 e a opala $ 560."
-		],
-		"title": "Construa a sua base"
 	}
 ]
