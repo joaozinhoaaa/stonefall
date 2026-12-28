@@ -1,5 +1,16 @@
 [
 	{
+		"build": 146,
+		"items": [
+			"A versão nova agora aparece para todo mundo na mesma hora, em vez de chegar primeiro para uns.",
+			"Apertar Jogar com o jogo desatualizado agora baixa a versão nova antes de entrar na sala.",
+			"Ilha especial: você nunca chega no cais em que alguém está perto ou mirando, se houver outro livre.",
+			"Olhar para baixo e girar não deixa mais o corpo tremendo.",
+			"Com a sua base sendo atacada, a cama não cura: só 30 segundos depois do último dano na porta, na cerca, nos baús, nos guardas ou nos robôs."
+		],
+		"title": "Atualização na mesma hora para todos"
+	},
+	{
 		"build": 145,
 		"items": [
 			"O que você larga da mochila agora fica no chão por 5 minutos, e qualquer um pega com E.",
@@ -247,19 +258,5 @@
 			"Levar vários tiros seguidos pesa menos no jogo de quem está apanhando."
 		],
 		"title": "Caverna embaixo da ilha especial"
-	},
-	{
-		"build": 131,
-		"items": [
-			"Um robô só para o transporte leva o minério até o carrinho e sobe com ele. Os mineradores não param mais para isso.",
-			"O caixote do fundo virou a reserva: enquanto o carrinho está fora, os robôs guardam nele, e depois tudo vai para o vagão.",
-			"Caixas e carrinho agora se melhoram num lugar só, na aba Melhorias. No quarto degrau do carrinho vem um segundo vagão.",
-			"Morreu com gente de fora na sua ilha? Você acorda em 30 segundos, depois em 1 minuto, e daí em diante em 3. Sem invasor, continuam os 10 segundos.",
-			"Quem morre acorda sem a picareta: ela fica esperando no baú de casa.",
-			"A mesa de craft cabe também no quarto e nos outros cômodos novos da casa.",
-			"Faca, machadinho e picareta agora batem dentro da água.",
-			"Baixar uma versão nova enquanto você joga pesa menos no computador."
-		],
-		"title": "Robô transportador e invasão mais justa"
 	}
 ]
