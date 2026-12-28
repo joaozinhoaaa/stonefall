@@ -1,5 +1,13 @@
 [
 	{
+		"build": 192,
+		"items": [
+			"O machado agora pega exatamente onde a árvore aparece, do pé do tronco até em cima.",
+			"Em terceira pessoa, o golpe vai para onde está o ponto da mira, com qualquer ferramenta."
+		],
+		"title": "Machado certeiro"
+	},
+	{
 		"build": 191,
 		"items": [
 			"O menu do ferreiro foi refeito: Melhorias, com picareta, machado e enxada, e Forja. Ele mostra a sua ferramenta ao lado da próxima e o que muda em números.",
@@ -153,15 +161,5 @@
 			"Amigos do grupo também constroem com elas na sua base."
 		],
 		"title": "Peças novas para a sua base"
-	},
-	{
-		"build": 177,
-		"items": [
-			"Topázio, rubi, safira, diamante, tanzanita, alexandrita e diamante negro agora têm um caminho diferente cada uma. O que os robôs rendem continua quase igual.",
-			"Nessas minas, o carrinho também leva o que ficou no caixote do fundo antes de subir.",
-			"Ficou mais fácil fazer base na ladeira: a fundação agora abaixa a terra que passa do piso.",
-			"As estradas ficam livres: não dá mais para construir em cima delas. Quem já construiu não perde nada."
-		],
-		"title": "Sete minas novas por dentro"
 	}
 ]
