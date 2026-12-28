@@ -1,0 +1,170 @@
+[
+	{
+		"build": 200,
+		"items": [
+			"O machado agora gasta e quebra: olhe a barrinha embaixo dele e conserte no ferreiro, na aba Machado. Bater em parede e cerca gasta bem mais do que cortar árvore.",
+			"O conserto do machado custa metade do conserto da picareta do mesmo nível."
+		],
+		"title": "O machado gasta"
+	},
+	{
+		"build": 199,
+		"items": [
+			"Baú, cama, fogueira, guarda-roupa e Mesa de Comando guardados vão para a mochila: clique neles lá e coloque onde quiser. O que você já tinha guardado também aparece.",
+			"Olhando para a peça: R gira, segurar R move e segurar F tira do chão.",
+			"Pegar coisas de uma caixa não vira nem abaixa mais a sua tela: a mira é só sua."
+		],
+		"title": "Guardou, está na mochila"
+	},
+	{
+		"build": 198,
+		"items": [
+			"Na câmera de fora, a tela não vira mais sozinha para a árvore, a pedra ou a parede: ela só obedece ao mouse.",
+			"No baú dá para digitar quanto guardar ou tirar: botão Valor no dinheiro, botão direito nos itens.",
+			"Bater na terra faz som de terra, e o machado na madeira faz som de madeira: nada de aço e faísca."
+		],
+		"title": "A mira é só sua"
+	},
+	{
+		"build": 197,
+		"items": [
+			"Jogar agora abre a lista de servidores: pesquisa, favoritos, recentes, país, quantos estão jogando e a conexão.",
+			"A mochila e o cadeado ganharam o mesmo visual do baú: madeira, cantoneiras e a cor de cada item.",
+			"O mar ficou mais leve: só entram na conta os barcos que estão na tela.",
+			"Três falhas raras que podiam fechar o jogo foram consertadas."
+		],
+		"title": "Tela de servidores e mochila nova"
+	},
+	{
+		"build": 196,
+		"items": [
+			"Quem começa acha a picareta e o machado cruzados no chão: pegar um leva os dois.",
+			"Os avisos de teclas em cima da barra agora vêm numa madeirinha.",
+			"O pano da cama do acampamento perdeu as listras serrilhadas.",
+			"A loja não abre mais por cima da tela de mudas, do ferreiro ou do vendedor do cais.",
+			"Menos clarões brancos do nada: o brilho não passa mais da conta no mar, no metal e nas roupas."
+		],
+		"title": "Picareta e machado juntos"
+	},
+	{
+		"build": 195,
+		"items": [
+			"O toco da árvore cortada, a árvore caída, as toras e até os galhos finos agora têm corpo: não dá mais para atravessar.",
+			"O muro, a torre do elevador e os lampiões também ganharam o corpo certo.",
+			"Vendedor do cais com tela nova: barcos, melhorias e aparência, com foto, comparação e quanto falta.",
+			"A queda da árvore é preparada durante os golpes, para não travar o jogo quando ela cai.",
+			"O corte do machado não deixa mais ver através do tronco.",
+			"No fundo das minas, o jogo para de desenhar o que não aparece.",
+			"A ilha especial vista do servidor ficou leve: a gruta, os minérios e a lava só existem para quem está nela.",
+			"Cristais, lampiões, trilhos e bancadas das minas e da fábrica têm o corpo do tamanho que se vê.",
+			"Ferreiro, praça, roleta, cais, roça e campo de treino também: dá para bater em tudo."
+		],
+		"title": "Tudo o que se vê segura"
+	},
+	{
+		"build": 194,
+		"items": [
+			"A tela do baú foi refeita, em madeira e com mais cor: baú em cima, mochila embaixo, Organizar, Guardar tudo e Retirar tudo.",
+			"Minas mais leves e sem travada ao entrar.",
+			"A loja e a barraca de venda agora ficam do lado direito da mina de bronze.",
+			"Começo do jogo: a primeira missão diz quantos minérios pegar, e eles já pagam a primeira casa inteira. Depois vêm a venda e a árvore.",
+			"Quem chega na ilha pela primeira vez desce do lado do cavalo, sem ser jogado para longe dele.",
+			"Quando a árvore cai, o último golpe rende pelo menos 3 madeiras.",
+			"A pedra agora vale $ 0,45, e o seu dinheiro aparece com os centavos: $ 22,00.",
+			"A aba Pedidos e os selos saíram da loja: quem compra de você é o barqueiro, no cais.",
+			"Cada aba da loja agora começa em Todas, com tudo junto, e as divisões menores continuam do lado.",
+			"Corrigida uma falha que podia fechar o jogo ao chegar perto de várias bases.",
+			"Quem está falando agora mostra o som em cima da cabeça, subindo e descendo com a voz.",
+			"As plaquinhas de madeira da tela ficaram lisas, sem a chapa preta que aparecia por trás.",
+			"No barco, a mão segura a manopla e o volante de verdade, e deitar não enfia mais as pernas no chão."
+		],
+		"title": "Baú novo e minas mais leves"
+	},
+	{
+		"build": 193,
+		"items": [
+			"Em Configurações, Controles, cada ação pode ter uma segunda tecla ou um botão do mouse: clique no + ao lado dela.",
+			"Bater e atirar continua com uma tecla só, para ninguém tirar vantagem."
+		],
+		"title": "Duas teclas por ação"
+	},
+	{
+		"build": 192,
+		"items": [
+			"O machado agora pega exatamente onde a árvore aparece, do pé do tronco até em cima.",
+			"Em terceira pessoa, o golpe vai para onde está o ponto da mira, com qualquer ferramenta."
+		],
+		"title": "Machado certeiro"
+	},
+	{
+		"build": 191,
+		"items": [
+			"O menu do ferreiro foi refeito: Melhorias, com picareta, machado e enxada, e Forja. Ele mostra a sua ferramenta ao lado da próxima e o que muda em números.",
+			"Ao entrar no jogo, a tela só sai com a ilha toda montada em volta: menos travada ao começar a andar.",
+			"A porta do quarto não aparece mais tapada por uma parede lisa quando vista de longe, e os baús de madeira ficam iguais de longe.",
+			"O aviso de versão nova agora só aparece quando as novidades dela já estão na lista.",
+			"Corrigida a pedra das grutas, que perdia a textura de longe."
+		],
+		"title": "Ferreiro novo"
+	},
+	{
+		"build": 190,
+		"items": [
+			"A árvore cortada mostra madeira de verdade por dentro: anéis finos, casca, rachaduras e a fibra arrancada onde ela quebrou.",
+			"O machado abre um corte fino onde você mira, e os golpes seguintes viram uma cunha funda até a árvore cair.",
+			"A paliçada e a fábrica vistas de longe pesam menos, e as travessas da paliçada não somem mais."
+		],
+		"title": "Machado de verdade"
+	},
+	{
+		"build": 189,
+		"items": [
+			"Dá para construir, aplainar, plantar e pôr torre em cima da estrada. Lojas, cais, boca de mina e trilho do carrinho continuam guardados.",
+			"Loja mais organizada: Equipamento e Materiais agora têm divisões, Efeitos e Enfeites viraram uma aba só, e Plantação e Floresta ficam em Campo.",
+			"Abrir a aba Veículos e o guia da base não engasga mais na primeira vez.",
+			"A plaquinha em cima da missão mostra a tecla que ensina a montar a casa, desde o começo do jogo.",
+			"O tempo do colar e do café agora fica numa plaquinha de madeira, embaixo do nome da ilha. Os avisos do canto também viraram madeira.",
+			"O posto dos lenhadores agora avisa quando falta madeira ou dinheiro para colocar: antes o clique não fazia nada.",
+			"Bater nas madeiras da mina faz som de madeira, e não de pedra.",
+			"Ao expandir a ilha, a área de nadar cresce junto, e com um barco no lugar da praia nova a expansão espera ele sair.",
+			"O quadro de recordes não trava mais o jogo quando a lista muda.",
+			"Robôs, cercas, muros e fábrica pesam menos, e ilha cheia de gente também.",
+			"Ir para outra ilha e voltar ficou mais rápido: a sua espera pronta em vez de se refazer.",
+			"O jogo ficou menor no computador."
+		],
+		"title": "Estrada liberada"
+	},
+	{
+		"build": 188,
+		"items": [
+			"Quem está começando: liberou a mina e minerou 10 pedras, as missões já ensinam a construir a casa, da primeira árvore até o teto.",
+			"Dá para tirar a cama, a fogueira e o baú do acampamento: aperte R olhando para a peça e Q para guardar. Para pôr de volta, olhe para onde ela ficava e aperte R. O baú só sai vazio.",
+			"A árvore de linha tem cápsulas de algodão de verdade no lugar das bolinhas, também no monte da caixa e na carga do robô.",
+			"Abrir a mesa de trabalho e a bancada das minas trava bem menos, principalmente na primeira vez."
+		],
+		"title": "A sua casa primeiro"
+	},
+	{
+		"build": 187,
+		"items": [
+			"Árvores refeitas: tronco inteiro com casca de verdade, raízes e galhos grossos. Você só esbarra no que vê, e a construção não aceita mais ficar atravessada num galho.",
+			"Aperte F5 para trocar entre primeira e terceira pessoa. Mirando, a visão volta sozinha para os olhos.",
+			"Ilha especial: você só entra ao passar pela abertura entre as duas boias. Em grupo, primeiro todos aceitam, e aí a passagem abre.",
+			"Nadando e olhando para baixo, a mancha redonda na água sumiu.",
+			"Com o poço ou o depósito da roça na mão, você não sai mais andando sozinho.",
+			"A enxada agora mexe só no canteiro que você mira, mesmo com outro encostado.",
+			"Na loja, melhorar a terra agora explica que vale na hora num canteiro já posto na ilha, e avisa quando deu certo.",
+			"O quadro do seu grupo, na mochila, ficou mais limpo e mostra a coroa do líder.",
+			"A chaminé do ferreiro agora encosta no telhado e perdeu as manchas claras."
+		],
+		"title": "Árvores novas e 3ª pessoa"
+	},
+	{
+		"build": 186,
+		"items": [
+			"O dinheiro agora fica numa tábua só, encostada na placa da vida: na moeda, o que está na sua mão; no cofre, o que está guardado.",
+			"Muito dinheiro na mão? O número fica laranja, e uma seta da moeda para o cofre lembra de guardar."
+		],
+		"title": "O dinheiro mais bonito"
+	}
+]

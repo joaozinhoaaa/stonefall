@@ -1,5 +1,31 @@
 [
 	{
+		"build": 200,
+		"items": [
+			"O machado agora gasta e quebra: olhe a barrinha embaixo dele e conserte no ferreiro, na aba Machado. Bater em parede e cerca gasta bem mais do que cortar árvore.",
+			"O conserto do machado custa metade do conserto da picareta do mesmo nível."
+		],
+		"title": "O machado gasta"
+	},
+	{
+		"build": 199,
+		"items": [
+			"Baú, cama, fogueira, guarda-roupa e Mesa de Comando guardados vão para a mochila: clique neles lá e coloque onde quiser. O que você já tinha guardado também aparece.",
+			"Olhando para a peça: R gira, segurar R move e segurar F tira do chão.",
+			"Pegar coisas de uma caixa não vira nem abaixa mais a sua tela: a mira é só sua."
+		],
+		"title": "Guardou, está na mochila"
+	},
+	{
+		"build": 198,
+		"items": [
+			"Na câmera de fora, a tela não vira mais sozinha para a árvore, a pedra ou a parede: ela só obedece ao mouse.",
+			"No baú dá para digitar quanto guardar ou tirar: botão Valor no dinheiro, botão direito nos itens.",
+			"Bater na terra faz som de terra, e o machado na madeira faz som de madeira: nada de aço e faísca."
+		],
+		"title": "A mira é só sua"
+	},
+	{
 		"build": 197,
 		"items": [
 			"Jogar agora abre a lista de servidores: pesquisa, favoritos, recentes, país, quantos estão jogando e a conexão.",
@@ -140,33 +166,5 @@
 			"Muito dinheiro na mão? O número fica laranja, e uma seta da moeda para o cofre lembra de guardar."
 		],
 		"title": "O dinheiro mais bonito"
-	},
-	{
-		"build": 185,
-		"items": [
-			"Moto e quadriciclo agora saltam: acelere numa rampa ou num barranco e você sai voando. Quem está perto também vê.",
-			"No pouso a suspensão afunda e a terra levanta. De muito alto, o tombo come um pouco da velocidade.",
-			"O céu não gira mais quando você chega de barco perto de outra ilha: o sol fica parado no lugar dele.",
-			"A barra de construir ficou mais limpa: uma casa para cada tecla, o preço ao lado do nome e só as teclas que importam."
-		],
-		"title": "A moto salta"
-	},
-	{
-		"build": 184,
-		"items": [
-			"Todo minério agora cabe em 32 por espaço, na mochila e nos baús pequenos. O ferro cabia 64, e os mais raros, 16 ou 8.",
-			"Quem já tinha mais que isso não perde nada: o que passa fica guardado, e só não dá para pegar mais até abrir espaço."
-		],
-		"title": "Minério: 32 por espaço"
-	},
-	{
-		"build": 183,
-		"items": [
-			"A escada agora entra em sala já pronta: ela abre o piso de cima para passar, e metade do que ele custou volta.",
-			"Dentro de uma sala com teto, a sombra da escada não vai mais parar no andar de cima.",
-			"A escada procura sozinha o lado sem parede. Aperte R para girar.",
-			"Consertado: picaretas, bancada, carrinhos e minérios tinham voltado para o desenho antigo na 182."
-		],
-		"title": "Escada em qualquer sala"
 	}
 ]
