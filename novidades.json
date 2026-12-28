@@ -1,5 +1,20 @@
 [
 	{
+		"build": 195,
+		"items": [
+			"O toco da árvore cortada, a árvore caída, as toras e até os galhos finos agora têm corpo: não dá mais para atravessar.",
+			"O muro, a torre do elevador e os lampiões também ganharam o corpo certo.",
+			"Vendedor do cais com tela nova: barcos, melhorias e aparência, com foto, comparação e quanto falta.",
+			"A queda da árvore é preparada durante os golpes, para não travar o jogo quando ela cai.",
+			"O corte do machado não deixa mais ver através do tronco.",
+			"No fundo das minas, o jogo para de desenhar o que não aparece.",
+			"A ilha especial vista do servidor ficou leve: a gruta, os minérios e a lava só existem para quem está nela.",
+			"Cristais, lampiões, trilhos e bancadas das minas e da fábrica têm o corpo do tamanho que se vê.",
+			"Ferreiro, praça, roleta, cais, roça e campo de treino também: dá para bater em tudo."
+		],
+		"title": "Tudo o que se vê segura"
+	},
+	{
 		"build": 194,
 		"items": [
 			"A tela do baú foi refeita, em madeira e com mais cor: baú em cima, mochila embaixo, Organizar, Guardar tudo e Retirar tudo.",
@@ -161,12 +176,5 @@
 			"Quem começa sem casa pode levar o baú, a cama e a mesa de craft para dentro da base: olhe para eles e aperte R."
 		],
 		"title": "Portão duplo, escotilha e um começo novo"
-	},
-	{
-		"build": 180,
-		"items": [
-			"As bases de ferro não mostram mais clarões brancos nem pontos pretos."
-		],
-		"title": "Fim dos clarões no ferro"
 	}
 ]
