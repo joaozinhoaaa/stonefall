@@ -1,5 +1,15 @@
 [
 	{
+		"build": 188,
+		"items": [
+			"Quem está começando: liberou a mina e minerou 10 pedras, as missões já ensinam a construir a casa, da primeira árvore até o teto.",
+			"Dá para tirar a cama, a fogueira e o baú do acampamento: aperte R olhando para a peça e Q para guardar. Para pôr de volta, olhe para onde ela ficava e aperte R. O baú só sai vazio.",
+			"A árvore de linha tem cápsulas de algodão de verdade no lugar das bolinhas, também no monte da caixa e na carga do robô.",
+			"Abrir a mesa de trabalho e a bancada das minas trava bem menos, principalmente na primeira vez."
+		],
+		"title": "A sua casa primeiro"
+	},
+	{
 		"build": 187,
 		"items": [
 			"Árvores refeitas: tronco inteiro com casca de verdade, raízes e galhos grossos. Você só esbarra no que vê, e a construção não aceita mais ficar atravessada num galho.",
@@ -140,14 +150,5 @@
 			"Cuidado: se ela cair em cima de alguém, machuca e empurra."
 		],
 		"title": "Árvores que caem de verdade"
-	},
-	{
-		"build": 173,
-		"items": [
-			"O baú pequeno da mesa de craft agora vai em cima de qualquer piso da casa ou da base. Abra ele para melhorar, até o Cofre II.",
-			"Ponha até três cadeados no baú. Quem invade precisa resolver o joguinho de cada um; errou três vezes, emperra e avisa você.",
-			"As caixas e o carrinho da mina também aceitam cadeado, na bancada da mina."
-		],
-		"title": "Baús com cadeado"
 	}
 ]
