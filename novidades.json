@@ -1,5 +1,12 @@
 [
 	{
+		"build": 169,
+		"items": [
+			"Ctrl com Espaço pula mais alto e encolhido: dá para passar por cima da mureta, no vão embaixo do telhado e por trás de um telhado inclinado da sua base."
+		],
+		"title": "Pulo agachado"
+	},
+	{
 		"build": 168,
 		"items": [
 			"Agora tem uma pessoa atendendo na VENDA e outra na LOJA. Elas olham para você e acenam quando você chega.",
@@ -154,14 +161,5 @@
 			"A porta da casa e o portão da fábrica ficam iguais para todos: se alguém do grupo abriu com você longe, você já encontra aberto."
 		],
 		"title": "Mão e porta consertadas"
-	},
-	{
-		"build": 154,
-		"items": [
-			"Agora cabem 12 pessoas em cada servidor, em vez de 8.",
-			"O mar ganhou mais quatro lugares para ilhas, e os cais têm vaga para 12 barcos.",
-			"O quadro Top do Servidor mostra todo mundo."
-		],
-		"title": "12 pessoas por servidor"
 	}
 ]
