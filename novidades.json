@@ -1,5 +1,12 @@
 [
 	{
+		"build": 152,
+		"items": [
+			"O quadro Top do Servidor volta a mostrar todo mundo para quem está em modo admin."
+		],
+		"title": "Top do Servidor no modo admin"
+	},
+	{
 		"build": 151,
 		"items": [
 			"Baú com quadradinhos, tudo à vista: clique passa uma pilha, Shift + clique passa tudo, botão direito passa metade, e dá para arrastar.",
@@ -180,31 +187,5 @@
 			"As roupas agora encaixam direito nos dois personagens: o chapéu não tampa mais os olhos, as alças da mochila seguem o corpo e a gola dos casacos ficou lisa, sem pontas sobrando."
 		],
 		"title": "Roupa no lugar"
-	},
-	{
-		"build": 137,
-		"items": [
-			"Guarda-roupa no quarto: com o quarto liberado (nível 5), chegue perto dele e troque de roupa. Chapéus, camisas, casacos, calças, botas, luvas e mochilas em várias cores, algumas de graça. Todo mundo vê a sua roupa.",
-			"Agora tem ferreiro na praça da ilha principal, com tudo o que o da sua ilha faz: melhorar e consertar a picareta, barras, trilhos e carrinho, pelos mesmos preços. Ele usa o que está na sua mochila e nos baús da sua casa.",
-			"Comprou o lugar do quinto ou do sexto robô numa mina? Mais pedras aparecem no salão principal dela, perto do carrinho: três com cada lugar.",
-			"Guarda caído ou parado na porteira não segura mais ela aberta: a porteira fecha sozinha.",
-			"Os baús reforçados mudaram de lugar no gerente: agora ficam ao lado dos vigias, e não mais nas automações.",
-			"Mesa de craft: clique no número e digite quantos quer fazer.",
-			"As balas agora caem um pouco com a distância, como a flecha: de longe, mire um tiquinho acima.",
-			"Com o baú de quem morreu aberto, arraste um item para fora da tela para jogar ele fora.",
-			"O suco de estamina não se perde mais quando o servidor reinicia ou você sai: volta com o tempo que faltava.",
-			"O portão da fábrica não abre mais sozinho: chegue perto e aperte para abrir ou fechar. Os robôs continuam passando.",
-			"Máquina da fábrica com a saída para o lado errado agora vira sozinha para a esteira que sai dela.",
-			"Na fábrica, uma máquina pode mandar o que faz direto para outra: esteira do cano até a máquina da arma, e um baú de entrada no meio, virado para a esteira, traz o resto. A linha não entope mais.",
-			"Os hologramas da ilha principal voltaram a ficar de frente para quem olha.",
-			"A placa de propaganda saiu da ilha principal.",
-			"Pistola, fuzil e escopeta ferem um pouco menos: as brigas duram mais.",
-			"O motor do barco não se ouve mais do outro lado do mapa.",
-			"De mãos vazias, clique para dar soco: quase não machuca, mas todo mundo vê.",
-			"Dá para ouvir quem chega: os passos dos outros ficaram mais altos e vêm do lado certo, correndo se ouve de bem longe. Agachado quase não faz barulho.",
-			"Volumes do jogo acertados: nada mais estoura no ouvido, e a picareta dos robôs ficou mais baixa.",
-			"Controle: ajuda de mira leve. Perto de um alvo, o olhar fica mais lento e acompanha um pouco o movimento dele. Dá para mudar em Configurações, Controles."
-		],
-		"title": "Roupa nova"
 	}
 ]

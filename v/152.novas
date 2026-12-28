@@ -1,0 +1,191 @@
+[
+	{
+		"build": 152,
+		"items": [
+			"O quadro Top do Servidor volta a mostrar todo mundo para quem está em modo admin."
+		],
+		"title": "Top do Servidor no modo admin"
+	},
+	{
+		"build": 151,
+		"items": [
+			"Baú com quadradinhos, tudo à vista: clique passa uma pilha, Shift + clique passa tudo, botão direito passa metade, e dá para arrastar.",
+			"Robô quebrado e baú cheio aparecem um por um, com foto, nome e mina, em cima do lembrete da roleta.",
+			"Tiro e facada: todo acerto que aparece na mira conta, mesmo quando a internet junta vários de uma vez.",
+			"Explosão respeita parede: atrás de uma parede, de um muro ou de uma porta que aguentou, você não leva dano nem é empurrado.",
+			"Se só parte do corpo está exposta, o dano é menor.",
+			"O encarregado da fábrica está de cara nova e segura a prancheta com as duas mãos."
+		],
+		"title": "Baú novo e parede que segura explosão"
+	},
+	{
+		"build": 150,
+		"items": [
+			"A ilha especial agora abre no nível 4, em vez do 7.",
+			"O administrador não aparece mais no Top do Servidor nem no de abates."
+		],
+		"title": "Ilha especial a partir do nível 4"
+	},
+	{
+		"build": 149,
+		"items": [
+			"Voz com direção: dá para saber se quem fala está à esquerda, à direita, na frente ou atrás. Com fone fica melhor."
+		],
+		"title": "De que lado vem a voz"
+	},
+	{
+		"build": 148,
+		"items": [
+			"Quando uma versão nova chega no meio da partida, o jogo não dá mais aquela travada.",
+			"A tela Novidades abre na hora.",
+			"A voz chega mais longe: 50 metros, em vez de 30.",
+			"Barcos e pessoas ao longe andam lisos, sem parar e pular quando a internet oscila.",
+			"Lista de amigos: mostra quem está jogando, em qual sala e quantos há nela, e o Entrar cai na sala do amigo.",
+			"Jogar agora dá preferência à sala em que estão os seus amigos."
+		],
+		"title": "Atualização sem travar o jogo"
+	},
+	{
+		"build": 147,
+		"items": [
+			"Ilha especial: o barco que chega no cais leva só quem subir primeiro, tenha chamado ou não. Os outros precisam chamar outro."
+		],
+		"title": "O barco é de quem subir primeiro"
+	},
+	{
+		"build": 146,
+		"items": [
+			"A versão nova agora aparece para todo mundo na mesma hora, em vez de chegar primeiro para uns.",
+			"Apertar Jogar com o jogo desatualizado agora baixa a versão nova antes de entrar na sala.",
+			"Ilha especial: você nunca chega no cais em que alguém está perto ou mirando, se houver outro livre.",
+			"Olhar para baixo e girar não deixa mais o corpo tremendo.",
+			"Com a sua base sendo atacada, a cama não cura: só 30 segundos depois do último dano na porta, na cerca, nos baús, nos guardas ou nos robôs."
+		],
+		"title": "Atualização na mesma hora para todos"
+	},
+	{
+		"build": 145,
+		"items": [
+			"O que você larga da mochila agora fica no chão por 5 minutos, e qualquer um pega com E.",
+			"Ao acertar alguém, um guarda ou um robô, você vê quanto da vida tirou e a soma dos golpes seguidos.",
+			"Se a conexão cair e voltar, você continua onde estava na sua ilha, em vez de acordar em casa.",
+			"O braço e a mão são novos, e agora aparecem também quando você olha para baixo.",
+			"Multiplicador do robô: cada carga é um sorteio, e pode vir até o máximo do nível dele.",
+			"As bombas agora se ouvem de longe, até das outras ilhas. O peido de véia também explode alto.",
+			"Portas mais fortes contra o peido de véia: a de madeira cai com 4, a reforçada com 6 e a de ferro com 12. O explosivo grande continua igual."
+		],
+		"title": "Braço novo, itens no chão e bombas mais altas"
+	},
+	{
+		"build": 144,
+		"items": [
+			"A tela de todos os baús mudou: tudo em lista, com o peso e a quantidade, e o item escolhido grande no meio.",
+			"Clique para escolher e passe a quantidade que quiser. Clicar de novo, ou o botão direito, passa a pilha toda. Arrastar continua valendo.",
+			"Embaixo do dinheiro, os avisos agora são uma plaquinha só: quantos robôs quebraram e quantos baús encheram. O que acaba de acontecer aparece escrito por alguns segundos.",
+			"O aviso de apertar o botão virou uma tábua de madeira. Nos baús das minas ela mostra a foto de cada minério e o quanto o baú está cheio.",
+			"Na ilha especial você também é avisado quando invadem a sua ilha: bomba, roubo, robô derrubado ou cerca quebrada.",
+			"Atualização: se a internet falhar ao abrir o jogo, ele tenta de novo antes de entrar, em vez de seguir na versão antiga.",
+			"Corrigido: aparecia que um amigo estava com versão antiga quando o jogo dele só tinha travado.",
+			"Mac: o jogo começa mais leve e desenha menos pontos na tela.",
+			"O organizador agora segue uma ordem: começa pelo minério que vale mais, vai até o que vale menos e só então recomeça.",
+			"O organizador ganhou uma plaquinha em cima: o nível, quanto ele está levando e quanto cabe.",
+			"Agora dá para pegar a flecha fincada num baú: mire nela.",
+			"O baú da mina não passa mais do limite quando você entra no jogo: o que não couber espera no carrinho.",
+			"Ao morrer, você acorda em casa. A escolha do lugar saiu por enquanto.",
+			"A ilha especial ficou maior e é uma só: passe pelas boias, de barco ou nadando, e você já entra. Cada um chega por um lado, e o barco de volta vem em qualquer cais.",
+			"Página inicial: os amigos agora ficam em lista embaixo do menu, e quem está com a sala aberta aparece primeiro.",
+			"Arco: a flecha não entra mais na mão e não pisca quando você está sem nenhuma.",
+			"Arco e flecha novos: galho, couro e corda, ponta de pedra lascada e penas menores.",
+			"Cuidado ao atirar para o alto: se a sua própria flecha voltar e cair em cima de você, você morre.",
+			"Abrir o jogo ficou mais suave: a barra aparece na hora e anda seguida, sem travar.",
+			"O barqueiro das encomendas é outra pessoa, com rosto e roupa novos.",
+			"Pegar a flecha do chão com E funciona de primeira, andando ou correndo, e também na ilha dos outros."
+		],
+		"title": "Baú, arco e ilha especial novos"
+	},
+	{
+		"build": 143,
+		"items": [
+			"Discord: não mostra mais em que lugar do jogo você está, só o nome, o nível e quantas pessoas tem na sala."
+		],
+		"title": "Discord sem o lugar"
+	},
+	{
+		"build": 142,
+		"items": [
+			"Quem joga com o Discord aberto agora mostra o Stonefall no perfil: o nível e quantas pessoas tem na sala.",
+			"Não quer mostrar? Desligue em Configurações, em \"Mostrar no Discord\"."
+		],
+		"title": "Stonefall no Discord"
+	},
+	{
+		"build": 141,
+		"items": [
+			"Os robôs de guarda ganharam uma placa igual à dos mineiros: nível, nome, vida e escudo, tudo fácil de ler.",
+			"No mapa, de longe, a ilha mostra só a casa, as minas abertas e você. Aproxime com a roda do mouse para ver o resto.",
+			"Página inicial nova, com a foto da mina.",
+			"A ilha especial agora é uma só, para quem vai sozinho ou em grupo.",
+			"O menu do Esc e a mesa de craft ficaram transparentes: dá para continuar vendo o jogo atrás.",
+			"A Loja do menu do Esc chega em breve. As roupas continuam no guarda-roupa do quarto."
+		],
+		"title": "Guarda e mapa mais claros"
+	},
+	{
+		"build": 140,
+		"items": [
+			"A pólvora ficou mais difícil: 10 agora levam 15 de fósforo e 10 de pedra.",
+			"O bronze voltou a valer: as picaretas da esmeralda em diante pedem barras de bronze.",
+			"Peças de arma, fuzil, kit de conserto e os reforçados também levam bronze.",
+			"A flecha agora perde força no ar e cai de verdade: atirou para o céu, ela sobe, vira e volta. De longe, mire mais alto.",
+			"E ficou bem mais grossa, na mão e no ar.",
+			"O alarme das minas e o desativador saíram do jogo. Quem tinha algum recebe o valor em dinheiro.",
+			"A janela da máquina da fábrica não abre mais torta nem sai da tela.",
+			"Menu do Esc novo, com a foto da mina.",
+			"Mar mais bonito na qualidade Bonita: a ilha aparece refletida na água.",
+			"Mochila cheia na hora de fabricar: agora o jogo avisa em qual baú a peça foi parar.",
+			"Vendeu o que estava na mão? Agora some da mão na hora.",
+			"Quatro mochilas novas na loja: a maior tem 8 fileiras e leva 450 kg.",
+			"Rosto e cabelo novos para o homem e para a mulher.",
+			"Barra de carregar nova, fina e dourada.",
+			"Mesa de craft com visual novo: a peça gira na sua frente, e dá para ver na hora o que falta para fazer cada uma.",
+			"Mesa de craft mais organizada: abas novas de invasão, proteção e acessórios.",
+			"Explosivo e peido de véia agora levam jade, e a mesa mostra o dano de cada um em portas, cercas, baús e gente."
+		],
+		"title": "Mesa de craft nova e mochilas maiores"
+	},
+	{
+		"build": 139,
+		"items": [
+			"Colete e capacete para você: faça na mesa de craft e vista na mochila, no boneco ao lado dela. Eles seguram parte do dano até quebrar.",
+			"Os reforçados se fazem na fábrica, e todo mundo vê o que você está usando.",
+			"Acessórios para as armas: mira red dot, mira de longo alcance, silenciador, empunhadura e carregador longo. Faça na mesa de craft e na fábrica.",
+			"Com a arma na mão, aperte V para encaixar e tirar as peças.",
+			"Arco com puxada de verdade: a mão busca a flecha, encaixa na corda e puxa até o rosto. Quem segura muito tempo treme, e ao soltar o arco dá um tranco.",
+			"Mirar com o arco já puxa a corda: atire com o outro botão, ou largue a mira para desistir sem gastar a flecha. Sem mirar, nada mudou.",
+			"A flecha deixa um rastro fino no ar e fica fincada por 30 segundos. Chegue perto e pegue de volta: quem pegar primeiro fica com ela.",
+			"Seus amigos agora ficam guardados no servidor, junto com a sua ilha: com o código de recuperação, eles voltam em outro PC.",
+			"Agora dá para usar o arco no barco também: sentado, pilotando ou no convés.",
+			"A flecha e o arco ficaram mais grossos e com mais acabamento.",
+			"Morreu? Agora você escolhe onde acordar: na sala, em outro cômodo da casa ou numa mina sua. Lugar com inimigo dentro aparece como \"Invadido\" e não dá para escolher.",
+			"Baú pequeno: faça na mesa de craft com pedra e ferro e ponha na descida das suas minas e no seu quarto. Guarda duas pilhas, para já acordar com arma, bala e curativo por perto.",
+			"Baú de itens na fábrica: compre na bancada, ponha onde quiser e guarde qualquer coisa nele, até 8 por fábrica. Ele não liga em esteira.",
+			"Embaixo do mar agora é mar de verdade: água por todo lado e um fundo de areia, com pedras e algas.",
+			"Munição um pouco mais difícil: a pólvora leva mais fósforo, e as balas agora levam também um pouco de ferro.",
+			"Tem um encarregado do lado da bancada da fábrica: fale com ele e veja, em primeira pessoa, como montar a sua linha de produção.",
+			"Os robôs de guarda agora usam arco e têm munição própria: clique no guarda para pôr balas ou flechas. Com pouca, ele vai sozinho buscar nos seus baús e na fábrica (menos no baú de entrada).",
+			"Sem munição em lugar nenhum, o guarda avisa você e luta de perto. Os guardas que você já tem começam cheios.",
+			"O invasor agora consegue quebrar o robô transportador, com arma, flecha, golpe, bomba ou no soco (demora mais): ele cai e solta a carga da viagem; conserte com dinheiro ou kit, ou espere 5 minutos que ele volta sozinho.",
+			"O barqueiro das encomendas agora dá a volta na ilha e some lá atrás, dentro das nuvens do fim do mar, em vez de desaparecer no meio da água.",
+			"Bandana mais rápida: machucado, aperte o número dela e você já começa a passar, sem clicar. Trocar de item cancela e não gasta.",
+			"O vendedor do cais está de cara nova."
+		],
+		"title": "Colete e mira"
+	},
+	{
+		"build": 138,
+		"items": [
+			"As roupas agora encaixam direito nos dois personagens: o chapéu não tampa mais os olhos, as alças da mochila seguem o corpo e a gola dos casacos ficou lisa, sem pontas sobrando."
+		],
+		"title": "Roupa no lugar"
+	}
+]
