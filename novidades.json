@@ -1,5 +1,14 @@
 [
 	{
+		"build": 190,
+		"items": [
+			"A árvore cortada mostra madeira de verdade por dentro: anéis finos, casca, rachaduras e a fibra arrancada onde ela quebrou.",
+			"O machado abre um corte fino onde você mira, e os golpes seguintes viram uma cunha funda até a árvore cair.",
+			"A paliçada e a fábrica vistas de longe pesam menos, e as travessas da paliçada não somem mais."
+		],
+		"title": "Machado de verdade"
+	},
+	{
 		"build": 189,
 		"items": [
 			"Dá para construir, aplainar, plantar e pôr torre em cima da estrada. Lojas, cais, boca de mina e trilho do carrinho continuam guardados.",
@@ -152,13 +161,5 @@
 			"Depois que a base quebra, já dá para desmontar a fundação que sobrou."
 		],
 		"title": "A base cai de verdade"
-	},
-	{
-		"build": 175,
-		"items": [
-			"O peido de véia agora é jogado com o botão de atirar. Quanto mais segura, mais longe vai. Machuca tudo em volta, e uma parede no meio protege.",
-			"Cada arma tira um tanto de vida da construção: peido de véia 100, explosivo grande 300, picareta 5, machado 1. Madeira tem 200, reforçada 400, pedra 600 e ferro 1.000."
-		],
-		"title": "Jogue a bomba"
 	}
 ]
