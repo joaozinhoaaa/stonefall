@@ -1,5 +1,14 @@
 [
 	{
+		"build": 153,
+		"items": [
+			"O corpo e a roupa do boneco são novos, no homem e na mulher: camisa xadrez de manga dobrada, jeans, cinto e bota.",
+			"Olhando para baixo, você também vê a roupa nova.",
+			"As roupas do guarda-roupa continuam valendo e vestem no corpo novo."
+		],
+		"title": "Boneco de roupa nova"
+	},
+	{
 		"build": 152,
 		"items": [
 			"O quadro Top do Servidor volta a mostrar todo mundo para quem está em modo admin."
@@ -180,12 +189,5 @@
 			"O vendedor do cais está de cara nova."
 		],
 		"title": "Colete e mira"
-	},
-	{
-		"build": 138,
-		"items": [
-			"As roupas agora encaixam direito nos dois personagens: o chapéu não tampa mais os olhos, as alças da mochila seguem o corpo e a gola dos casacos ficou lisa, sem pontas sobrando."
-		],
-		"title": "Roupa no lugar"
 	}
 ]
