@@ -1,5 +1,31 @@
 [
 	{
+		"build": 157,
+		"items": [
+			"O fósforo agora vem logo depois do ouro. A ordem das minas da ilha ficou: bronze, ouro, fósforo, esmeralda e jade.",
+			"Quem já abriu uma mina continua com ela e não paga nada a mais.",
+			"Preço de venda: fósforo $ 15, esmeralda $ 20 e jade $ 25.",
+			"Abrir as minas e expandir a ilha custa mais, para cada mina durar mais tempo de jogo.",
+			"Robôs com preço novo: o primeiro de cada mina se paga rápido, e cada um depois dele custa mais.",
+			"As melhorias ficam mais caras a cada robô da mesma mina. O preço é do lugar do robô: guardar um não muda o preço dos outros.",
+			"Da mina de topázio em diante, cada robô traz 6 minérios por vez, em vez de 1.",
+			"Picaretas na ordem nova: a 4ª é de fósforo, a 5ª de esmeralda e a 6ª de jade. A sua continua com a mesma força.",
+			"Armas, balas, coletes, capacetes e bombas pedem mais material.",
+			"Ilha especial: ametista a $ 100 e opala a $ 280. A picareta melhor tira mais cristais de cada pedra, até 8.",
+			"Quem fica sem vida com alguém a menos de 60 metros agora cai e engatinha, em vez de morrer na hora. Segure E por 5 segundos para levantar a pessoa, amiga ou não.",
+			"Quem está caído morre em 40 segundos sem ajuda, ou antes, se levar mais dano. Dá para desistir segurando R. Sair do jogo caído conta como morte.",
+			"Morreu? A sua picareta está no primeiro baú que você abrir, seu ou de quem é do seu grupo.",
+			"Os robôs, os guardas, o organizador e o vendedor da ilha dos outros andam lisos, sem travadinhas.",
+			"Agachar na frente de um guarda que já te viu não faz mais ele parar de atirar. Antes de ser visto, agachar continua escondendo.",
+			"O barqueiro das encomendas paga o que você conseguiu entregar e leva o resto do pedido embora: da próxima vez ele vem com outro.",
+			"Árvore de linha com menu novo: foto do jogo na tela inteira, quanta linha há na caixa e o que cada melhoria dá antes de você comprar.",
+			"Largar um item no chão da ilha especial tira ele da mochila uma vez só. A faca e o machadinho não somem mais ao serem largados.",
+			"Boné do guarda-roupa: a aba ficou inteira e o emblema preso no lugar.",
+			"O convite de grupo ou de amizade agora vem na tábua de madeira, com um fio que mostra quanto tempo falta."
+		],
+		"title": "Economia nova, e quem cai ainda não morreu"
+	},
+	{
 		"build": 156,
 		"items": [
 			"Consertado: em modo admin, a roupa, a proteção e as peças da arma dos outros jogadores aparecem, também quando eles trocam.",
@@ -146,13 +172,5 @@
 			"Discord: não mostra mais em que lugar do jogo você está, só o nome, o nível e quantas pessoas tem na sala."
 		],
 		"title": "Discord sem o lugar"
-	},
-	{
-		"build": 142,
-		"items": [
-			"Quem joga com o Discord aberto agora mostra o Stonefall no perfil: o nível e quantas pessoas tem na sala.",
-			"Não quer mostrar? Desligue em Configurações, em \"Mostrar no Discord\"."
-		],
-		"title": "Stonefall no Discord"
 	}
 ]
