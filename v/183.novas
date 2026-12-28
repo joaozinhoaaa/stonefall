@@ -1,0 +1,148 @@
+[
+	{
+		"build": 183,
+		"items": [
+			"A escada agora entra em sala já pronta: ela abre o piso de cima para passar, e metade do que ele custou volta.",
+			"Dentro de uma sala com teto, a sombra da escada não vai mais parar no andar de cima.",
+			"A escada procura sozinha o lado sem parede. Aperte R para girar.",
+			"Consertado: picaretas, bancada, carrinhos e minérios tinham voltado para o desenho antigo na 182."
+		],
+		"title": "Escada em qualquer sala"
+	},
+	{
+		"build": 182,
+		"items": [
+			"Atenção, dinheiro: agora ele anda na sua mão, e quem morre derruba o que está nela. Guarde no cofre ou num baú. Quem já joga ganhou um cofre de graça com tudo dentro: ponha um cadeado nele.",
+			"Quem invade e abre um baú leva 30% do dinheiro dele, e depois aquele baú descansa 30 minutos.",
+			"Os robôs e os guardas usam bateria e param quando ela acaba. O aviso vem aos 20%. Faça ou compre outra e troque no gerente. Todos começam com a bateria cheia.",
+			"Consertar robô atacado custa pelo que você pagou nele. O kit de reparo conserta de graça até $600.",
+			"Depois de um roubo grande a sua ilha descansa de 10 minutos a 1 hora. Quem ataca outra ilha perde o descanso da sua.",
+			"Troca de tiro mais longa entre pessoas, e dá para deitar com Z.",
+			"Do nível 1 ao 4, quem morre não perde nada, a não ser invadindo alguém ou na ilha especial.",
+			"Muro em volta da ilha com portão, torres de vigia, sentinelas e guardas da praia.",
+			"Moto, quadriciclo e caminhonete na loja. A caminhonete leva o minério até a venda.",
+			"Plantação com robôs, posto do lenhador e a loja, a venda, o ferreiro e a fábrica mudam de lugar com o martelo.",
+			"Consertado: o jogo podia fechar sozinho em ilha com muitas minas abertas.",
+			"Desenho novo em quase tudo, e o jogo mais leve."
+		],
+		"title": "Uma ilha inteira para cuidar"
+	},
+	{
+		"build": 181,
+		"items": [
+			"Portão duplo: duas folhas e um vão bem mais largo. Aperte 4 de novo na porta.",
+			"Escotilha: um piso que abre para a escada passar. Aperte 2 de novo no piso, ou 8 no telhado.",
+			"Quem começa agora não ganha mais a casa pronta: começa com um acampamento ao lado da loja e constrói a própria base. Quem já joga continua com a casa.",
+			"Mesa de Comando: quem começa sem casa compra na loja, coloca num piso da base e cuida dos vigias e da ilha por ela.",
+			"Quem começa sem casa pode levar o baú, a cama e a mesa de craft para dentro da base: olhe para eles e aperte R."
+		],
+		"title": "Portão duplo, escotilha e um começo novo"
+	},
+	{
+		"build": 180,
+		"items": [
+			"As bases de ferro não mostram mais clarões brancos nem pontos pretos."
+		],
+		"title": "Fim dos clarões no ferro"
+	},
+	{
+		"build": 179,
+		"items": [
+			"Errou o lado? Em Melhorar, mire na porta, na escada ou na peça cortada e aperte R: ela gira no lugar, de graça.",
+			"Em Melhorar, Q escolhe o material: reforçada, pedra ou ferro de uma vez só, com o preço total e o que falta.",
+			"A barra de construir mostra a firmeza de cada peça.",
+			"Quem é do seu grupo e pode construir também gira e melhora assim na sua base."
+		],
+		"title": "Martelo novo"
+	},
+	{
+		"build": 178,
+		"items": [
+			"Corte a fundação, o piso e a parede na diagonal: aperte Q com a peça na mão e R para girar. A porta e a janela também.",
+			"Escada em espiral, que sobe girando num quadrado só, e meia escada. É a mesma tecla da escada: aperte de novo para trocar.",
+			"Piso na mureta: mire o Piso no topo de uma mureta e ele fica à meia altura. A meia escada sobe até ele.",
+			"Amigos do grupo também constroem com elas na sua base."
+		],
+		"title": "Peças novas para a sua base"
+	},
+	{
+		"build": 177,
+		"items": [
+			"Topázio, rubi, safira, diamante, tanzanita, alexandrita e diamante negro agora têm um caminho diferente cada uma. O que os robôs rendem continua quase igual.",
+			"Nessas minas, o carrinho também leva o que ficou no caixote do fundo antes de subir.",
+			"Ficou mais fácil fazer base na ladeira: a fundação agora abaixa a terra que passa do piso.",
+			"As estradas ficam livres: não dá mais para construir em cima delas. Quem já construiu não perde nada."
+		],
+		"title": "Sete minas novas por dentro"
+	},
+	{
+		"build": 176,
+		"items": [
+			"Construção agora precisa de apoio. Quebrou o que segura, cai junto tudo o que estava em cima, e não dá mais para construir no ar.",
+			"Peça que quebra não volta mais sozinha: construa outra no lugar. Peça machucada fica assim até você consertar.",
+			"Depois que a base quebra, já dá para desmontar a fundação que sobrou."
+		],
+		"title": "A base cai de verdade"
+	},
+	{
+		"build": 175,
+		"items": [
+			"O peido de véia agora é jogado com o botão de atirar. Quanto mais segura, mais longe vai. Machuca tudo em volta, e uma parede no meio protege.",
+			"Cada arma tira um tanto de vida da construção: peido de véia 100, explosivo grande 300, picareta 5, machado 1. Madeira tem 200, reforçada 400, pedra 600 e ferro 1.000."
+		],
+		"title": "Jogue a bomba"
+	},
+	{
+		"build": 174,
+		"items": [
+			"A árvore quebra no tronco e cai de verdade. Quanto mais fina, menos golpes.",
+			"Cuidado: se ela cair em cima de alguém, machuca e empurra."
+		],
+		"title": "Árvores que caem de verdade"
+	},
+	{
+		"build": 173,
+		"items": [
+			"O baú pequeno da mesa de craft agora vai em cima de qualquer piso da casa ou da base. Abra ele para melhorar, até o Cofre II.",
+			"Ponha até três cadeados no baú. Quem invade precisa resolver o joguinho de cada um; errou três vezes, emperra e avisa você.",
+			"As caixas e o carrinho da mina também aceitam cadeado, na bancada da mina."
+		],
+		"title": "Baús com cadeado"
+	},
+	{
+		"build": 172,
+		"items": [
+			"Agora você constrói na base de quem é do seu grupo: leve o material na mochila e use a tecla de construir na ilha dele. O dono precisa estar no jogo.",
+			"O dono escolhe quem pode na página Amigos, em \"Construir na base\". Só ele desmonta."
+		],
+		"title": "Construa na base do grupo"
+	},
+	{
+		"build": 171,
+		"items": [
+			"Paredes, pisos e cercas agora mostram a vida. Bata com qualquer coisa, até com a mão, e aparece quanto ainda aguenta. O soco não tira nada.",
+			"As sombras das árvores que estão fora da tela ou bem longe pesam menos no seu PC. As que você vê continuam iguais."
+		],
+		"title": "Parede com vida"
+	},
+	{
+		"build": 170,
+		"items": [
+			"Quem é do seu grupo agora abre os baús da sua casa, dos cômodos e os baús pequenos: dá para pegar e guardar.",
+			"O organizador da ilha ganhou a página Amigos. Ali você escolhe, pessoa por pessoa, quem abre os baús, quem pega itens, quem abre as portas e quem usa a mina e as máquinas.",
+			"A escolha vale na hora. Com você fora do jogo, os seus baús ficam fechados.",
+			"O machado quase não machuca mais parede e cerca: ele é para cortar árvore.",
+			"Quem invade não vê mais quantas bombas ou golpes faltam para derrubar.",
+			"Base mais resistente: a madeira cai com 2 peidos de véia, a reforçada com 4, e cada melhoria aguenta mais.",
+			"Para pôr uma fundação embaixo de você, agora tem que pular na hora de colocar. Onde tem outra pessoa, não dá para construir, e ninguém mais é jogado para cima."
+		],
+		"title": "Os baús são do grupo"
+	},
+	{
+		"build": 169,
+		"items": [
+			"Ctrl com Espaço pula mais alto e encolhido: dá para passar por cima da mureta, no vão embaixo do telhado e por trás de um telhado inclinado da sua base."
+		],
+		"title": "Pulo agachado"
+	}
+]
