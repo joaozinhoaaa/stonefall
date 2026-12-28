@@ -1,5 +1,18 @@
 [
 	{
+		"build": 170,
+		"items": [
+			"Quem é do seu grupo agora abre os baús da sua casa, dos cômodos e os baús pequenos: dá para pegar e guardar.",
+			"O organizador da ilha ganhou a página Amigos. Ali você escolhe, pessoa por pessoa, quem abre os baús, quem pega itens, quem abre as portas e quem usa a mina e as máquinas.",
+			"A escolha vale na hora. Com você fora do jogo, os seus baús ficam fechados.",
+			"O machado quase não machuca mais parede e cerca: ele é para cortar árvore.",
+			"Quem invade não vê mais quantas bombas ou golpes faltam para derrubar.",
+			"Base mais resistente: a madeira cai com 2 peidos de véia, a reforçada com 4, e cada melhoria aguenta mais.",
+			"Para pôr uma fundação embaixo de você, agora tem que pular na hora de colocar. Onde tem outra pessoa, não dá para construir, e ninguém mais é jogado para cima."
+		],
+		"title": "Os baús são do grupo"
+	},
+	{
 		"build": 169,
 		"items": [
 			"Ctrl com Espaço pula mais alto e encolhido: dá para passar por cima da mureta, no vão embaixo do telhado e por trás de um telhado inclinado da sua base."
@@ -153,13 +166,5 @@
 			"Ao fechar um baú, o aviso no canto mostra o que você pegou e quanto."
 		],
 		"title": "A roupa de cada um"
-	},
-	{
-		"build": 155,
-		"items": [
-			"A mão aparece segurando a bandana, a linha e o remédio.",
-			"A porta da casa e o portão da fábrica ficam iguais para todos: se alguém do grupo abriu com você longe, você já encontra aberto."
-		],
-		"title": "Mão e porta consertadas"
 	}
 ]
