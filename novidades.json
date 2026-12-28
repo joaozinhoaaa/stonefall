@@ -1,5 +1,13 @@
 [
 	{
+		"build": 175,
+		"items": [
+			"O peido de véia agora é jogado com o botão de atirar. Quanto mais segura, mais longe vai. Machuca tudo em volta, e uma parede no meio protege.",
+			"Cada arma tira um tanto de vida da construção: peido de véia 100, explosivo grande 300, picareta 5, machado 1. Madeira tem 200, reforçada 400, pedra 600 e ferro 1.000."
+		],
+		"title": "Jogue a bomba"
+	},
+	{
 		"build": 174,
 		"items": [
 			"A árvore quebra no tronco e cai de verdade. Quanto mais fina, menos golpes.",
@@ -129,16 +137,5 @@
 			"A mão segura a bandana, a linha e o remédio com o punho reto, em qualquer ângulo."
 		],
 		"title": "Mão firme"
-	},
-	{
-		"build": 160,
-		"items": [
-			"A ilha especial foi refeita do zero: 300 metros de ponta a ponta, com lagoa, canal, cânion, mirante, bosque, mina velha, barco naufragado e um campo de lava que queima.",
-			"Embaixo dela há uma gruta com duas entradas e minério lá dentro.",
-			"São 10 cais, longe um do outro. Você chega num deles, longe das outras pessoas.",
-			"São 66 pedras com minério, em vez de 36. As de cima demoram mais para voltar.",
-			"O mapa mostra a ilha inteira, com o nome dos lugares."
-		],
-		"title": "A ilha especial nova"
 	}
 ]
