@@ -1,5 +1,32 @@
 [
 	{
+		"build": 144,
+		"items": [
+			"A tela de todos os baús mudou: tudo em lista, com o peso e a quantidade, e o item escolhido grande no meio.",
+			"Clique para escolher e passe a quantidade que quiser. Clicar de novo, ou o botão direito, passa a pilha toda. Arrastar continua valendo.",
+			"Embaixo do dinheiro, os avisos agora são uma plaquinha só: quantos robôs quebraram e quantos baús encheram. O que acaba de acontecer aparece escrito por alguns segundos.",
+			"O aviso de apertar o botão virou uma tábua de madeira. Nos baús das minas ela mostra a foto de cada minério e o quanto o baú está cheio.",
+			"Na ilha especial você também é avisado quando invadem a sua ilha: bomba, roubo, robô derrubado ou cerca quebrada.",
+			"Atualização: se a internet falhar ao abrir o jogo, ele tenta de novo antes de entrar, em vez de seguir na versão antiga.",
+			"Corrigido: aparecia que um amigo estava com versão antiga quando o jogo dele só tinha travado.",
+			"Mac: o jogo começa mais leve e desenha menos pontos na tela.",
+			"O organizador agora segue uma ordem: começa pelo minério que vale mais, vai até o que vale menos e só então recomeça.",
+			"O organizador ganhou uma plaquinha em cima: o nível, quanto ele está levando e quanto cabe.",
+			"Agora dá para pegar a flecha fincada num baú: mire nela.",
+			"O baú da mina não passa mais do limite quando você entra no jogo: o que não couber espera no carrinho.",
+			"Ao morrer, você acorda em casa. A escolha do lugar saiu por enquanto.",
+			"A ilha especial ficou maior e é uma só: passe pelas boias, de barco ou nadando, e você já entra. Cada um chega por um lado, e o barco de volta vem em qualquer cais.",
+			"Página inicial: os amigos agora ficam em lista embaixo do menu, e quem está com a sala aberta aparece primeiro.",
+			"Arco: a flecha não entra mais na mão e não pisca quando você está sem nenhuma.",
+			"Arco e flecha novos: galho, couro e corda, ponta de pedra lascada e penas menores.",
+			"Cuidado ao atirar para o alto: se a sua própria flecha voltar e cair em cima de você, você morre.",
+			"Abrir o jogo ficou mais suave: a barra aparece na hora e anda seguida, sem travar.",
+			"O barqueiro das encomendas é outra pessoa, com rosto e roupa novos.",
+			"Pegar a flecha do chão com E funciona de primeira, andando ou correndo, e também na ilha dos outros."
+		],
+		"title": "Baú, arco e ilha especial novos"
+	},
+	{
 		"build": 143,
 		"items": [
 			"Discord: não mostra mais em que lugar do jogo você está, só o nome, o nível e quantas pessoas tem na sala."
@@ -230,20 +257,5 @@
 			"As ilhas agora formam um círculo, com todos os cais virados para o meio, onde ficam a ilha principal e a especial."
 		],
 		"title": "Névoa no mapa"
-	},
-	{
-		"build": 129,
-		"items": [
-			"O quarto ganhou uma porta: só você e o seu grupo abrem. Para invadir, vai mais um explosivo. O baú principal agora fica sempre na sala.",
-			"Picareta de ouro para frente: um preço só, e feita apenas com barras.",
-			"Os minérios das expansões agora fazem o fuzil, a coronha, o desativador, o colete reforçado e o galão grande. A munição de fuzil leva topázio e só a fábrica faz.",
-			"A mesa de craft faz todas as unidades que você pediu, mesmo com a tela fechada, e mostra quantas faltam.",
-			"Ninguém mais é avisado quando alguém entra ou sai da sala. Ao lado do seu nome aparece quantos estão nela.",
-			"Sair do jogo não perde mais o que os robôs levavam na mochilinha, e a mina se salva sozinha enquanto eles trabalham.",
-			"A plaquinha do robô mostra quanto ele carrega e quanto cabe.",
-			"Robô colocado na mina fica nela: não volta mais para a mochila nem vai para outra mina.",
-			"Os vigias ficam bravos de verdade com quem invade a ilha."
-		],
-		"title": "Porta no quarto e minério com sentido"
 	}
 ]
