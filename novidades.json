@@ -1,5 +1,24 @@
 [
 	{
+		"build": 194,
+		"items": [
+			"A tela do baú foi refeita, em madeira e com mais cor: baú em cima, mochila embaixo, Organizar, Guardar tudo e Retirar tudo.",
+			"Minas mais leves e sem travada ao entrar.",
+			"A loja e a barraca de venda agora ficam do lado direito da mina de bronze.",
+			"Começo do jogo: a primeira missão diz quantos minérios pegar, e eles já pagam a primeira casa inteira. Depois vêm a venda e a árvore.",
+			"Quem chega na ilha pela primeira vez desce do lado do cavalo, sem ser jogado para longe dele.",
+			"Quando a árvore cai, o último golpe rende pelo menos 3 madeiras.",
+			"A pedra agora vale $ 0,45, e o seu dinheiro aparece com os centavos: $ 22,00.",
+			"A aba Pedidos e os selos saíram da loja: quem compra de você é o barqueiro, no cais.",
+			"Cada aba da loja agora começa em Todas, com tudo junto, e as divisões menores continuam do lado.",
+			"Corrigida uma falha que podia fechar o jogo ao chegar perto de várias bases.",
+			"Quem está falando agora mostra o som em cima da cabeça, subindo e descendo com a voz.",
+			"As plaquinhas de madeira da tela ficaram lisas, sem a chapa preta que aparecia por trás.",
+			"No barco, a mão segura a manopla e o volante de verdade, e deitar não enfia mais as pernas no chão."
+		],
+		"title": "Baú novo e minas mais leves"
+	},
+	{
 		"build": 193,
 		"items": [
 			"Em Configurações, Controles, cada ação pode ter uma segunda tecla ou um botão do mouse: clique no + ao lado dela.",
@@ -149,15 +168,5 @@
 			"As bases de ferro não mostram mais clarões brancos nem pontos pretos."
 		],
 		"title": "Fim dos clarões no ferro"
-	},
-	{
-		"build": 179,
-		"items": [
-			"Errou o lado? Em Melhorar, mire na porta, na escada ou na peça cortada e aperte R: ela gira no lugar, de graça.",
-			"Em Melhorar, Q escolhe o material: reforçada, pedra ou ferro de uma vez só, com o preço total e o que falta.",
-			"A barra de construir mostra a firmeza de cada peça.",
-			"Quem é do seu grupo e pode construir também gira e melhora assim na sua base."
-		],
-		"title": "Martelo novo"
 	}
 ]
