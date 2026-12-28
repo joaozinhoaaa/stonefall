@@ -1,5 +1,16 @@
 [
 	{
+		"build": 168,
+		"items": [
+			"Agora tem uma pessoa atendendo na VENDA e outra na LOJA. Elas olham para você e acenam quando você chega.",
+			"As janelas dos cômodos que a casa ganha com o nível abrem e fecham com E, uma por uma. Aberta, dá para atirar por ela; fechada, segura a bala.",
+			"Robôs, guardas e gerentes ficaram bem mais leves para a placa de vídeo, com a mesma cara de sempre.",
+			"O chão da ilha, a grama ao longe, as árvores e a árvore de linha também pesam menos no seu PC.",
+			"O machadinho só corta a árvore de perto, onde a lâmina encosta. Antes ele cortava de longe."
+		],
+		"title": "Gente nas barracas e robôs mais leves"
+	},
+	{
 		"build": 167,
 		"items": [
 			"A tecla H volta a ser a das dicas. Depois do começo do jogo, ela abre os tutoriais: dinheiro, robôs, picareta, vigias, ilhas e mais.",
@@ -152,14 +163,5 @@
 			"O quadro Top do Servidor mostra todo mundo."
 		],
 		"title": "12 pessoas por servidor"
-	},
-	{
-		"build": 153,
-		"items": [
-			"O corpo e a roupa do boneco são novos, no homem e na mulher: camisa xadrez de manga dobrada, jeans, cinto e bota.",
-			"Olhando para baixo, você também vê a roupa nova.",
-			"As roupas do guarda-roupa continuam valendo e vestem no corpo novo."
-		],
-		"title": "Boneco de roupa nova"
 	}
 ]
