@@ -1,5 +1,13 @@
 [
 	{
+		"build": 171,
+		"items": [
+			"Paredes, pisos e cercas agora mostram a vida. Bata com qualquer coisa, até com a mão, e aparece quanto ainda aguenta. O soco não tira nada.",
+			"As sombras das árvores que estão fora da tela ou bem longe pesam menos no seu PC. As que você vê continuam iguais."
+		],
+		"title": "Parede com vida"
+	},
+	{
 		"build": 170,
 		"items": [
 			"Quem é do seu grupo agora abre os baús da sua casa, dos cômodos e os baús pequenos: dá para pegar e guardar.",
@@ -155,16 +163,5 @@
 			"O convite de grupo ou de amizade agora vem na tábua de madeira, com um fio que mostra quanto tempo falta."
 		],
 		"title": "Economia nova, e quem cai ainda não morreu"
-	},
-	{
-		"build": 156,
-		"items": [
-			"Consertado: em modo admin, a roupa, a proteção e as peças da arma dos outros jogadores aparecem, também quando eles trocam.",
-			"Administração: painel novo, com todos os servidores ligados, quem está em cada um e um botão para ir até lá.",
-			"O menu inicial ganhou a opção Sair do jogo.",
-			"A mesa de craft gira só com o R: a bolinha do mouse não vira mais a peça.",
-			"Ao fechar um baú, o aviso no canto mostra o que você pegou e quanto."
-		],
-		"title": "A roupa de cada um"
 	}
 ]
