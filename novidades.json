@@ -1,5 +1,18 @@
 [
 	{
+		"build": 145,
+		"items": [
+			"O que você larga da mochila agora fica no chão por 5 minutos, e qualquer um pega com E.",
+			"Ao acertar alguém, um guarda ou um robô, você vê quanto da vida tirou e a soma dos golpes seguidos.",
+			"Se a conexão cair e voltar, você continua onde estava na sua ilha, em vez de acordar em casa.",
+			"O braço e a mão são novos, e agora aparecem também quando você olha para baixo.",
+			"Multiplicador do robô: cada carga é um sorteio, e pode vir até o máximo do nível dele.",
+			"As bombas agora se ouvem de longe, até das outras ilhas. O peido de véia também explode alto.",
+			"Portas mais fortes contra o peido de véia: a de madeira cai com 4, a reforçada com 6 e a de ferro com 12. O explosivo grande continua igual."
+		],
+		"title": "Braço novo, itens no chão e bombas mais altas"
+	},
+	{
 		"build": 144,
 		"items": [
 			"A tela de todos os baús mudou: tudo em lista, com o peso e a quantidade, e o item escolhido grande no meio.",
@@ -248,14 +261,5 @@
 			"Baixar uma versão nova enquanto você joga pesa menos no computador."
 		],
 		"title": "Robô transportador e invasão mais justa"
-	},
-	{
-		"build": 130,
-		"items": [
-			"O mapa começa coberto de névoa: só a sua ilha aparece. Pegue o barco e chegue perto das outras para descobrir cada uma.",
-			"O mapa não mostra mais quem entrou na sala nem quem saiu dela. As ilhas do seu grupo continuam à vista.",
-			"As ilhas agora formam um círculo, com todos os cais virados para o meio, onde ficam a ilha principal e a especial."
-		],
-		"title": "Névoa no mapa"
 	}
 ]
