@@ -1,5 +1,14 @@
 [
 	{
+		"build": 163,
+		"items": [
+			"O jogo ficou bem mais leve nas ilhas: o que está no fundo das minas, atrás do morro ou muito longe não pesa mais no seu PC.",
+			"Robôs e guardas fazem menos contas quando estão longe ou fora da sua tela. O trabalho deles não muda.",
+			"Na qualidade Desempenho, as sombras ficaram mais simples e mais leves."
+		],
+		"title": "Mais FPS na ilha"
+	},
+	{
 		"build": 162,
 		"items": [
 			"Em alguns PCs, a qualidade Bonita enchia a tela de quadrados pretos. Mudamos a suavização das bordas, que era a causa mais provável, e ela também ficou mais leve."
@@ -142,17 +151,5 @@
 			"Voz com direção: dá para saber se quem fala está à esquerda, à direita, na frente ou atrás. Com fone fica melhor."
 		],
 		"title": "De que lado vem a voz"
-	},
-	{
-		"build": 148,
-		"items": [
-			"Quando uma versão nova chega no meio da partida, o jogo não dá mais aquela travada.",
-			"A tela Novidades abre na hora.",
-			"A voz chega mais longe: 50 metros, em vez de 30.",
-			"Barcos e pessoas ao longe andam lisos, sem parar e pular quando a internet oscila.",
-			"Lista de amigos: mostra quem está jogando, em qual sala e quantos há nela, e o Entrar cai na sala do amigo.",
-			"Jogar agora dá preferência à sala em que estão os seus amigos."
-		],
-		"title": "Atualização sem travar o jogo"
 	}
 ]
