@@ -1,5 +1,13 @@
 [
 	{
+		"build": 184,
+		"items": [
+			"Todo minério agora cabe em 32 por espaço, na mochila e nos baús pequenos. O ferro cabia 64, e os mais raros, 16 ou 8.",
+			"Quem já tinha mais que isso não perde nada: o que passa fica guardado, e só não dá para pegar mais até abrir espaço."
+		],
+		"title": "Minério: 32 por espaço"
+	},
+	{
 		"build": 183,
 		"items": [
 			"A escada agora entra em sala já pronta: ela abre o piso de cima para passar, e metade do que ele custou volta.",
@@ -137,12 +145,5 @@
 			"Para pôr uma fundação embaixo de você, agora tem que pular na hora de colocar. Onde tem outra pessoa, não dá para construir, e ninguém mais é jogado para cima."
 		],
 		"title": "Os baús são do grupo"
-	},
-	{
-		"build": 169,
-		"items": [
-			"Ctrl com Espaço pula mais alto e encolhido: dá para passar por cima da mureta, no vão embaixo do telhado e por trás de um telhado inclinado da sua base."
-		],
-		"title": "Pulo agachado"
 	}
 ]
