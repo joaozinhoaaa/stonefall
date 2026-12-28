@@ -1,5 +1,14 @@
 [
 	{
+		"build": 176,
+		"items": [
+			"Construção agora precisa de apoio. Quebrou o que segura, cai junto tudo o que estava em cima, e não dá mais para construir no ar.",
+			"Peça que quebra não volta mais sozinha: construa outra no lugar. Peça machucada fica assim até você consertar.",
+			"Depois que a base quebra, já dá para desmontar a fundação que sobrou."
+		],
+		"title": "A base cai de verdade"
+	},
+	{
 		"build": 175,
 		"items": [
 			"O peido de véia agora é jogado com o botão de atirar. Quanto mais segura, mais longe vai. Machuca tudo em volta, e uma parede no meio protege.",
@@ -130,12 +139,5 @@
 			"Em alguns PCs, a qualidade Bonita enchia a tela de quadrados pretos. Mudamos a suavização das bordas, que era a causa mais provável, e ela também ficou mais leve."
 		],
 		"title": "Bonita sem quadrados pretos"
-	},
-	{
-		"build": 161,
-		"items": [
-			"A mão segura a bandana, a linha e o remédio com o punho reto, em qualquer ângulo."
-		],
-		"title": "Mão firme"
 	}
 ]
