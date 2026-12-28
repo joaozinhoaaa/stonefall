@@ -1,5 +1,13 @@
 [
 	{
+		"build": 193,
+		"items": [
+			"Em Configurações, Controles, cada ação pode ter uma segunda tecla ou um botão do mouse: clique no + ao lado dela.",
+			"Bater e atirar continua com uma tecla só, para ninguém tirar vantagem."
+		],
+		"title": "Duas teclas por ação"
+	},
+	{
 		"build": 192,
 		"items": [
 			"O machado agora pega exatamente onde a árvore aparece, do pé do tronco até em cima.",
@@ -151,15 +159,5 @@
 			"Quem é do seu grupo e pode construir também gira e melhora assim na sua base."
 		],
 		"title": "Martelo novo"
-	},
-	{
-		"build": 178,
-		"items": [
-			"Corte a fundação, o piso e a parede na diagonal: aperte Q com a peça na mão e R para girar. A porta e a janela também.",
-			"Escada em espiral, que sobe girando num quadrado só, e meia escada. É a mesma tecla da escada: aperte de novo para trocar.",
-			"Piso na mureta: mire o Piso no topo de uma mureta e ele fica à meia altura. A meia escada sobe até ele.",
-			"Amigos do grupo também constroem com elas na sua base."
-		],
-		"title": "Peças novas para a sua base"
 	}
 ]
