@@ -1,5 +1,20 @@
 [
 	{
+		"build": 187,
+		"items": [
+			"Árvores refeitas: tronco inteiro com casca de verdade, raízes e galhos grossos. Você só esbarra no que vê, e a construção não aceita mais ficar atravessada num galho.",
+			"Aperte F5 para trocar entre primeira e terceira pessoa. Mirando, a visão volta sozinha para os olhos.",
+			"Ilha especial: você só entra ao passar pela abertura entre as duas boias. Em grupo, primeiro todos aceitam, e aí a passagem abre.",
+			"Nadando e olhando para baixo, a mancha redonda na água sumiu.",
+			"Com o poço ou o depósito da roça na mão, você não sai mais andando sozinho.",
+			"A enxada agora mexe só no canteiro que você mira, mesmo com outro encostado.",
+			"Na loja, melhorar a terra agora explica que vale na hora num canteiro já posto na ilha, e avisa quando deu certo.",
+			"O quadro do seu grupo, na mochila, ficou mais limpo e mostra a coroa do líder.",
+			"A chaminé do ferreiro agora encosta no telhado e perdeu as manchas claras."
+		],
+		"title": "Árvores novas e 3ª pessoa"
+	},
+	{
 		"build": 186,
 		"items": [
 			"O dinheiro agora fica numa tábua só, encostada na placa da vida: na moeda, o que está na sua mão; no cofre, o que está guardado.",
@@ -134,13 +149,5 @@
 			"As caixas e o carrinho da mina também aceitam cadeado, na bancada da mina."
 		],
 		"title": "Baús com cadeado"
-	},
-	{
-		"build": 172,
-		"items": [
-			"Agora você constrói na base de quem é do seu grupo: leve o material na mochila e use a tecla de construir na ilha dele. O dono precisa estar no jogo.",
-			"O dono escolhe quem pode na página Amigos, em \"Construir na base\". Só ele desmonta."
-		],
-		"title": "Construa na base do grupo"
 	}
 ]
