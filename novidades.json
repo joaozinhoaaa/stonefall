@@ -1,5 +1,12 @@
 [
 	{
+		"build": 180,
+		"items": [
+			"As bases de ferro não mostram mais clarões brancos nem pontos pretos."
+		],
+		"title": "Fim dos clarões no ferro"
+	},
+	{
 		"build": 179,
 		"items": [
 			"Errou o lado? Em Melhorar, mire na porta, na escada ou na peça cortada e aperte R: ela gira no lugar, de graça.",
@@ -133,15 +140,5 @@
 			"Na ilha especial, a ametista agora vale $ 200 e a opala $ 560."
 		],
 		"title": "Construa a sua base"
-	},
-	{
-		"build": 165,
-		"items": [
-			"Quem fica sem vida por tiro, golpe ou guarda, com alguém a menos de 60 metros, cai e engatinha em vez de morrer na hora. A versão 157 dizia isso, mas a novidade tinha ficado de fora por engano.",
-			"Segure E por 5 segundos para levantar quem caiu, amigo ou não. Mais dano finaliza a pessoa.",
-			"Vale quando os dois estão nesta versão.",
-			"Na ilha especial, a tela não mostra mais quantas pessoas estão lá."
-		],
-		"title": "Agora sim: cair antes de morrer"
 	}
 ]
