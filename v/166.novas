@@ -1,0 +1,162 @@
+[
+	{
+		"build": 166,
+		"items": [
+			"Construa peça por peça, em qualquer lugar da sua ilha: fundação, piso, parede, janela, porta, mureta, escada, teto e telhado.",
+			"Cada peça melhora aos poucos: madeira, madeira reforçada, pedra e ferro. Também dá para consertar e desmontar.",
+			"Toda árvore da ilha agora dá madeira e nasce de novo.",
+			"O machado e a enxada sobem de nível na bigorna, como a picareta.",
+			"Tiro, flecha, bomba, faca e machado valem na base. Há metas novas para ela.",
+			"No Mac o jogo volta a se atualizar sozinho. Quem já joga no Mac precisa baixar de novo uma vez.",
+			"A base, a madeira e as ferramentas foram feitas pelo Crohn.",
+			"Na ilha especial, a ametista agora vale $ 200 e a opala $ 560."
+		],
+		"title": "Construa a sua base"
+	},
+	{
+		"build": 165,
+		"items": [
+			"Quem fica sem vida por tiro, golpe ou guarda, com alguém a menos de 60 metros, cai e engatinha em vez de morrer na hora. A versão 157 dizia isso, mas a novidade tinha ficado de fora por engano.",
+			"Segure E por 5 segundos para levantar quem caiu, amigo ou não. Mais dano finaliza a pessoa.",
+			"Vale quando os dois estão nesta versão.",
+			"Na ilha especial, a tela não mostra mais quantas pessoas estão lá."
+		],
+		"title": "Agora sim: cair antes de morrer"
+	},
+	{
+		"build": 164,
+		"items": [
+			"A ilha especial agora tem gramado: só o campo de lava, as trilhas e a praia continuam sem.",
+			"Cair dos morros da ilha especial machuca bem menos.",
+			"No cais da lagoa, o barco chega em 12 segundos em vez de 20.",
+			"Se o jogo se atualizar quando você está voltando da ilha especial, você chega de barco, e não direto em casa."
+		],
+		"title": "Grama na ilha especial"
+	},
+	{
+		"build": 163,
+		"items": [
+			"O jogo ficou bem mais leve nas ilhas: o que está no fundo das minas, atrás do morro ou muito longe não pesa mais no seu PC.",
+			"Robôs e guardas fazem menos contas quando estão longe ou fora da sua tela. O trabalho deles não muda.",
+			"Na qualidade Desempenho, as sombras ficaram mais simples e mais leves."
+		],
+		"title": "Mais FPS na ilha"
+	},
+	{
+		"build": 162,
+		"items": [
+			"Em alguns PCs, a qualidade Bonita enchia a tela de quadrados pretos. Mudamos a suavização das bordas, que era a causa mais provável, e ela também ficou mais leve."
+		],
+		"title": "Bonita sem quadrados pretos"
+	},
+	{
+		"build": 161,
+		"items": [
+			"A mão segura a bandana, a linha e o remédio com o punho reto, em qualquer ângulo."
+		],
+		"title": "Mão firme"
+	},
+	{
+		"build": 160,
+		"items": [
+			"A ilha especial foi refeita do zero: 300 metros de ponta a ponta, com lagoa, canal, cânion, mirante, bosque, mina velha, barco naufragado e um campo de lava que queima.",
+			"Embaixo dela há uma gruta com duas entradas e minério lá dentro.",
+			"São 10 cais, longe um do outro. Você chega num deles, longe das outras pessoas.",
+			"São 66 pedras com minério, em vez de 36. As de cima demoram mais para voltar.",
+			"O mapa mostra a ilha inteira, com o nome dos lugares."
+		],
+		"title": "A ilha especial nova"
+	},
+	{
+		"build": 159,
+		"items": [
+			"Mais FPS na ilha, primeira parte: em monitor rápido, quando o PC não acompanhava, o jogo fazia a mesma conta várias vezes por quadro. Robôs, barcos, cercas e fábrica também pesam menos.",
+			"Saiu do jogo, caiu ou o servidor reiniciou? Ao voltar para o mesmo servidor, você continua no seu grupo, com o mesmo líder.",
+			"Os avisos de robô quebrado e baú cheio se escondem com a tecla End. Se aparecer um aviso novo, eles voltam.",
+			"O aviso da administração ficou pequeno, com um escudo do lado mostrando de quem é."
+		],
+		"title": "Mais FPS, e o grupo não se desfaz"
+	},
+	{
+		"build": 158,
+		"items": [
+			"Mais FPS: a sincronização vertical (VSync) agora começa desligada para todo mundo. Ligada, ela travava em 30 o PC que não segurava 60. Dá para ligar de novo em Configurações, Vídeo.",
+			"O baú abre com a mochila à esquerda e o baú à direita, com os quadradinhos todos à vista.",
+			"O seu grupo aparece numa tábua de madeira só, com você dentro. Quem é líder tem uma coroa em cima do nome.",
+			"Quem chamou a primeira pessoa é líder do grupo, e só o líder convida. No Tab, ele pode passar a liderança para outra pessoa.",
+			"No baú, clique rápido passa o item na hora, sem virar arrasto. Shift + clique passa tudo que você tem daquele item.",
+			"Dentro do baú, arraste cada item para o quadradinho que quiser. O seu baú fica arrumado do jeito que você deixou."
+		],
+		"title": "Mais FPS, e o baú lado a lado"
+	},
+	{
+		"build": 157,
+		"items": [
+			"O fósforo agora vem logo depois do ouro. A ordem das minas da ilha ficou: bronze, ouro, fósforo, esmeralda e jade.",
+			"Quem já abriu uma mina continua com ela e não paga nada a mais.",
+			"Preço de venda: fósforo $ 15, esmeralda $ 20 e jade $ 25.",
+			"Abrir as minas e expandir a ilha custa mais, para cada mina durar mais tempo de jogo.",
+			"Robôs com preço novo: o primeiro de cada mina se paga rápido, e cada um depois dele custa mais.",
+			"As melhorias ficam mais caras a cada robô da mesma mina. O preço é do lugar do robô: guardar um não muda o preço dos outros.",
+			"Da mina de topázio em diante, cada robô traz 6 minérios por vez, em vez de 1.",
+			"Picaretas na ordem nova: a 4ª é de fósforo, a 5ª de esmeralda e a 6ª de jade. A sua continua com a mesma força.",
+			"Armas, balas, coletes, capacetes e bombas pedem mais material.",
+			"Ilha especial: ametista a $ 100 e opala a $ 280. A picareta melhor tira mais cristais de cada pedra, até 8.",
+			"Quem fica sem vida com alguém a menos de 60 metros agora cai e engatinha, em vez de morrer na hora. Segure E por 5 segundos para levantar a pessoa, amiga ou não.",
+			"Quem está caído morre em 40 segundos sem ajuda, ou antes, se levar mais dano. Dá para desistir segurando R. Sair do jogo caído conta como morte.",
+			"Morreu? A sua picareta está no primeiro baú que você abrir, seu ou de quem é do seu grupo.",
+			"Os robôs, os guardas, o organizador e o vendedor da ilha dos outros andam lisos, sem travadinhas.",
+			"Agachar na frente de um guarda que já te viu não faz mais ele parar de atirar. Antes de ser visto, agachar continua escondendo.",
+			"O barqueiro das encomendas paga o que você conseguiu entregar e leva o resto do pedido embora: da próxima vez ele vem com outro.",
+			"Árvore de linha com menu novo: foto do jogo na tela inteira, quanta linha há na caixa e o que cada melhoria dá antes de você comprar.",
+			"Largar um item no chão da ilha especial tira ele da mochila uma vez só. A faca e o machadinho não somem mais ao serem largados.",
+			"Boné do guarda-roupa: a aba ficou inteira e o emblema preso no lugar.",
+			"O convite de grupo ou de amizade agora vem na tábua de madeira, com um fio que mostra quanto tempo falta."
+		],
+		"title": "Economia nova, e quem cai ainda não morreu"
+	},
+	{
+		"build": 156,
+		"items": [
+			"Consertado: em modo admin, a roupa, a proteção e as peças da arma dos outros jogadores aparecem, também quando eles trocam.",
+			"Administração: painel novo, com todos os servidores ligados, quem está em cada um e um botão para ir até lá.",
+			"O menu inicial ganhou a opção Sair do jogo.",
+			"A mesa de craft gira só com o R: a bolinha do mouse não vira mais a peça.",
+			"Ao fechar um baú, o aviso no canto mostra o que você pegou e quanto."
+		],
+		"title": "A roupa de cada um"
+	},
+	{
+		"build": 155,
+		"items": [
+			"A mão aparece segurando a bandana, a linha e o remédio.",
+			"A porta da casa e o portão da fábrica ficam iguais para todos: se alguém do grupo abriu com você longe, você já encontra aberto."
+		],
+		"title": "Mão e porta consertadas"
+	},
+	{
+		"build": 154,
+		"items": [
+			"Agora cabem 12 pessoas em cada servidor, em vez de 8.",
+			"O mar ganhou mais quatro lugares para ilhas, e os cais têm vaga para 12 barcos.",
+			"O quadro Top do Servidor mostra todo mundo."
+		],
+		"title": "12 pessoas por servidor"
+	},
+	{
+		"build": 153,
+		"items": [
+			"O corpo e a roupa do boneco são novos, no homem e na mulher: camisa xadrez de manga dobrada, jeans, cinto e bota.",
+			"Olhando para baixo, você também vê a roupa nova.",
+			"As roupas do guarda-roupa continuam valendo e vestem no corpo novo."
+		],
+		"title": "Boneco de roupa nova"
+	},
+	{
+		"build": 152,
+		"items": [
+			"O quadro Top do Servidor volta a mostrar todo mundo para quem está em modo admin."
+		],
+		"title": "Top do Servidor no modo admin"
+	}
+]

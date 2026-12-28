@@ -1,5 +1,19 @@
 [
 	{
+		"build": 166,
+		"items": [
+			"Construa peça por peça, em qualquer lugar da sua ilha: fundação, piso, parede, janela, porta, mureta, escada, teto e telhado.",
+			"Cada peça melhora aos poucos: madeira, madeira reforçada, pedra e ferro. Também dá para consertar e desmontar.",
+			"Toda árvore da ilha agora dá madeira e nasce de novo.",
+			"O machado e a enxada sobem de nível na bigorna, como a picareta.",
+			"Tiro, flecha, bomba, faca e machado valem na base. Há metas novas para ela.",
+			"No Mac o jogo volta a se atualizar sozinho. Quem já joga no Mac precisa baixar de novo uma vez.",
+			"A base, a madeira e as ferramentas foram feitas pelo Crohn.",
+			"Na ilha especial, a ametista agora vale $ 200 e a opala $ 560."
+		],
+		"title": "Construa a sua base"
+	},
+	{
 		"build": 165,
 		"items": [
 			"Quem fica sem vida por tiro, golpe ou guarda, com alguém a menos de 60 metros, cai e engatinha em vez de morrer na hora. A versão 157 dizia isso, mas a novidade tinha ficado de fora por engano.",
@@ -144,17 +158,5 @@
 			"O quadro Top do Servidor volta a mostrar todo mundo para quem está em modo admin."
 		],
 		"title": "Top do Servidor no modo admin"
-	},
-	{
-		"build": 151,
-		"items": [
-			"Baú com quadradinhos, tudo à vista: clique passa uma pilha, Shift + clique passa tudo, botão direito passa metade, e dá para arrastar.",
-			"Robô quebrado e baú cheio aparecem um por um, com foto, nome e mina, em cima do lembrete da roleta.",
-			"Tiro e facada: todo acerto que aparece na mira conta, mesmo quando a internet junta vários de uma vez.",
-			"Explosão respeita parede: atrás de uma parede, de um muro ou de uma porta que aguentou, você não leva dano nem é empurrado.",
-			"Se só parte do corpo está exposta, o dano é menor.",
-			"O encarregado da fábrica está de cara nova e segura a prancheta com as duas mãos."
-		],
-		"title": "Baú novo e parede que segura explosão"
 	}
 ]
