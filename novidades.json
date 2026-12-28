@@ -1,5 +1,15 @@
 [
 	{
+		"build": 185,
+		"items": [
+			"Moto e quadriciclo agora saltam: acelere numa rampa ou num barranco e você sai voando. Quem está perto também vê.",
+			"No pouso a suspensão afunda e a terra levanta. De muito alto, o tombo come um pouco da velocidade.",
+			"O céu não gira mais quando você chega de barco perto de outra ilha: o sol fica parado no lugar dele.",
+			"A barra de construir ficou mais limpa: uma casa para cada tecla, o preço ao lado do nome e só as teclas que importam."
+		],
+		"title": "A moto salta"
+	},
+	{
 		"build": 184,
 		"items": [
 			"Todo minério agora cabe em 32 por espaço, na mochila e nos baús pequenos. O ferro cabia 64, e os mais raros, 16 ou 8.",
@@ -132,18 +142,5 @@
 			"As sombras das árvores que estão fora da tela ou bem longe pesam menos no seu PC. As que você vê continuam iguais."
 		],
 		"title": "Parede com vida"
-	},
-	{
-		"build": 170,
-		"items": [
-			"Quem é do seu grupo agora abre os baús da sua casa, dos cômodos e os baús pequenos: dá para pegar e guardar.",
-			"O organizador da ilha ganhou a página Amigos. Ali você escolhe, pessoa por pessoa, quem abre os baús, quem pega itens, quem abre as portas e quem usa a mina e as máquinas.",
-			"A escolha vale na hora. Com você fora do jogo, os seus baús ficam fechados.",
-			"O machado quase não machuca mais parede e cerca: ele é para cortar árvore.",
-			"Quem invade não vê mais quantas bombas ou golpes faltam para derrubar.",
-			"Base mais resistente: a madeira cai com 2 peidos de véia, a reforçada com 4, e cada melhoria aguenta mais.",
-			"Para pôr uma fundação embaixo de você, agora tem que pular na hora de colocar. Onde tem outra pessoa, não dá para construir, e ninguém mais é jogado para cima."
-		],
-		"title": "Os baús são do grupo"
 	}
 ]
