@@ -1,0 +1,147 @@
+[
+	{
+		"build": 178,
+		"items": [
+			"Corte a fundação, o piso e a parede na diagonal: aperte Q com a peça na mão e R para girar. A porta e a janela também.",
+			"Escada em espiral, que sobe girando num quadrado só, e meia escada. É a mesma tecla da escada: aperte de novo para trocar.",
+			"Piso na mureta: mire o Piso no topo de uma mureta e ele fica à meia altura. A meia escada sobe até ele.",
+			"Amigos do grupo também constroem com elas na sua base."
+		],
+		"title": "Peças novas para a sua base"
+	},
+	{
+		"build": 177,
+		"items": [
+			"Topázio, rubi, safira, diamante, tanzanita, alexandrita e diamante negro agora têm um caminho diferente cada uma. O que os robôs rendem continua quase igual.",
+			"Nessas minas, o carrinho também leva o que ficou no caixote do fundo antes de subir.",
+			"Ficou mais fácil fazer base na ladeira: a fundação agora abaixa a terra que passa do piso.",
+			"As estradas ficam livres: não dá mais para construir em cima delas. Quem já construiu não perde nada."
+		],
+		"title": "Sete minas novas por dentro"
+	},
+	{
+		"build": 176,
+		"items": [
+			"Construção agora precisa de apoio. Quebrou o que segura, cai junto tudo o que estava em cima, e não dá mais para construir no ar.",
+			"Peça que quebra não volta mais sozinha: construa outra no lugar. Peça machucada fica assim até você consertar.",
+			"Depois que a base quebra, já dá para desmontar a fundação que sobrou."
+		],
+		"title": "A base cai de verdade"
+	},
+	{
+		"build": 175,
+		"items": [
+			"O peido de véia agora é jogado com o botão de atirar. Quanto mais segura, mais longe vai. Machuca tudo em volta, e uma parede no meio protege.",
+			"Cada arma tira um tanto de vida da construção: peido de véia 100, explosivo grande 300, picareta 5, machado 1. Madeira tem 200, reforçada 400, pedra 600 e ferro 1.000."
+		],
+		"title": "Jogue a bomba"
+	},
+	{
+		"build": 174,
+		"items": [
+			"A árvore quebra no tronco e cai de verdade. Quanto mais fina, menos golpes.",
+			"Cuidado: se ela cair em cima de alguém, machuca e empurra."
+		],
+		"title": "Árvores que caem de verdade"
+	},
+	{
+		"build": 173,
+		"items": [
+			"O baú pequeno da mesa de craft agora vai em cima de qualquer piso da casa ou da base. Abra ele para melhorar, até o Cofre II.",
+			"Ponha até três cadeados no baú. Quem invade precisa resolver o joguinho de cada um; errou três vezes, emperra e avisa você.",
+			"As caixas e o carrinho da mina também aceitam cadeado, na bancada da mina."
+		],
+		"title": "Baús com cadeado"
+	},
+	{
+		"build": 172,
+		"items": [
+			"Agora você constrói na base de quem é do seu grupo: leve o material na mochila e use a tecla de construir na ilha dele. O dono precisa estar no jogo.",
+			"O dono escolhe quem pode na página Amigos, em \"Construir na base\". Só ele desmonta."
+		],
+		"title": "Construa na base do grupo"
+	},
+	{
+		"build": 171,
+		"items": [
+			"Paredes, pisos e cercas agora mostram a vida. Bata com qualquer coisa, até com a mão, e aparece quanto ainda aguenta. O soco não tira nada.",
+			"As sombras das árvores que estão fora da tela ou bem longe pesam menos no seu PC. As que você vê continuam iguais."
+		],
+		"title": "Parede com vida"
+	},
+	{
+		"build": 170,
+		"items": [
+			"Quem é do seu grupo agora abre os baús da sua casa, dos cômodos e os baús pequenos: dá para pegar e guardar.",
+			"O organizador da ilha ganhou a página Amigos. Ali você escolhe, pessoa por pessoa, quem abre os baús, quem pega itens, quem abre as portas e quem usa a mina e as máquinas.",
+			"A escolha vale na hora. Com você fora do jogo, os seus baús ficam fechados.",
+			"O machado quase não machuca mais parede e cerca: ele é para cortar árvore.",
+			"Quem invade não vê mais quantas bombas ou golpes faltam para derrubar.",
+			"Base mais resistente: a madeira cai com 2 peidos de véia, a reforçada com 4, e cada melhoria aguenta mais.",
+			"Para pôr uma fundação embaixo de você, agora tem que pular na hora de colocar. Onde tem outra pessoa, não dá para construir, e ninguém mais é jogado para cima."
+		],
+		"title": "Os baús são do grupo"
+	},
+	{
+		"build": 169,
+		"items": [
+			"Ctrl com Espaço pula mais alto e encolhido: dá para passar por cima da mureta, no vão embaixo do telhado e por trás de um telhado inclinado da sua base."
+		],
+		"title": "Pulo agachado"
+	},
+	{
+		"build": 168,
+		"items": [
+			"Agora tem uma pessoa atendendo na VENDA e outra na LOJA. Elas olham para você e acenam quando você chega.",
+			"As janelas dos cômodos que a casa ganha com o nível abrem e fecham com E, uma por uma. Aberta, dá para atirar por ela; fechada, segura a bala.",
+			"Robôs, guardas e gerentes ficaram bem mais leves para a placa de vídeo, com a mesma cara de sempre.",
+			"O chão da ilha, a grama ao longe, as árvores e a árvore de linha também pesam menos no seu PC.",
+			"O machadinho só corta a árvore de perto, onde a lâmina encosta. Antes ele cortava de longe."
+		],
+		"title": "Gente nas barracas e robôs mais leves"
+	},
+	{
+		"build": 167,
+		"items": [
+			"A tecla H volta a ser a das dicas. Depois do começo do jogo, ela abre os tutoriais: dinheiro, robôs, picareta, vigias, ilhas e mais.",
+			"A tecla J abre o guia da base. Dá para trocar as duas nas configurações.",
+			"Telhado reto na barra de construir, ao lado do inclinado. A tecla 8 alterna os dois.",
+			"O aviso da roleta não fica mais parado na tela: aparece só de vez em quando."
+		],
+		"title": "Tutoriais e telhado reto"
+	},
+	{
+		"build": 166,
+		"items": [
+			"Construa peça por peça, em qualquer lugar da sua ilha: fundação, piso, parede, janela, porta, mureta, escada, teto e telhado.",
+			"Cada peça melhora aos poucos: madeira, madeira reforçada, pedra e ferro. Também dá para consertar e desmontar.",
+			"Toda árvore da ilha agora dá madeira e nasce de novo.",
+			"O machado e a enxada sobem de nível na bigorna, como a picareta.",
+			"Tiro, flecha, bomba, faca e machado valem na base. Há metas novas para ela.",
+			"No Mac o jogo volta a se atualizar sozinho. Quem já joga no Mac precisa baixar de novo uma vez.",
+			"A base, a madeira e as ferramentas foram feitas pelo Crohn.",
+			"Na ilha especial, a ametista agora vale $ 200 e a opala $ 560."
+		],
+		"title": "Construa a sua base"
+	},
+	{
+		"build": 165,
+		"items": [
+			"Quem fica sem vida por tiro, golpe ou guarda, com alguém a menos de 60 metros, cai e engatinha em vez de morrer na hora. A versão 157 dizia isso, mas a novidade tinha ficado de fora por engano.",
+			"Segure E por 5 segundos para levantar quem caiu, amigo ou não. Mais dano finaliza a pessoa.",
+			"Vale quando os dois estão nesta versão.",
+			"Na ilha especial, a tela não mostra mais quantas pessoas estão lá."
+		],
+		"title": "Agora sim: cair antes de morrer"
+	},
+	{
+		"build": 164,
+		"items": [
+			"A ilha especial agora tem gramado: só o campo de lava, as trilhas e a praia continuam sem.",
+			"Cair dos morros da ilha especial machuca bem menos.",
+			"No cais da lagoa, o barco chega em 12 segundos em vez de 20.",
+			"Se o jogo se atualizar quando você está voltando da ilha especial, você chega de barco, e não direto em casa."
+		],
+		"title": "Grama na ilha especial"
+	}
+]

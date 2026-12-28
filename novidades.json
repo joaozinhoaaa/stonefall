@@ -1,5 +1,15 @@
 [
 	{
+		"build": 178,
+		"items": [
+			"Corte a fundação, o piso e a parede na diagonal: aperte Q com a peça na mão e R para girar. A porta e a janela também.",
+			"Escada em espiral, que sobe girando num quadrado só, e meia escada. É a mesma tecla da escada: aperte de novo para trocar.",
+			"Piso na mureta: mire o Piso no topo de uma mureta e ele fica à meia altura. A meia escada sobe até ele.",
+			"Amigos do grupo também constroem com elas na sua base."
+		],
+		"title": "Peças novas para a sua base"
+	},
+	{
 		"build": 177,
 		"items": [
 			"Topázio, rubi, safira, diamante, tanzanita, alexandrita e diamante negro agora têm um caminho diferente cada uma. O que os robôs rendem continua quase igual.",
@@ -133,14 +143,5 @@
 			"Se o jogo se atualizar quando você está voltando da ilha especial, você chega de barco, e não direto em casa."
 		],
 		"title": "Grama na ilha especial"
-	},
-	{
-		"build": 163,
-		"items": [
-			"O jogo ficou bem mais leve nas ilhas: o que está no fundo das minas, atrás do morro ou muito longe não pesa mais no seu PC.",
-			"Robôs e guardas fazem menos contas quando estão longe ou fora da sua tela. O trabalho deles não muda.",
-			"Na qualidade Desempenho, as sombras ficaram mais simples e mais leves."
-		],
-		"title": "Mais FPS na ilha"
 	}
 ]
