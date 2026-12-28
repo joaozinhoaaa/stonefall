@@ -1,5 +1,23 @@
 [
 	{
+		"build": 182,
+		"items": [
+			"Atenção, dinheiro: agora ele anda na sua mão, e quem morre derruba o que está nela. Guarde no cofre ou num baú. Quem já joga ganhou um cofre de graça com tudo dentro: ponha um cadeado nele.",
+			"Quem invade e abre um baú leva 30% do dinheiro dele, e depois aquele baú descansa 30 minutos.",
+			"Os robôs e os guardas usam bateria e param quando ela acaba. O aviso vem aos 20%. Faça ou compre outra e troque no gerente. Todos começam com a bateria cheia.",
+			"Consertar robô atacado custa pelo que você pagou nele. O kit de reparo conserta de graça até $600.",
+			"Depois de um roubo grande a sua ilha descansa de 10 minutos a 1 hora. Quem ataca outra ilha perde o descanso da sua.",
+			"Troca de tiro mais longa entre pessoas, e dá para deitar com Z.",
+			"Do nível 1 ao 4, quem morre não perde nada, a não ser invadindo alguém ou na ilha especial.",
+			"Muro em volta da ilha com portão, torres de vigia, sentinelas e guardas da praia.",
+			"Moto, quadriciclo e caminhonete na loja. A caminhonete leva o minério até a venda.",
+			"Plantação com robôs, posto do lenhador e a loja, a venda, o ferreiro e a fábrica mudam de lugar com o martelo.",
+			"Consertado: o jogo podia fechar sozinho em ilha com muitas minas abertas.",
+			"Desenho novo em quase tudo, e o jogo mais leve."
+		],
+		"title": "Uma ilha inteira para cuidar"
+	},
+	{
 		"build": 181,
 		"items": [
 			"Portão duplo: duas folhas e um vão bem mais largo. Aperte 4 de novo na porta.",
@@ -127,15 +145,5 @@
 			"O machadinho só corta a árvore de perto, onde a lâmina encosta. Antes ele cortava de longe."
 		],
 		"title": "Gente nas barracas e robôs mais leves"
-	},
-	{
-		"build": 167,
-		"items": [
-			"A tecla H volta a ser a das dicas. Depois do começo do jogo, ela abre os tutoriais: dinheiro, robôs, picareta, vigias, ilhas e mais.",
-			"A tecla J abre o guia da base. Dá para trocar as duas nas configurações.",
-			"Telhado reto na barra de construir, ao lado do inclinado. A tecla 8 alterna os dois.",
-			"O aviso da roleta não fica mais parado na tela: aparece só de vez em quando."
-		],
-		"title": "Tutoriais e telhado reto"
 	}
 ]
