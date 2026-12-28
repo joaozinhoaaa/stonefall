@@ -1,5 +1,12 @@
 [
 	{
+		"build": 161,
+		"items": [
+			"A mão segura a bandana, a linha e o remédio com o punho reto, em qualquer ângulo."
+		],
+		"title": "Mão firme"
+	},
+	{
 		"build": 160,
 		"items": [
 			"A ilha especial foi refeita do zero: 300 metros de ponta a ponta, com lagoa, canal, cânion, mirante, bosque, mina velha, barco naufragado e um campo de lava que queima.",
@@ -147,16 +154,5 @@
 			"Ilha especial: o barco que chega no cais leva só quem subir primeiro, tenha chamado ou não. Os outros precisam chamar outro."
 		],
 		"title": "O barco é de quem subir primeiro"
-	},
-	{
-		"build": 146,
-		"items": [
-			"A versão nova agora aparece para todo mundo na mesma hora, em vez de chegar primeiro para uns.",
-			"Apertar Jogar com o jogo desatualizado agora baixa a versão nova antes de entrar na sala.",
-			"Ilha especial: você nunca chega no cais em que alguém está perto ou mirando, se houver outro livre.",
-			"Olhar para baixo e girar não deixa mais o corpo tremendo.",
-			"Com a sua base sendo atacada, a cama não cura: só 30 segundos depois do último dano na porta, na cerca, nos baús, nos guardas ou nos robôs."
-		],
-		"title": "Atualização na mesma hora para todos"
 	}
 ]
