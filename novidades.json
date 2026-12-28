@@ -1,5 +1,17 @@
 [
 	{
+		"build": 158,
+		"items": [
+			"Mais FPS: a sincronização vertical (VSync) agora começa desligada para todo mundo. Ligada, ela travava em 30 o PC que não segurava 60. Dá para ligar de novo em Configurações, Vídeo.",
+			"O baú abre com a mochila à esquerda e o baú à direita, com os quadradinhos todos à vista.",
+			"O seu grupo aparece numa tábua de madeira só, com você dentro. Quem é líder tem uma coroa em cima do nome.",
+			"Quem chamou a primeira pessoa é líder do grupo, e só o líder convida. No Tab, ele pode passar a liderança para outra pessoa.",
+			"No baú, clique rápido passa o item na hora, sem virar arrasto. Shift + clique passa tudo que você tem daquele item.",
+			"Dentro do baú, arraste cada item para o quadradinho que quiser. O seu baú fica arrumado do jeito que você deixou."
+		],
+		"title": "Mais FPS, e o baú lado a lado"
+	},
+	{
 		"build": 157,
 		"items": [
 			"O fósforo agora vem logo depois do ouro. A ordem das minas da ilha ficou: bronze, ouro, fósforo, esmeralda e jade.",
@@ -165,12 +177,5 @@
 			"Pegar a flecha do chão com E funciona de primeira, andando ou correndo, e também na ilha dos outros."
 		],
 		"title": "Baú, arco e ilha especial novos"
-	},
-	{
-		"build": 143,
-		"items": [
-			"Discord: não mostra mais em que lugar do jogo você está, só o nome, o nível e quantas pessoas tem na sala."
-		],
-		"title": "Discord sem o lugar"
 	}
 ]
