@@ -1,5 +1,13 @@
 [
 	{
+		"build": 186,
+		"items": [
+			"O dinheiro agora fica numa tábua só, encostada na placa da vida: na moeda, o que está na sua mão; no cofre, o que está guardado.",
+			"Muito dinheiro na mão? O número fica laranja, e uma seta da moeda para o cofre lembra de guardar."
+		],
+		"title": "O dinheiro mais bonito"
+	},
+	{
 		"build": 185,
 		"items": [
 			"Moto e quadriciclo agora saltam: acelere numa rampa ou num barranco e você sai voando. Quem está perto também vê.",
@@ -134,13 +142,5 @@
 			"O dono escolhe quem pode na página Amigos, em \"Construir na base\". Só ele desmonta."
 		],
 		"title": "Construa na base do grupo"
-	},
-	{
-		"build": 171,
-		"items": [
-			"Paredes, pisos e cercas agora mostram a vida. Bata com qualquer coisa, até com a mão, e aparece quanto ainda aguenta. O soco não tira nada.",
-			"As sombras das árvores que estão fora da tela ou bem longe pesam menos no seu PC. As que você vê continuam iguais."
-		],
-		"title": "Parede com vida"
 	}
 ]
