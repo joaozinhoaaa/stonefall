@@ -1,5 +1,16 @@
 [
 	{
+		"build": 156,
+		"items": [
+			"Consertado: em modo admin, a roupa, a proteção e as peças da arma dos outros jogadores aparecem, também quando eles trocam.",
+			"Administração: painel novo, com todos os servidores ligados, quem está em cada um e um botão para ir até lá.",
+			"O menu inicial ganhou a opção Sair do jogo.",
+			"A mesa de craft gira só com o R: a bolinha do mouse não vira mais a peça.",
+			"Ao fechar um baú, o aviso no canto mostra o que você pegou e quanto."
+		],
+		"title": "A roupa de cada um"
+	},
+	{
 		"build": 155,
 		"items": [
 			"A mão aparece segurando a bandana, a linha e o remédio.",
@@ -143,17 +154,5 @@
 			"Não quer mostrar? Desligue em Configurações, em \"Mostrar no Discord\"."
 		],
 		"title": "Stonefall no Discord"
-	},
-	{
-		"build": 141,
-		"items": [
-			"Os robôs de guarda ganharam uma placa igual à dos mineiros: nível, nome, vida e escudo, tudo fácil de ler.",
-			"No mapa, de longe, a ilha mostra só a casa, as minas abertas e você. Aproxime com a roda do mouse para ver o resto.",
-			"Página inicial nova, com a foto da mina.",
-			"A ilha especial agora é uma só, para quem vai sozinho ou em grupo.",
-			"O menu do Esc e a mesa de craft ficaram transparentes: dá para continuar vendo o jogo atrás.",
-			"A Loja do menu do Esc chega em breve. As roupas continuam no guarda-roupa do quarto."
-		],
-		"title": "Guarda e mapa mais claros"
 	}
 ]
