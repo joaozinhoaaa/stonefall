@@ -1,5 +1,16 @@
 [
 	{
+		"build": 191,
+		"items": [
+			"O menu do ferreiro foi refeito: Melhorias, com picareta, machado e enxada, e Forja. Ele mostra a sua ferramenta ao lado da próxima e o que muda em números.",
+			"Ao entrar no jogo, a tela só sai com a ilha toda montada em volta: menos travada ao começar a andar.",
+			"A porta do quarto não aparece mais tapada por uma parede lisa quando vista de longe, e os baús de madeira ficam iguais de longe.",
+			"O aviso de versão nova agora só aparece quando as novidades dela já estão na lista.",
+			"Corrigida a pedra das grutas, que perdia a textura de longe."
+		],
+		"title": "Ferreiro novo"
+	},
+	{
 		"build": 190,
 		"items": [
 			"A árvore cortada mostra madeira de verdade por dentro: anéis finos, casca, rachaduras e a fibra arrancada onde ela quebrou.",
@@ -152,14 +163,5 @@
 			"As estradas ficam livres: não dá mais para construir em cima delas. Quem já construiu não perde nada."
 		],
 		"title": "Sete minas novas por dentro"
-	},
-	{
-		"build": 176,
-		"items": [
-			"Construção agora precisa de apoio. Quebrou o que segura, cai junto tudo o que estava em cima, e não dá mais para construir no ar.",
-			"Peça que quebra não volta mais sozinha: construa outra no lugar. Peça machucada fica assim até você consertar.",
-			"Depois que a base quebra, já dá para desmontar a fundação que sobrou."
-		],
-		"title": "A base cai de verdade"
 	}
 ]
