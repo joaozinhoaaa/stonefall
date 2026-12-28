@@ -1,5 +1,15 @@
 [
 	{
+		"build": 164,
+		"items": [
+			"A ilha especial agora tem gramado: só o campo de lava, as trilhas e a praia continuam sem.",
+			"Cair dos morros da ilha especial machuca bem menos.",
+			"No cais da lagoa, o barco chega em 12 segundos em vez de 20.",
+			"Se o jogo se atualizar quando você está voltando da ilha especial, você chega de barco, e não direto em casa."
+		],
+		"title": "Grama na ilha especial"
+	},
+	{
 		"build": 163,
 		"items": [
 			"O jogo ficou bem mais leve nas ilhas: o que está no fundo das minas, atrás do morro ou muito longe não pesa mais no seu PC.",
@@ -144,12 +154,5 @@
 			"O administrador não aparece mais no Top do Servidor nem no de abates."
 		],
 		"title": "Ilha especial a partir do nível 4"
-	},
-	{
-		"build": 149,
-		"items": [
-			"Voz com direção: dá para saber se quem fala está à esquerda, à direita, na frente ou atrás. Com fone fica melhor."
-		],
-		"title": "De que lado vem a voz"
 	}
 ]
