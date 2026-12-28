@@ -1,5 +1,12 @@
 [
 	{
+		"build": 162,
+		"items": [
+			"Em alguns PCs, a qualidade Bonita enchia a tela de quadrados pretos. Mudamos a suavização das bordas, que era a causa mais provável, e ela também ficou mais leve."
+		],
+		"title": "Bonita sem quadrados pretos"
+	},
+	{
 		"build": 161,
 		"items": [
 			"A mão segura a bandana, a linha e o remédio com o punho reto, em qualquer ângulo."
@@ -147,12 +154,5 @@
 			"Jogar agora dá preferência à sala em que estão os seus amigos."
 		],
 		"title": "Atualização sem travar o jogo"
-	},
-	{
-		"build": 147,
-		"items": [
-			"Ilha especial: o barco que chega no cais leva só quem subir primeiro, tenha chamado ou não. Os outros precisam chamar outro."
-		],
-		"title": "O barco é de quem subir primeiro"
 	}
 ]
