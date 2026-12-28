@@ -1,5 +1,12 @@
 [
 	{
+		"build": 149,
+		"items": [
+			"Voz com direção: dá para saber se quem fala está à esquerda, à direita, na frente ou atrás. Com fone fica melhor."
+		],
+		"title": "De que lado vem a voz"
+	},
+	{
 		"build": 148,
 		"items": [
 			"Quando uma versão nova chega no meio da partida, o jogo não dá mais aquela travada.",
@@ -236,18 +243,5 @@
 			"Alguém entrar com o jogo atualizado não reinicia mais a sala dos outros."
 		],
 		"title": "Quem derrubou quem"
-	},
-	{
-		"build": 134,
-		"items": [
-			"O barqueiro das encomendas volta uns 5 minutos depois de ir embora. Se você entregou tudo, ele traz outra lista.",
-			"Na ilha especial o barco não espera mais no cais: chame por ele e aguarde 20 segundos. Quem está perto ouve o sino.",
-			"Para sair da ilha especial é preciso ficar 15 segundos sem levar dano nem atacar.",
-			"Melhorar o carrinho não aumenta mais o baú de cima: cada um tem a sua melhoria. O espaço que você já tinha continua.",
-			"No gerente, cada robozinho da mina agora tem a própria escolha do que pega: tudo, só minério ou só pedra.",
-			"O barco ganhou buzina: aperte G pilotando. A do iate é mais grossa, e quem está por perto ouve.",
-			"A Loja de trocas voltou a caber inteira na tela, com o botão de anunciar."
-		],
-		"title": "O barqueiro vem mais vezes"
 	}
 ]
