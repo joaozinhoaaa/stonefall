@@ -1,5 +1,23 @@
 [
 	{
+		"build": 189,
+		"items": [
+			"Dá para construir, aplainar, plantar e pôr torre em cima da estrada. Lojas, cais, boca de mina e trilho do carrinho continuam guardados.",
+			"Loja mais organizada: Equipamento e Materiais agora têm divisões, Efeitos e Enfeites viraram uma aba só, e Plantação e Floresta ficam em Campo.",
+			"Abrir a aba Veículos e o guia da base não engasga mais na primeira vez.",
+			"A plaquinha em cima da missão mostra a tecla que ensina a montar a casa, desde o começo do jogo.",
+			"O tempo do colar e do café agora fica numa plaquinha de madeira, embaixo do nome da ilha. Os avisos do canto também viraram madeira.",
+			"O posto dos lenhadores agora avisa quando falta madeira ou dinheiro para colocar: antes o clique não fazia nada.",
+			"Bater nas madeiras da mina faz som de madeira, e não de pedra.",
+			"Ao expandir a ilha, a área de nadar cresce junto, e com um barco no lugar da praia nova a expansão espera ele sair.",
+			"O quadro de recordes não trava mais o jogo quando a lista muda.",
+			"Robôs, cercas, muros e fábrica pesam menos, e ilha cheia de gente também.",
+			"Ir para outra ilha e voltar ficou mais rápido: a sua espera pronta em vez de se refazer.",
+			"O jogo ficou menor no computador."
+		],
+		"title": "Estrada liberada"
+	},
+	{
 		"build": 188,
 		"items": [
 			"Quem está começando: liberou a mina e minerou 10 pedras, as missões já ensinam a construir a casa, da primeira árvore até o teto.",
@@ -142,13 +160,5 @@
 			"Cada arma tira um tanto de vida da construção: peido de véia 100, explosivo grande 300, picareta 5, machado 1. Madeira tem 200, reforçada 400, pedra 600 e ferro 1.000."
 		],
 		"title": "Jogue a bomba"
-	},
-	{
-		"build": 174,
-		"items": [
-			"A árvore quebra no tronco e cai de verdade. Quanto mais fina, menos golpes.",
-			"Cuidado: se ela cair em cima de alguém, machuca e empurra."
-		],
-		"title": "Árvores que caem de verdade"
 	}
 ]
