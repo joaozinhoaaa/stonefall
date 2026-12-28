@@ -1,5 +1,15 @@
 [
 	{
+		"build": 177,
+		"items": [
+			"Topázio, rubi, safira, diamante, tanzanita, alexandrita e diamante negro agora têm um caminho diferente cada uma. O que os robôs rendem continua quase igual.",
+			"Nessas minas, o carrinho também leva o que ficou no caixote do fundo antes de subir.",
+			"Ficou mais fácil fazer base na ladeira: a fundação agora abaixa a terra que passa do piso.",
+			"As estradas ficam livres: não dá mais para construir em cima delas. Quem já construiu não perde nada."
+		],
+		"title": "Sete minas novas por dentro"
+	},
+	{
 		"build": 176,
 		"items": [
 			"Construção agora precisa de apoio. Quebrou o que segura, cai junto tudo o que estava em cima, e não dá mais para construir no ar.",
@@ -132,12 +142,5 @@
 			"Na qualidade Desempenho, as sombras ficaram mais simples e mais leves."
 		],
 		"title": "Mais FPS na ilha"
-	},
-	{
-		"build": 162,
-		"items": [
-			"Em alguns PCs, a qualidade Bonita enchia a tela de quadrados pretos. Mudamos a suavização das bordas, que era a causa mais provável, e ela também ficou mais leve."
-		],
-		"title": "Bonita sem quadrados pretos"
 	}
 ]
