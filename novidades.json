@@ -1,5 +1,15 @@
 [
 	{
+		"build": 167,
+		"items": [
+			"A tecla H volta a ser a das dicas. Depois do começo do jogo, ela abre os tutoriais: dinheiro, robôs, picareta, vigias, ilhas e mais.",
+			"A tecla J abre o guia da base. Dá para trocar as duas nas configurações.",
+			"Telhado reto na barra de construir, ao lado do inclinado. A tecla 8 alterna os dois.",
+			"O aviso da roleta não fica mais parado na tela: aparece só de vez em quando."
+		],
+		"title": "Tutoriais e telhado reto"
+	},
+	{
 		"build": 166,
 		"items": [
 			"Construa peça por peça, em qualquer lugar da sua ilha: fundação, piso, parede, janela, porta, mureta, escada, teto e telhado.",
@@ -151,12 +161,5 @@
 			"As roupas do guarda-roupa continuam valendo e vestem no corpo novo."
 		],
 		"title": "Boneco de roupa nova"
-	},
-	{
-		"build": 152,
-		"items": [
-			"O quadro Top do Servidor volta a mostrar todo mundo para quem está em modo admin."
-		],
-		"title": "Top do Servidor no modo admin"
 	}
 ]
