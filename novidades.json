@@ -1,5 +1,15 @@
 [
 	{
+		"build": 159,
+		"items": [
+			"Mais FPS na ilha, primeira parte: em monitor rápido, quando o PC não acompanhava, o jogo fazia a mesma conta várias vezes por quadro. Robôs, barcos, cercas e fábrica também pesam menos.",
+			"Saiu do jogo, caiu ou o servidor reiniciou? Ao voltar para o mesmo servidor, você continua no seu grupo, com o mesmo líder.",
+			"Os avisos de robô quebrado e baú cheio se escondem com a tecla End. Se aparecer um aviso novo, eles voltam.",
+			"O aviso da administração ficou pequeno, com um escudo do lado mostrando de quem é."
+		],
+		"title": "Mais FPS, e o grupo não se desfaz"
+	},
+	{
 		"build": 158,
 		"items": [
 			"Mais FPS: a sincronização vertical (VSync) agora começa desligada para todo mundo. Ligada, ela travava em 30 o PC que não segurava 60. Dá para ligar de novo em Configurações, Vídeo.",
@@ -150,32 +160,5 @@
 			"Portas mais fortes contra o peido de véia: a de madeira cai com 4, a reforçada com 6 e a de ferro com 12. O explosivo grande continua igual."
 		],
 		"title": "Braço novo, itens no chão e bombas mais altas"
-	},
-	{
-		"build": 144,
-		"items": [
-			"A tela de todos os baús mudou: tudo em lista, com o peso e a quantidade, e o item escolhido grande no meio.",
-			"Clique para escolher e passe a quantidade que quiser. Clicar de novo, ou o botão direito, passa a pilha toda. Arrastar continua valendo.",
-			"Embaixo do dinheiro, os avisos agora são uma plaquinha só: quantos robôs quebraram e quantos baús encheram. O que acaba de acontecer aparece escrito por alguns segundos.",
-			"O aviso de apertar o botão virou uma tábua de madeira. Nos baús das minas ela mostra a foto de cada minério e o quanto o baú está cheio.",
-			"Na ilha especial você também é avisado quando invadem a sua ilha: bomba, roubo, robô derrubado ou cerca quebrada.",
-			"Atualização: se a internet falhar ao abrir o jogo, ele tenta de novo antes de entrar, em vez de seguir na versão antiga.",
-			"Corrigido: aparecia que um amigo estava com versão antiga quando o jogo dele só tinha travado.",
-			"Mac: o jogo começa mais leve e desenha menos pontos na tela.",
-			"O organizador agora segue uma ordem: começa pelo minério que vale mais, vai até o que vale menos e só então recomeça.",
-			"O organizador ganhou uma plaquinha em cima: o nível, quanto ele está levando e quanto cabe.",
-			"Agora dá para pegar a flecha fincada num baú: mire nela.",
-			"O baú da mina não passa mais do limite quando você entra no jogo: o que não couber espera no carrinho.",
-			"Ao morrer, você acorda em casa. A escolha do lugar saiu por enquanto.",
-			"A ilha especial ficou maior e é uma só: passe pelas boias, de barco ou nadando, e você já entra. Cada um chega por um lado, e o barco de volta vem em qualquer cais.",
-			"Página inicial: os amigos agora ficam em lista embaixo do menu, e quem está com a sala aberta aparece primeiro.",
-			"Arco: a flecha não entra mais na mão e não pisca quando você está sem nenhuma.",
-			"Arco e flecha novos: galho, couro e corda, ponta de pedra lascada e penas menores.",
-			"Cuidado ao atirar para o alto: se a sua própria flecha voltar e cair em cima de você, você morre.",
-			"Abrir o jogo ficou mais suave: a barra aparece na hora e anda seguida, sem travar.",
-			"O barqueiro das encomendas é outra pessoa, com rosto e roupa novos.",
-			"Pegar a flecha do chão com E funciona de primeira, andando ou correndo, e também na ilha dos outros."
-		],
-		"title": "Baú, arco e ilha especial novos"
 	}
 ]
