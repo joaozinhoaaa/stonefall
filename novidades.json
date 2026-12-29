@@ -1,5 +1,13 @@
 [
 	{
+		"build": 208,
+		"items": [
+			"Acabaram as placas gigantes que cobriam a ilha: eram os passarinhos e os outros bichos aparecendo esticados.",
+			"A música ficou mais baixa."
+		],
+		"title": "Bichos no tamanho certo"
+	},
+	{
 		"build": 207,
 		"items": [
 			"O jogo vai direto para a versão mais nova que já está no computador, sem carregar tudo duas vezes. Vale para quem baixar o jogo de novo a partir desta versão.",
@@ -145,13 +153,5 @@
 			"No barco, a mão segura a manopla e o volante de verdade, e deitar não enfia mais as pernas no chão."
 		],
 		"title": "Baú novo e minas mais leves"
-	},
-	{
-		"build": 193,
-		"items": [
-			"Em Configurações, Controles, cada ação pode ter uma segunda tecla ou um botão do mouse: clique no + ao lado dela.",
-			"Bater e atirar continua com uma tecla só, para ninguém tirar vantagem."
-		],
-		"title": "Duas teclas por ação"
 	}
 ]
