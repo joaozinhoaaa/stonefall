@@ -1,0 +1,157 @@
+[
+	{
+		"build": 207,
+		"items": [
+			"O jogo vai direto para a versão mais nova que já está no computador, sem carregar tudo duas vezes. Vale para quem baixar o jogo de novo a partir desta versão.",
+			"A lista de servidores mostra qual é o recomendado."
+		],
+		"title": "Abre mais rápido"
+	},
+	{
+		"build": 206,
+		"items": [
+			"O som de ambiente ficou mais baixo: vento, mar e bichos agora ficam no fundo.",
+			"O nome de um servidor pode ter ponto, vírgula, interrogação e cifrão."
+		],
+		"title": "Som mais calmo"
+	},
+	{
+		"build": 205,
+		"items": [
+			"Acabou o clarão na entrada da mina: aquela bola branca que piscava vinha da madeira das escoras.",
+			"A marca do machado na árvore agora é um corte de verdade na casca, e cada golpe deixa um diferente."
+		],
+		"title": "Sem clarão na mina"
+	},
+	{
+		"build": 204,
+		"items": [
+			"A lista de servidores mostra os que estão abertos agora, e eles aparecem e somem sozinhos.",
+			"Um servidor pode ter hora marcada para abrir: o cronômetro aparece no começo do jogo e na lista, e na hora ele vira Entrar."
+		],
+		"title": "Servidores ao vivo e com hora marcada"
+	},
+	{
+		"build": 203,
+		"items": [
+			"A construção agora tem três fases: pau a pique, ferro mais cedo e mais barato, e painel no nível 30, além de cinco enfeites. A base que você já tem continua igual.",
+			"O robô minerador vai até o nível 45, com corpo novo, e os veículos começam simples: bicicleta de tronco, trenó e carroça. Quem já tinha um segue com ele.",
+			"Dá para criar galinha, cabra e ovelha, ter um cachorro e caçar os bichos da ilha.",
+			"O mar tem mergulho, pesca com vara e arpão, e corrida de barco. As expedições ficam numa aba do vendedor do cais.",
+			"Chegaram o mercado, as profissões, o laboratório, a energia do vento e do sol, e a antena gigante para montar por partes.",
+			"Faca de pedra, estilingue e lança: armas simples para quem está começando.",
+			"As árvores de longe ficaram mais leves para o computador."
+		],
+		"title": "Três fases e muita coisa nova"
+	},
+	{
+		"build": 202,
+		"items": [
+			"O início do jogo ganhou música, e a ilha ganhou som de mar, vento, folhas, pássaros e, na mina, o da gruta. Tudo tem barra de volume em Som.",
+			"Os baús, a mesa de craft, os canteiros, o poço, o depósito, as árvores de linha e o posto dos lenhadores também usam R para girar ou mover e F para tirar do chão, cada um no que pode.",
+			"Na tela de servidores, entrar, atualizar o jogo e os avisos aparecem num quadro no meio da tela, com a barra do que falta.",
+			"A enxada também gasta e quebra: conserte no ferreiro, na aba Enxada.",
+			"A árvore cai sempre para o lado oposto ao da machadada. Se ali tiver um morro ou uma pedra, ela fica apoiada em cima, sem entrar.",
+			"No Mac, o jogo voltou a abrir: ele fechava sozinho logo no começo."
+		],
+		"title": "Música e som da ilha"
+	},
+	{
+		"build": 201,
+		"items": [
+			"O cavalo da chegada foi refeito, com corpo, pelo, crina e sela de verdade.",
+			"Na lista de servidores, a conexão em ms aparece sempre, e saíram os avisos de amigo do nome e do destaque.",
+			"Agora cabem 25 pessoas na ilha especial."
+		],
+		"title": "Cavalo novo"
+	},
+	{
+		"build": 200,
+		"items": [
+			"O machado agora gasta e quebra: olhe a barrinha embaixo dele e conserte no ferreiro, na aba Machado. Bater em parede e cerca gasta bem mais do que cortar árvore.",
+			"O conserto do machado custa metade do conserto da picareta do mesmo nível."
+		],
+		"title": "O machado gasta"
+	},
+	{
+		"build": 199,
+		"items": [
+			"Baú, cama, fogueira, guarda-roupa e Mesa de Comando guardados vão para a mochila: clique neles lá e coloque onde quiser. O que você já tinha guardado também aparece.",
+			"Olhando para a peça: R gira, segurar R move e segurar F tira do chão.",
+			"Pegar coisas de uma caixa não vira nem abaixa mais a sua tela: a mira é só sua."
+		],
+		"title": "Guardou, está na mochila"
+	},
+	{
+		"build": 198,
+		"items": [
+			"Na câmera de fora, a tela não vira mais sozinha para a árvore, a pedra ou a parede: ela só obedece ao mouse.",
+			"No baú dá para digitar quanto guardar ou tirar: botão Valor no dinheiro, botão direito nos itens.",
+			"Bater na terra faz som de terra, e o machado na madeira faz som de madeira: nada de aço e faísca."
+		],
+		"title": "A mira é só sua"
+	},
+	{
+		"build": 197,
+		"items": [
+			"Jogar agora abre a lista de servidores: pesquisa, favoritos, recentes, país, quantos estão jogando e a conexão.",
+			"A mochila e o cadeado ganharam o mesmo visual do baú: madeira, cantoneiras e a cor de cada item.",
+			"O mar ficou mais leve: só entram na conta os barcos que estão na tela.",
+			"Três falhas raras que podiam fechar o jogo foram consertadas."
+		],
+		"title": "Tela de servidores e mochila nova"
+	},
+	{
+		"build": 196,
+		"items": [
+			"Quem começa acha a picareta e o machado cruzados no chão: pegar um leva os dois.",
+			"Os avisos de teclas em cima da barra agora vêm numa madeirinha.",
+			"O pano da cama do acampamento perdeu as listras serrilhadas.",
+			"A loja não abre mais por cima da tela de mudas, do ferreiro ou do vendedor do cais.",
+			"Menos clarões brancos do nada: o brilho não passa mais da conta no mar, no metal e nas roupas."
+		],
+		"title": "Picareta e machado juntos"
+	},
+	{
+		"build": 195,
+		"items": [
+			"O toco da árvore cortada, a árvore caída, as toras e até os galhos finos agora têm corpo: não dá mais para atravessar.",
+			"O muro, a torre do elevador e os lampiões também ganharam o corpo certo.",
+			"Vendedor do cais com tela nova: barcos, melhorias e aparência, com foto, comparação e quanto falta.",
+			"A queda da árvore é preparada durante os golpes, para não travar o jogo quando ela cai.",
+			"O corte do machado não deixa mais ver através do tronco.",
+			"No fundo das minas, o jogo para de desenhar o que não aparece.",
+			"A ilha especial vista do servidor ficou leve: a gruta, os minérios e a lava só existem para quem está nela.",
+			"Cristais, lampiões, trilhos e bancadas das minas e da fábrica têm o corpo do tamanho que se vê.",
+			"Ferreiro, praça, roleta, cais, roça e campo de treino também: dá para bater em tudo."
+		],
+		"title": "Tudo o que se vê segura"
+	},
+	{
+		"build": 194,
+		"items": [
+			"A tela do baú foi refeita, em madeira e com mais cor: baú em cima, mochila embaixo, Organizar, Guardar tudo e Retirar tudo.",
+			"Minas mais leves e sem travada ao entrar.",
+			"A loja e a barraca de venda agora ficam do lado direito da mina de bronze.",
+			"Começo do jogo: a primeira missão diz quantos minérios pegar, e eles já pagam a primeira casa inteira. Depois vêm a venda e a árvore.",
+			"Quem chega na ilha pela primeira vez desce do lado do cavalo, sem ser jogado para longe dele.",
+			"Quando a árvore cai, o último golpe rende pelo menos 3 madeiras.",
+			"A pedra agora vale $ 0,45, e o seu dinheiro aparece com os centavos: $ 22,00.",
+			"A aba Pedidos e os selos saíram da loja: quem compra de você é o barqueiro, no cais.",
+			"Cada aba da loja agora começa em Todas, com tudo junto, e as divisões menores continuam do lado.",
+			"Corrigida uma falha que podia fechar o jogo ao chegar perto de várias bases.",
+			"Quem está falando agora mostra o som em cima da cabeça, subindo e descendo com a voz.",
+			"As plaquinhas de madeira da tela ficaram lisas, sem a chapa preta que aparecia por trás.",
+			"No barco, a mão segura a manopla e o volante de verdade, e deitar não enfia mais as pernas no chão."
+		],
+		"title": "Baú novo e minas mais leves"
+	},
+	{
+		"build": 193,
+		"items": [
+			"Em Configurações, Controles, cada ação pode ter uma segunda tecla ou um botão do mouse: clique no + ao lado dela.",
+			"Bater e atirar continua com uma tecla só, para ninguém tirar vantagem."
+		],
+		"title": "Duas teclas por ação"
+	}
+]

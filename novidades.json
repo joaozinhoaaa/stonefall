@@ -1,5 +1,13 @@
 [
 	{
+		"build": 207,
+		"items": [
+			"O jogo vai direto para a versão mais nova que já está no computador, sem carregar tudo duas vezes. Vale para quem baixar o jogo de novo a partir desta versão.",
+			"A lista de servidores mostra qual é o recomendado."
+		],
+		"title": "Abre mais rápido"
+	},
+	{
 		"build": 206,
 		"items": [
 			"O som de ambiente ficou mais baixo: vento, mar e bichos agora ficam no fundo.",
@@ -145,13 +153,5 @@
 			"Bater e atirar continua com uma tecla só, para ninguém tirar vantagem."
 		],
 		"title": "Duas teclas por ação"
-	},
-	{
-		"build": 192,
-		"items": [
-			"O machado agora pega exatamente onde a árvore aparece, do pé do tronco até em cima.",
-			"Em terceira pessoa, o golpe vai para onde está o ponto da mira, com qualquer ferramenta."
-		],
-		"title": "Machado certeiro"
 	}
 ]
