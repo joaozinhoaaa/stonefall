@@ -1,5 +1,15 @@
 [
 	{
+		"build": 225,
+		"items": [
+			"O robô lenhador não fica mais virando de um lado para o outro na frente do posto.",
+			"O corte na árvore cresce a cada machadada, e todos em volta veem o mesmo.",
+			"Só bater na sua base não avisa mais, a não ser que um guarda veja quem foi. Se quebrar, você sempre fica sabendo.",
+			"Com dois machadinhos na mochila, só gasta e quebra o que está na mão."
+		],
+		"title": "Robô lenhador consertado"
+	},
+	{
 		"build": 224,
 		"items": [
 			"A primeira pistola agora pede nível 17 para fabricar. Antes era 19.",
@@ -139,17 +149,5 @@
 			"A contagem do servidor que vai abrir não para mais na tela inicial."
 		],
 		"title": "Entrada da mina arrumada"
-	},
-	{
-		"build": 210,
-		"items": [
-			"Dá para escolher a resolução da tela nas Configurações.",
-			"O tutorial ficou mais curto e na ordem certa: a picareta melhora antes do primeiro robô.",
-			"Construir gasta só material, sem dinheiro. Desmontar devolve metade do material.",
-			"Teclas novas: T constrói, B abre a mochila, E ou F interage e V é a voz. F1 mostra os comandos.",
-			"Cama, fogueira e baú do acampamento agora vão para um espaço normal da barra e da mochila.",
-			"A Ilhota dos Náufragos e a Pedra do Duelo saíram do mapa."
-		],
-		"title": "Resolução, tutorial curto e construir com material"
 	}
 ]
