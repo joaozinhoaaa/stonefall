@@ -1,5 +1,13 @@
 [
 	{
+		"build": 236,
+		"items": [
+			"Melhorar um baú não esconde mais o que está do lado. Sem espaço para o baú maior, o jogo avisa e não cobra nada.",
+			"Se o dinheiro de um baú voltar para a sua mão, o aviso agora fica na tela por mais tempo."
+		],
+		"title": "Baú no lugar certo"
+	},
+	{
 		"build": 235,
 		"items": [
 			"Com a ilha invadida, e nos 5 minutos seguintes, não dá para construir, consertar nem mexer nos robôs e vigias.",
@@ -139,19 +147,5 @@
 			"O rastro do barco na água some mais rápido e não fica comprido."
 		],
 		"title": "Invadir dá trabalho"
-	},
-	{
-		"build": 221,
-		"items": [
-			"Porta, parede, portão e muro de ferro ou painel só quebram com bomba.",
-			"Madeira e pedra aguentam mais golpes, e a picareta gasta batendo na base dos outros.",
-			"O lampião de mão agora é só de quem compra: $ 50 na loja. A mesma tecla acende e apaga.",
-			"Na ilha especial só entra quem passa entre as duas boias. Encostar nelas não leva ninguém.",
-			"Perdeu o barco no mar? Você fica no mar, e não volta mais para casa sozinho.",
-			"A tela de jogar mostra seus últimos servidores e há quanto tempo cada um foi criado.",
-			"A escada cabe entre uma fundação baixa e uma alta.",
-			"A bateria dos robôs não some mais."
-		],
-		"title": "Bases mais fortes"
 	}
 ]
