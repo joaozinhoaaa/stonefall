@@ -1,5 +1,15 @@
 [
 	{
+		"build": 222,
+		"items": [
+			"Quebrar porta dos outros na picareta demora: madeira 2 minutos, reforçada 4 e pedra 6. Bomba continua rápida.",
+			"Você pode tirar seu baú mesmo com cadeado ou melhorado: o cadeado e a melhoria vão junto com ele.",
+			"Na ilha especial você fica sabendo de mais coisas da sua ilha: quem chegou, o que quebraram e quanto roubaram.",
+			"O rastro do barco na água some mais rápido e não fica comprido."
+		],
+		"title": "Invadir dá trabalho"
+	},
+	{
 		"build": 221,
 		"items": [
 			"Porta, parede, portão e muro de ferro ou painel só quebram com bomba.",
@@ -138,13 +148,5 @@
 			"A música ficou mais baixa."
 		],
 		"title": "Bichos no tamanho certo"
-	},
-	{
-		"build": 207,
-		"items": [
-			"O jogo vai direto para a versão mais nova que já está no computador, sem carregar tudo duas vezes. Vale para quem baixar o jogo de novo a partir desta versão.",
-			"A lista de servidores mostra qual é o recomendado."
-		],
-		"title": "Abre mais rápido"
 	}
 ]
