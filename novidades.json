@@ -1,5 +1,17 @@
 [
 	{
+		"build": 210,
+		"items": [
+			"Dá para escolher a resolução da tela nas Configurações.",
+			"O tutorial ficou mais curto e na ordem certa: a picareta melhora antes do primeiro robô.",
+			"Construir gasta só material, sem dinheiro. Desmontar devolve metade do material.",
+			"Teclas novas: T constrói, B abre a mochila, E ou F interage e V é a voz. F1 mostra os comandos.",
+			"Cama, fogueira e baú do acampamento agora vão para um espaço normal da barra e da mochila.",
+			"A Ilhota dos Náufragos e a Pedra do Duelo saíram do mapa."
+		],
+		"title": "Resolução, tutorial curto e construir com material"
+	},
+	{
 		"build": 209,
 		"items": [
 			"Os animais soltos das ilhas saem do jogo por enquanto e voltam numa próxima versão.",
@@ -127,20 +139,5 @@
 			"Menos clarões brancos do nada: o brilho não passa mais da conta no mar, no metal e nas roupas."
 		],
 		"title": "Picareta e machado juntos"
-	},
-	{
-		"build": 195,
-		"items": [
-			"O toco da árvore cortada, a árvore caída, as toras e até os galhos finos agora têm corpo: não dá mais para atravessar.",
-			"O muro, a torre do elevador e os lampiões também ganharam o corpo certo.",
-			"Vendedor do cais com tela nova: barcos, melhorias e aparência, com foto, comparação e quanto falta.",
-			"A queda da árvore é preparada durante os golpes, para não travar o jogo quando ela cai.",
-			"O corte do machado não deixa mais ver através do tronco.",
-			"No fundo das minas, o jogo para de desenhar o que não aparece.",
-			"A ilha especial vista do servidor ficou leve: a gruta, os minérios e a lava só existem para quem está nela.",
-			"Cristais, lampiões, trilhos e bancadas das minas e da fábrica têm o corpo do tamanho que se vê.",
-			"Ferreiro, praça, roleta, cais, roça e campo de treino também: dá para bater em tudo."
-		],
-		"title": "Tudo o que se vê segura"
 	}
 ]
