@@ -1,5 +1,17 @@
 [
 	{
+		"build": 219,
+		"items": [
+			"Na ilha especial você recebe na hora os avisos da sua ilha: quem chegou, ataque, roubo e vigia.",
+			"Derrubou alguém? O baú com as coisas aparece na hora, aos pés do corpo.",
+			"O barco da ilha especial vem com 40 segundos sem atirar nem apanhar.",
+			"A fogueira apaga sozinha sem ninguém perto e cura devagar quem fica ao lado.",
+			"O aviso de quem roubou você aparece uma vez só.",
+			"Atualizar o jogo ficou mais rápido e não recomeça mais do zero."
+		],
+		"title": "Avisos da sua ilha em qualquer lugar"
+	},
+	{
 		"build": 218,
 		"items": [
 			"O aviso de chão fofo acabou: dá para construir em cima, e o tesouro muda de lugar.",
@@ -123,13 +135,5 @@
 			"A marca do machado na árvore agora é um corte de verdade na casca, e cada golpe deixa um diferente."
 		],
 		"title": "Sem clarão na mina"
-	},
-	{
-		"build": 204,
-		"items": [
-			"A lista de servidores mostra os que estão abertos agora, e eles aparecem e somem sozinhos.",
-			"Um servidor pode ter hora marcada para abrir: o cronômetro aparece no começo do jogo e na lista, e na hora ele vira Entrar."
-		],
-		"title": "Servidores ao vivo e com hora marcada"
 	}
 ]
