@@ -1,5 +1,14 @@
 [
 	{
+		"build": 201,
+		"items": [
+			"O cavalo da chegada foi refeito, com corpo, pelo, crina e sela de verdade.",
+			"Na lista de servidores, a conexão em ms aparece sempre, e saíram os avisos de amigo do nome e do destaque.",
+			"Agora cabem 25 pessoas na ilha especial."
+		],
+		"title": "Cavalo novo"
+	},
+	{
 		"build": 200,
 		"items": [
 			"O machado agora gasta e quebra: olhe a barrinha embaixo dele e conserte no ferreiro, na aba Machado. Bater em parede e cerca gasta bem mais do que cortar árvore.",
@@ -158,13 +167,5 @@
 			"A chaminé do ferreiro agora encosta no telhado e perdeu as manchas claras."
 		],
 		"title": "Árvores novas e 3ª pessoa"
-	},
-	{
-		"build": 186,
-		"items": [
-			"O dinheiro agora fica numa tábua só, encostada na placa da vida: na moeda, o que está na sua mão; no cofre, o que está guardado.",
-			"Muito dinheiro na mão? O número fica laranja, e uma seta da moeda para o cofre lembra de guardar."
-		],
-		"title": "O dinheiro mais bonito"
 	}
 ]
