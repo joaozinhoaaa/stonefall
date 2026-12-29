@@ -1,5 +1,16 @@
 [
 	{
+		"build": 230,
+		"items": [
+			"Chegar perto de outros jogadores com roupa, colete ou capacete não trava mais o jogo.",
+			"Abrir a construção ficou mais leve, principalmente em base grande.",
+			"Árvore não se planta mais colada na base: a muda pede 3 metros de distância das paredes, do muro, da cerca e do curral. As que já estão plantadas ficam onde estão.",
+			"O baú de quem cai no mar fica boiando mesmo que a pessoa saia do jogo: quem chegar depois ainda pega.",
+			"A mão e a picareta não somem mais ao olhar para cima depois de bater."
+		],
+		"title": "Menos travadas"
+	},
+	{
 		"build": 229,
 		"items": [
 			"Escada de invasão: faça na mesa de craft, a partir do nível 7, com 40 madeiras e 12 linhas. Encoste na parede, no muro ou na cerca de qualquer base, suba e passe por cima. Dá para emendar uma na outra; se quebrar, quem estiver nela cai.",
@@ -156,13 +167,5 @@
 			"Quem vai à ilha especial continua na contagem de jogadores do servidor."
 		],
 		"title": "Fogueira que queima e mais gasolina"
-	},
-	{
-		"build": 215,
-		"items": [
-			"Sair da janela no meio de um golpe solta o botão: a picareta não fica batendo sozinha.",
-			"O boneco da mochila não pisca mais roxo ao abrir."
-		],
-		"title": "Alt+Tab e o boneco da mochila"
 	}
 ]
