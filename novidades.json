@@ -1,5 +1,18 @@
 [
 	{
+		"build": 229,
+		"items": [
+			"Escada de invasão: faça na mesa de craft, a partir do nível 7, com 40 madeiras e 12 linhas. Encoste na parede, no muro ou na cerca de qualquer base, suba e passe por cima. Dá para emendar uma na outra; se quebrar, quem estiver nela cai.",
+			"Fundação e piso triangulares na barra de construir: aperte 1 ou 2 de novo para escolher. Dois triângulos fecham um quadrado.",
+			"Dá para pôr uma meia parede em cima da outra: as duas viram uma parede inteira e seguram o piso de cima. Cada metade tem sua vida.",
+			"E abre o que está na sua mira: baú perto da porta, do portão ou da janela não atrapalha mais.",
+			"O baú do acampamento ficou menor e guarda 6 pilhas; o baú pequeno da mesa de craft ficou maior e guarda 8, ou 9 no II. Quem tinha mais no do acampamento não perde nada: é só tirar.",
+			"Mais leve ao chegar perto de outro jogador, de uma ilha cheia e do navio naufragado.",
+			"A escada de mão da base avisa quando tem árvore ou pedra no caminho."
+		],
+		"title": "Escada de invasão"
+	},
+	{
 		"build": 228,
 		"items": [
 			"Novo item: Alerta. Faça na mesa de craft, a partir do nível 10, com 10 madeiras, 2 barras de bronze e 3 esmeraldas, e ponha na Mesa de Comando.",
@@ -151,14 +164,5 @@
 			"O boneco da mochila não pisca mais roxo ao abrir."
 		],
 		"title": "Alt+Tab e o boneco da mochila"
-	},
-	{
-		"build": 214,
-		"items": [
-			"Quando o servidor fecha, o jogo volta sozinho para a página inicial e diz o porquê.",
-			"A lista de amigos mostra quem está no menu do jogo.",
-			"A moeda e o número do dinheiro ficam no meio da plaquinha."
-		],
-		"title": "Sala fechada volta para o início"
 	}
 ]
