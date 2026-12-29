@@ -1,5 +1,14 @@
 [
 	{
+		"build": 234,
+		"items": [
+			"A carga da carroça, dos outros veículos e o baú do barco não somem mais da tela quando um robô ou um amigo mexe no baú da casa.",
+			"Mochila cheia ao tirar da carga: o jogo avisa que o resto ficou nela.",
+			"Seu barco ficou na ilha de outra pessoa? Dá para chamá-lo de volta se não houver ninguém a menos de 25 metros dele. Quem morreu lá espera 2 minutos."
+		],
+		"title": "Barco e carga"
+	},
+	{
 		"build": 233,
 		"items": [
 			"Passar de barco perto da ilha dos outros não enche mais a tela de avisos. O nome da ilha só aparece quando você chega nela.",
@@ -147,17 +156,5 @@
 			"O vendedor do cais abre sem travar, e o aviso de reinício mostra a contagem."
 		],
 		"title": "Construa na altura que quiser"
-	},
-	{
-		"build": 219,
-		"items": [
-			"Na ilha especial você recebe na hora os avisos da sua ilha: quem chegou, ataque, roubo e vigia.",
-			"Derrubou alguém? O baú com as coisas aparece na hora, aos pés do corpo.",
-			"O barco da ilha especial vem com 40 segundos sem atirar nem apanhar.",
-			"A fogueira apaga sozinha sem ninguém perto e cura devagar quem fica ao lado.",
-			"O aviso de quem roubou você aparece uma vez só.",
-			"Atualizar o jogo ficou mais rápido e não recomeça mais do zero."
-		],
-		"title": "Avisos da sua ilha em qualquer lugar"
 	}
 ]
