@@ -1,5 +1,19 @@
 [
 	{
+		"build": 221,
+		"items": [
+			"Porta, parede, portão e muro de ferro ou painel só quebram com bomba.",
+			"Madeira e pedra aguentam mais golpes, e a picareta gasta batendo na base dos outros.",
+			"O lampião de mão agora é só de quem compra: $ 50 na loja. A mesma tecla acende e apaga.",
+			"Na ilha especial só entra quem passa entre as duas boias. Encostar nelas não leva ninguém.",
+			"Perdeu o barco no mar? Você fica no mar, e não volta mais para casa sozinho.",
+			"A tela de jogar mostra seus últimos servidores e há quanto tempo cada um foi criado.",
+			"A escada cabe entre uma fundação baixa e uma alta.",
+			"A bateria dos robôs não some mais."
+		],
+		"title": "Bases mais fortes"
+	},
+	{
 		"build": 220,
 		"items": [
 			"A fundação sobe e desce conforme a mira, e dá para pôr uma baixa ao lado de uma alta.",
@@ -132,13 +146,5 @@
 			"A lista de servidores mostra qual é o recomendado."
 		],
 		"title": "Abre mais rápido"
-	},
-	{
-		"build": 206,
-		"items": [
-			"O som de ambiente ficou mais baixo: vento, mar e bichos agora ficam no fundo.",
-			"O nome de um servidor pode ter ponto, vírgula, interrogação e cifrão."
-		],
-		"title": "Som mais calmo"
 	}
 ]
