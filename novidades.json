@@ -1,5 +1,12 @@
 [
 	{
+		"build": 213,
+		"items": [
+			"O ferreiro abre desde o começo, sem precisar seguir as dicas nem liberar a mina."
+		],
+		"title": "Ferreiro aberto para todos"
+	},
+	{
 		"build": 212,
 		"items": [
 			"Entrar no servidor espera menos, e em PC fraco a ilha se monta mais depressa.",
@@ -12,7 +19,6 @@
 		"items": [
 			"As madeiras da entrada da mina agora encostam no chão e na pedra.",
 			"Profissão e maestria saem do jogo por enquanto. O que você já subiu fica guardado.",
-			"A corrida de barco sai do jogo por enquanto. Os seus tempos ficam guardados.",
 			"A contagem do servidor que vai abrir não para mais na tela inicial."
 		],
 		"title": "Entrada da mina arrumada"
@@ -127,14 +133,5 @@
 			"Pegar coisas de uma caixa não vira nem abaixa mais a sua tela: a mira é só sua."
 		],
 		"title": "Guardou, está na mochila"
-	},
-	{
-		"build": 198,
-		"items": [
-			"Na câmera de fora, a tela não vira mais sozinha para a árvore, a pedra ou a parede: ela só obedece ao mouse.",
-			"No baú dá para digitar quanto guardar ou tirar: botão Valor no dinheiro, botão direito nos itens.",
-			"Bater na terra faz som de terra, e o machado na madeira faz som de madeira: nada de aço e faísca."
-		],
-		"title": "A mira é só sua"
 	}
 ]
