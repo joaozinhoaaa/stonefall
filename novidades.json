@@ -1,5 +1,13 @@
 [
 	{
+		"build": 206,
+		"items": [
+			"O som de ambiente ficou mais baixo: vento, mar e bichos agora ficam no fundo.",
+			"O nome de um servidor pode ter ponto, vírgula, interrogação e cifrão."
+		],
+		"title": "Som mais calmo"
+	},
+	{
 		"build": 205,
 		"items": [
 			"Acabou o clarão na entrada da mina: aquela bola branca que piscava vinha da madeira das escoras.",
@@ -145,16 +153,5 @@
 			"Em terceira pessoa, o golpe vai para onde está o ponto da mira, com qualquer ferramenta."
 		],
 		"title": "Machado certeiro"
-	},
-	{
-		"build": 191,
-		"items": [
-			"O menu do ferreiro foi refeito: Melhorias, com picareta, machado e enxada, e Forja. Ele mostra a sua ferramenta ao lado da próxima e o que muda em números.",
-			"Ao entrar no jogo, a tela só sai com a ilha toda montada em volta: menos travada ao começar a andar.",
-			"A porta do quarto não aparece mais tapada por uma parede lisa quando vista de longe, e os baús de madeira ficam iguais de longe.",
-			"O aviso de versão nova agora só aparece quando as novidades dela já estão na lista.",
-			"Corrigida a pedra das grutas, que perdia a textura de longe."
-		],
-		"title": "Ferreiro novo"
 	}
 ]
