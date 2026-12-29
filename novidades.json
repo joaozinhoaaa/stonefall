@@ -1,5 +1,17 @@
 [
 	{
+		"build": 202,
+		"items": [
+			"O início do jogo ganhou música, e a ilha ganhou som de mar, vento, folhas, pássaros e, na mina, o da gruta. Tudo tem barra de volume em Som.",
+			"Os baús, a mesa de craft, os canteiros, o poço, o depósito, as árvores de linha e o posto dos lenhadores também usam R para girar ou mover e F para tirar do chão, cada um no que pode.",
+			"Na tela de servidores, entrar, atualizar o jogo e os avisos aparecem num quadro no meio da tela, com a barra do que falta.",
+			"A enxada também gasta e quebra: conserte no ferreiro, na aba Enxada.",
+			"A árvore cai sempre para o lado oposto ao da machadada. Se ali tiver um morro ou uma pedra, ela fica apoiada em cima, sem entrar.",
+			"No Mac, o jogo voltou a abrir: ele fechava sozinho logo no começo."
+		],
+		"title": "Música e som da ilha"
+	},
+	{
 		"build": 201,
 		"items": [
 			"O cavalo da chegada foi refeito, com corpo, pelo, crina e sela de verdade.",
@@ -152,20 +164,5 @@
 			"Abrir a mesa de trabalho e a bancada das minas trava bem menos, principalmente na primeira vez."
 		],
 		"title": "A sua casa primeiro"
-	},
-	{
-		"build": 187,
-		"items": [
-			"Árvores refeitas: tronco inteiro com casca de verdade, raízes e galhos grossos. Você só esbarra no que vê, e a construção não aceita mais ficar atravessada num galho.",
-			"Aperte F5 para trocar entre primeira e terceira pessoa. Mirando, a visão volta sozinha para os olhos.",
-			"Ilha especial: você só entra ao passar pela abertura entre as duas boias. Em grupo, primeiro todos aceitam, e aí a passagem abre.",
-			"Nadando e olhando para baixo, a mancha redonda na água sumiu.",
-			"Com o poço ou o depósito da roça na mão, você não sai mais andando sozinho.",
-			"A enxada agora mexe só no canteiro que você mira, mesmo com outro encostado.",
-			"Na loja, melhorar a terra agora explica que vale na hora num canteiro já posto na ilha, e avisa quando deu certo.",
-			"O quadro do seu grupo, na mochila, ficou mais limpo e mostra a coroa do líder.",
-			"A chaminé do ferreiro agora encosta no telhado e perdeu as manchas claras."
-		],
-		"title": "Árvores novas e 3ª pessoa"
 	}
 ]
