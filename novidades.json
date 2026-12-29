@@ -1,5 +1,15 @@
 [
 	{
+		"build": 235,
+		"items": [
+			"Com a ilha invadida, e nos 5 minutos seguintes, não dá para construir, consertar nem mexer nos robôs e vigias.",
+			"O robô vendedor agora pode ser derrubado e solta a carga. Ele só volta quando o dono paga o conserto, $ 50.000. O transportador também não deixa mais tiro passar direto.",
+			"A escada de invasão encosta em bem mais lugares: ao lado de portas e janelas, embaixo de beiral, no muro e em fundação alta.",
+			"Acabou o botão de sair da base, do muro, do cercado e da casa dos outros: sai por onde entrou, ou quebrando."
+		],
+		"title": "Invasão de verdade"
+	},
+	{
 		"build": 234,
 		"items": [
 			"A carga da carroça, dos outros veículos e o baú do barco não somem mais da tela quando um robô ou um amigo mexe no baú da casa.",
@@ -143,18 +153,5 @@
 			"A bateria dos robôs não some mais."
 		],
 		"title": "Bases mais fortes"
-	},
-	{
-		"build": 220,
-		"items": [
-			"A fundação sobe e desce conforme a mira, e dá para pôr uma baixa ao lado de uma alta.",
-			"A escada de mão encaixa do lado da fundação e vai até o chão.",
-			"Baú com cadeado: quem invade usa bomba ou tenta o desafio. Sai só 30% do dinheiro.",
-			"A tela de morte diz do que você morreu.",
-			"A mão e a picareta não somem mais depois de sair da água.",
-			"O lampião do cinto voltou a ter cor de dia.",
-			"O vendedor do cais abre sem travar, e o aviso de reinício mostra a contagem."
-		],
-		"title": "Construa na altura que quiser"
 	}
 ]
