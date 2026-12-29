@@ -1,5 +1,14 @@
 [
 	{
+		"build": 214,
+		"items": [
+			"Quando o servidor fecha, o jogo volta sozinho para a página inicial e diz o porquê.",
+			"A lista de amigos mostra quem está no menu do jogo.",
+			"A moeda e o número do dinheiro ficam no meio da plaquinha."
+		],
+		"title": "Sala fechada volta para o início"
+	},
+	{
 		"build": 213,
 		"items": [
 			"O ferreiro abre desde o começo, sem precisar seguir as dicas nem liberar a mina."
@@ -124,14 +133,5 @@
 			"O conserto do machado custa metade do conserto da picareta do mesmo nível."
 		],
 		"title": "O machado gasta"
-	},
-	{
-		"build": 199,
-		"items": [
-			"Baú, cama, fogueira, guarda-roupa e Mesa de Comando guardados vão para a mochila: clique neles lá e coloque onde quiser. O que você já tinha guardado também aparece.",
-			"Olhando para a peça: R gira, segurar R move e segurar F tira do chão.",
-			"Pegar coisas de uma caixa não vira nem abaixa mais a sua tela: a mira é só sua."
-		],
-		"title": "Guardou, está na mochila"
 	}
 ]
