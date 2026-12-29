@@ -1,5 +1,12 @@
 [
 	{
+		"build": 232,
+		"items": [
+			"Mais proteção para a economia do servidor. Para quem joga normal, nada muda."
+		],
+		"title": "Economia protegida"
+	},
+	{
 		"build": 231,
 		"items": [
 			"A fundação quadrada voltou a encaixar ao lado da sua base.",
@@ -155,15 +162,5 @@
 			"A Mesa de Comando vai em cima da fundação ou de um piso da base."
 		],
 		"title": "Construa em qualquer lugar e flecha mais forte"
-	},
-	{
-		"build": 217,
-		"items": [
-			"A fundação aguenta o dobro da parede. Portas, portões e escotilhas aguentam 25% menos.",
-			"O dano da queda conta os metros que você caiu, até onde pousou.",
-			"Os avisos da tela entram em fila e não ficam mais um em cima do outro.",
-			"O navio naufragado aparece entre a ilha principal e a especial, perto de todos."
-		],
-		"title": "Fundação mais forte e avisos em fila"
 	}
 ]
