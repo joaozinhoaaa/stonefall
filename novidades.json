@@ -1,5 +1,14 @@
 [
 	{
+		"build": 224,
+		"items": [
+			"A primeira pistola agora pede nível 17 para fabricar. Antes era 19.",
+			"O Top do Servidor mostra saldo e abates na esquerda e o investido na base na direita.",
+			"Em terceira pessoa, picareta, machado e enxada batem com um movimento contínuo, sem soltar o cabo entre um golpe e outro."
+		],
+		"title": "Top do Servidor novo"
+	},
+	{
 		"build": 223,
 		"items": [
 			"Com um baú do lado do outro, abre o que está na sua mira.",
@@ -142,13 +151,5 @@
 			"A Ilhota dos Náufragos e a Pedra do Duelo saíram do mapa."
 		],
 		"title": "Resolução, tutorial curto e construir com material"
-	},
-	{
-		"build": 209,
-		"items": [
-			"Os animais soltos das ilhas saem do jogo por enquanto e voltam numa próxima versão.",
-			"Ao pegar a picareta e o machadinho, cada um avisa uma vez só."
-		],
-		"title": "Animais em pausa"
 	}
 ]
