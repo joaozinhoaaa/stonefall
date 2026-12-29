@@ -1,5 +1,13 @@
 [
 	{
+		"build": 231,
+		"items": [
+			"A fundação quadrada voltou a encaixar ao lado da sua base.",
+			"Mirar as peças da construção ficou mais leve."
+		],
+		"title": "Fundação no lugar"
+	},
+	{
 		"build": 230,
 		"items": [
 			"Chegar perto de outros jogadores com roupa, colete ou capacete não trava mais o jogo.",
@@ -157,15 +165,5 @@
 			"O navio naufragado aparece entre a ilha principal e a especial, perto de todos."
 		],
 		"title": "Fundação mais forte e avisos em fila"
-	},
-	{
-		"build": 216,
-		"items": [
-			"Fogueira acesa machuca quem sobe nela. Apagada, não.",
-			"A gasolina do barco dura 20% mais: um galão leva o barco de madeira por uns 1.000 metros.",
-			"O dinheiro fica alinhado embaixo da placa e não passa mais da borda.",
-			"Quem vai à ilha especial continua na contagem de jogadores do servidor."
-		],
-		"title": "Fogueira que queima e mais gasolina"
 	}
 ]

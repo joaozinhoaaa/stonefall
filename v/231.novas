@@ -1,0 +1,169 @@
+[
+	{
+		"build": 231,
+		"items": [
+			"A fundação quadrada voltou a encaixar ao lado da sua base.",
+			"Mirar as peças da construção ficou mais leve."
+		],
+		"title": "Fundação no lugar"
+	},
+	{
+		"build": 230,
+		"items": [
+			"Chegar perto de outros jogadores com roupa, colete ou capacete não trava mais o jogo.",
+			"Abrir a construção ficou mais leve, principalmente em base grande.",
+			"Árvore não se planta mais colada na base: a muda pede 3 metros de distância das paredes, do muro, da cerca e do curral. As que já estão plantadas ficam onde estão.",
+			"O baú de quem cai no mar fica boiando mesmo que a pessoa saia do jogo: quem chegar depois ainda pega.",
+			"A mão e a picareta não somem mais ao olhar para cima depois de bater."
+		],
+		"title": "Menos travadas"
+	},
+	{
+		"build": 229,
+		"items": [
+			"Escada de invasão: faça na mesa de craft, a partir do nível 7, com 40 madeiras e 12 linhas. Encoste na parede, no muro ou na cerca de qualquer base, suba e passe por cima. Dá para emendar uma na outra; se quebrar, quem estiver nela cai.",
+			"Fundação e piso triangulares na barra de construir: aperte 1 ou 2 de novo para escolher. Dois triângulos fecham um quadrado.",
+			"Dá para pôr uma meia parede em cima da outra: as duas viram uma parede inteira e seguram o piso de cima. Cada metade tem sua vida.",
+			"E abre o que está na sua mira: baú perto da porta, do portão ou da janela não atrapalha mais.",
+			"O baú do acampamento ficou menor e guarda 6 pilhas; o baú pequeno da mesa de craft ficou maior e guarda 8, ou 9 no II. Quem tinha mais no do acampamento não perde nada: é só tirar.",
+			"Mais leve ao chegar perto de outro jogador, de uma ilha cheia e do navio naufragado.",
+			"A escada de mão da base avisa quando tem árvore ou pedra no caminho."
+		],
+		"title": "Escada de invasão"
+	},
+	{
+		"build": 228,
+		"items": [
+			"Novo item: Alerta. Faça na mesa de craft, a partir do nível 10, com 10 madeiras, 2 barras de bronze e 3 esmeraldas, e ponha na Mesa de Comando.",
+			"Com o Alerta na mesa, você fica sabendo na hora se baterem ou quebrarem algo da sua ilha. Sem ele, não chega aviso.",
+			"Bater e quebrar faz barulho: o vigia que ouvir vai até lá e avisa você se vir a pessoa.",
+			"Vigia, guarda e robô quebrado aparecem com nome no mapa. O vigia quebrado espera o conserto ao lado da casa.",
+			"Voltar para o servidor ficou mais rápido: a tela não fica mais parada esperando à toa.",
+			"Ao acordar ou chegar em outra ilha, o boneco já aparece em pé, sem sobra da pose de nado."
+		],
+		"title": "Alerta na Mesa de Comando"
+	},
+	{
+		"build": 227,
+		"items": [
+			"Praça: o Top do Servidor do meio mostra só o saldo. O investido na base ganhou o próprio quadro, na direita.",
+			"Ferreiro na ilha especial: conserta picareta, machadinho e enxada. Metade em dinheiro da mão, metade em minério de lá.",
+			"Ilha especial: o convite só aparece quando um amigo passa entre as duas boias, e só para quem do grupo está a até 50 metros.",
+			"Quem sai do jogo em combate morre, e tudo que levava fica no chão.",
+			"Quem sai do jogo no mar, sem inimigo por perto, volta no mar com o barco, no mesmo lugar e com a mesma gasolina.",
+			"A ilha só descansa depois de invadida, não só roubada, e só quando os invasores se afastam 80 metros da base. O dono não fica sabendo quando."
+		],
+		"title": "Sair no meio da briga"
+	},
+	{
+		"build": 226,
+		"items": [
+			"Minimapa no barco: mostra a direção e a distância da ilha principal, da especial e da sua. Dá para desligar nas configurações.",
+			"A lança alcança bem mais longe. A faca alcança menos e bate mais devagar.",
+			"O robô lenhador também não trava mais quando você volta de outra ilha.",
+			"Cada vez que você entra no servidor, sua ilha aparece em outro lugar livre em volta.",
+			"Janela de cima: fecha o vão em cima da meia parede. Pegue a ferramenta Janela e mire na mureta."
+		],
+		"title": "Sua ilha muda de lugar"
+	},
+	{
+		"build": 225,
+		"items": [
+			"O robô lenhador não fica mais virando de um lado para o outro na frente do posto.",
+			"O corte na árvore cresce a cada machadada, e todos em volta veem o mesmo.",
+			"Só bater na sua base não avisa mais, a não ser que um guarda veja quem foi. Se quebrar, você sempre fica sabendo.",
+			"Com dois machadinhos na mochila, só gasta e quebra o que está na mão."
+		],
+		"title": "Robô lenhador consertado"
+	},
+	{
+		"build": 224,
+		"items": [
+			"A primeira pistola agora pede nível 17 para fabricar. Antes era 19.",
+			"O Top do Servidor mostra saldo e abates na esquerda e o investido na base na direita.",
+			"Em terceira pessoa, picareta, machado e enxada batem com um movimento contínuo, sem soltar o cabo entre um golpe e outro."
+		],
+		"title": "Top do Servidor novo"
+	},
+	{
+		"build": 223,
+		"items": [
+			"Com um baú do lado do outro, abre o que está na sua mira.",
+			"Todo baú guarda o dobro de dinheiro: o pequeno $ 2.000, o pequeno II $ 5.000. Os cofres seguem sem limite.",
+			"A janela não encolhe mais ao entrar no servidor, e o jogo abre do tamanho em que você deixou.",
+			"Em combate não dá para entrar na ilha especial: espere 40 segundos."
+		],
+		"title": "Baús melhores"
+	},
+	{
+		"build": 222,
+		"items": [
+			"Quebrar porta dos outros na picareta demora: madeira 2 minutos, reforçada 4 e pedra 6. Bomba continua rápida.",
+			"Você pode tirar seu baú mesmo com cadeado ou melhorado: o cadeado e a melhoria vão junto com ele.",
+			"Na ilha especial você fica sabendo de mais coisas da sua ilha: quem chegou, o que quebraram e quanto roubaram.",
+			"O rastro do barco na água some mais rápido e não fica comprido."
+		],
+		"title": "Invadir dá trabalho"
+	},
+	{
+		"build": 221,
+		"items": [
+			"Porta, parede, portão e muro de ferro ou painel só quebram com bomba.",
+			"Madeira e pedra aguentam mais golpes, e a picareta gasta batendo na base dos outros.",
+			"O lampião de mão agora é só de quem compra: $ 50 na loja. A mesma tecla acende e apaga.",
+			"Na ilha especial só entra quem passa entre as duas boias. Encostar nelas não leva ninguém.",
+			"Perdeu o barco no mar? Você fica no mar, e não volta mais para casa sozinho.",
+			"A tela de jogar mostra seus últimos servidores e há quanto tempo cada um foi criado.",
+			"A escada cabe entre uma fundação baixa e uma alta.",
+			"A bateria dos robôs não some mais."
+		],
+		"title": "Bases mais fortes"
+	},
+	{
+		"build": 220,
+		"items": [
+			"A fundação sobe e desce conforme a mira, e dá para pôr uma baixa ao lado de uma alta.",
+			"A escada de mão encaixa do lado da fundação e vai até o chão.",
+			"Baú com cadeado: quem invade usa bomba ou tenta o desafio. Sai só 30% do dinheiro.",
+			"A tela de morte diz do que você morreu.",
+			"A mão e a picareta não somem mais depois de sair da água.",
+			"O lampião do cinto voltou a ter cor de dia.",
+			"O vendedor do cais abre sem travar, e o aviso de reinício mostra a contagem."
+		],
+		"title": "Construa na altura que quiser"
+	},
+	{
+		"build": 219,
+		"items": [
+			"Na ilha especial você recebe na hora os avisos da sua ilha: quem chegou, ataque, roubo e vigia.",
+			"Derrubou alguém? O baú com as coisas aparece na hora, aos pés do corpo.",
+			"O barco da ilha especial vem com 40 segundos sem atirar nem apanhar.",
+			"A fogueira apaga sozinha sem ninguém perto e cura devagar quem fica ao lado.",
+			"O aviso de quem roubou você aparece uma vez só.",
+			"Atualizar o jogo ficou mais rápido e não recomeça mais do zero."
+		],
+		"title": "Avisos da sua ilha em qualquer lugar"
+	},
+	{
+		"build": 218,
+		"items": [
+			"O aviso de chão fofo acabou: dá para construir em cima, e o tesouro muda de lugar.",
+			"Flecha com a corda toda: cinco no corpo ou duas na cabeça derrubam quem está sem proteção.",
+			"A faca e a faca de pedra tiram um pouco menos de vida.",
+			"A escotilha só abre quando você olha para ela. Mirou no baú, abre o baú.",
+			"O baú do acampamento diz quanto guarda e por que não melhora.",
+			"A Mesa de Comando vai em cima da fundação ou de um piso da base."
+		],
+		"title": "Construa em qualquer lugar e flecha mais forte"
+	},
+	{
+		"build": 217,
+		"items": [
+			"A fundação aguenta o dobro da parede. Portas, portões e escotilhas aguentam 25% menos.",
+			"O dano da queda conta os metros que você caiu, até onde pousou.",
+			"Os avisos da tela entram em fila e não ficam mais um em cima do outro.",
+			"O navio naufragado aparece entre a ilha principal e a especial, perto de todos."
+		],
+		"title": "Fundação mais forte e avisos em fila"
+	}
+]
