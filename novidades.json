@@ -1,5 +1,17 @@
 [
 	{
+		"build": 227,
+		"items": [
+			"Praça: o Top do Servidor do meio mostra só o saldo. O investido na base ganhou o próprio quadro, na direita.",
+			"Ferreiro na ilha especial: conserta picareta, machadinho e enxada. Metade em dinheiro da mão, metade em minério de lá.",
+			"Ilha especial: o convite só aparece quando um amigo passa entre as duas boias, e só para quem do grupo está a até 50 metros.",
+			"Quem sai do jogo em combate morre, e tudo que levava fica no chão.",
+			"Quem sai do jogo no mar, sem inimigo por perto, volta no mar com o barco, no mesmo lugar e com a mesma gasolina.",
+			"A ilha só descansa depois de invadida, não só roubada, e só quando os invasores se afastam 80 metros da base. O dono não fica sabendo quando."
+		],
+		"title": "Sair no meio da briga"
+	},
+	{
 		"build": 226,
 		"items": [
 			"Minimapa no barco: mostra a direção e a distância da ilha principal, da especial e da sua. Dá para desligar nas configurações.",
@@ -143,13 +155,5 @@
 			"O ferreiro abre desde o começo, sem precisar seguir as dicas nem liberar a mina."
 		],
 		"title": "Ferreiro aberto para todos"
-	},
-	{
-		"build": 212,
-		"items": [
-			"Entrar no servidor espera menos, e em PC fraco a ilha se monta mais depressa.",
-			"A corrida de barco saiu do jogo por enquanto."
-		],
-		"title": "Entrar no servidor mais rápido"
 	}
 ]
