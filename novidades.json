@@ -1,5 +1,18 @@
 [
 	{
+		"build": 203,
+		"items": [
+			"A construção agora tem três fases: pau a pique, ferro mais cedo e mais barato, e painel no nível 30, além de cinco enfeites. A base que você já tem continua igual.",
+			"O robô minerador vai até o nível 45, com corpo novo, e os veículos começam simples: bicicleta de tronco, trenó e carroça. Quem já tinha um segue com ele.",
+			"Dá para criar galinha, cabra e ovelha, ter um cachorro e caçar os bichos da ilha.",
+			"O mar tem mergulho, pesca com vara e arpão, e corrida de barco. As expedições ficam numa aba do vendedor do cais.",
+			"Chegaram o mercado, as profissões, o laboratório, a energia do vento e do sol, e a antena gigante para montar por partes.",
+			"Faca de pedra, estilingue e lança: armas simples para quem está começando.",
+			"As árvores de longe ficaram mais leves para o computador."
+		],
+		"title": "Três fases e muita coisa nova"
+	},
+	{
 		"build": 202,
 		"items": [
 			"O início do jogo ganhou música, e a ilha ganhou som de mar, vento, folhas, pássaros e, na mina, o da gruta. Tudo tem barra de volume em Som.",
@@ -154,15 +167,5 @@
 			"O jogo ficou menor no computador."
 		],
 		"title": "Estrada liberada"
-	},
-	{
-		"build": 188,
-		"items": [
-			"Quem está começando: liberou a mina e minerou 10 pedras, as missões já ensinam a construir a casa, da primeira árvore até o teto.",
-			"Dá para tirar a cama, a fogueira e o baú do acampamento: aperte R olhando para a peça e Q para guardar. Para pôr de volta, olhe para onde ela ficava e aperte R. O baú só sai vazio.",
-			"A árvore de linha tem cápsulas de algodão de verdade no lugar das bolinhas, também no monte da caixa e na carga do robô.",
-			"Abrir a mesa de trabalho e a bancada das minas trava bem menos, principalmente na primeira vez."
-		],
-		"title": "A sua casa primeiro"
 	}
 ]
