@@ -1,5 +1,15 @@
 [
 	{
+		"build": 216,
+		"items": [
+			"Fogueira acesa machuca quem sobe nela. Apagada, não.",
+			"A gasolina do barco dura 20% mais: um galão leva o barco de madeira por uns 1.000 metros.",
+			"O dinheiro fica alinhado embaixo da placa e não passa mais da borda.",
+			"Quem vai à ilha especial continua na contagem de jogadores do servidor."
+		],
+		"title": "Fogueira que queima e mais gasolina"
+	},
+	{
 		"build": 215,
 		"items": [
 			"Sair da janela no meio de um golpe solta o botão: a picareta não fica batendo sozinha.",
@@ -124,14 +134,5 @@
 			"No Mac, o jogo voltou a abrir: ele fechava sozinho logo no começo."
 		],
 		"title": "Música e som da ilha"
-	},
-	{
-		"build": 201,
-		"items": [
-			"O cavalo da chegada foi refeito, com corpo, pelo, crina e sela de verdade.",
-			"Na lista de servidores, a conexão em ms aparece sempre, e saíram os avisos de amigo do nome e do destaque.",
-			"Agora cabem 25 pessoas na ilha especial."
-		],
-		"title": "Cavalo novo"
 	}
 ]

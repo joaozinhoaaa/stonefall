@@ -1,0 +1,138 @@
+[
+	{
+		"build": 216,
+		"items": [
+			"Fogueira acesa machuca quem sobe nela. Apagada, não.",
+			"A gasolina do barco dura 20% mais: um galão leva o barco de madeira por uns 1.000 metros.",
+			"O dinheiro fica alinhado embaixo da placa e não passa mais da borda.",
+			"Quem vai à ilha especial continua na contagem de jogadores do servidor."
+		],
+		"title": "Fogueira que queima e mais gasolina"
+	},
+	{
+		"build": 215,
+		"items": [
+			"Sair da janela no meio de um golpe solta o botão: a picareta não fica batendo sozinha.",
+			"O boneco da mochila não pisca mais roxo ao abrir."
+		],
+		"title": "Alt+Tab e o boneco da mochila"
+	},
+	{
+		"build": 214,
+		"items": [
+			"Quando o servidor fecha, o jogo volta sozinho para a página inicial e diz o porquê.",
+			"A lista de amigos mostra quem está no menu do jogo.",
+			"A moeda e o número do dinheiro ficam no meio da plaquinha."
+		],
+		"title": "Sala fechada volta para o início"
+	},
+	{
+		"build": 213,
+		"items": [
+			"O ferreiro abre desde o começo, sem precisar seguir as dicas nem liberar a mina."
+		],
+		"title": "Ferreiro aberto para todos"
+	},
+	{
+		"build": 212,
+		"items": [
+			"Entrar no servidor espera menos, e em PC fraco a ilha se monta mais depressa.",
+			"A corrida de barco saiu do jogo por enquanto."
+		],
+		"title": "Entrar no servidor mais rápido"
+	},
+	{
+		"build": 211,
+		"items": [
+			"As madeiras da entrada da mina agora encostam no chão e na pedra.",
+			"Profissão e maestria saem do jogo por enquanto. O que você já subiu fica guardado.",
+			"A contagem do servidor que vai abrir não para mais na tela inicial."
+		],
+		"title": "Entrada da mina arrumada"
+	},
+	{
+		"build": 210,
+		"items": [
+			"Dá para escolher a resolução da tela nas Configurações.",
+			"O tutorial ficou mais curto e na ordem certa: a picareta melhora antes do primeiro robô.",
+			"Construir gasta só material, sem dinheiro. Desmontar devolve metade do material.",
+			"Teclas novas: T constrói, B abre a mochila, E ou F interage e V é a voz. F1 mostra os comandos.",
+			"Cama, fogueira e baú do acampamento agora vão para um espaço normal da barra e da mochila.",
+			"A Ilhota dos Náufragos e a Pedra do Duelo saíram do mapa."
+		],
+		"title": "Resolução, tutorial curto e construir com material"
+	},
+	{
+		"build": 209,
+		"items": [
+			"Os animais soltos das ilhas saem do jogo por enquanto e voltam numa próxima versão.",
+			"Ao pegar a picareta e o machadinho, cada um avisa uma vez só."
+		],
+		"title": "Animais em pausa"
+	},
+	{
+		"build": 208,
+		"items": [
+			"Acabaram as placas gigantes que cobriam a ilha: eram os passarinhos e os outros bichos aparecendo esticados.",
+			"A música ficou mais baixa."
+		],
+		"title": "Bichos no tamanho certo"
+	},
+	{
+		"build": 207,
+		"items": [
+			"O jogo vai direto para a versão mais nova que já está no computador, sem carregar tudo duas vezes. Vale para quem baixar o jogo de novo a partir desta versão.",
+			"A lista de servidores mostra qual é o recomendado."
+		],
+		"title": "Abre mais rápido"
+	},
+	{
+		"build": 206,
+		"items": [
+			"O som de ambiente ficou mais baixo: vento, mar e bichos agora ficam no fundo.",
+			"O nome de um servidor pode ter ponto, vírgula, interrogação e cifrão."
+		],
+		"title": "Som mais calmo"
+	},
+	{
+		"build": 205,
+		"items": [
+			"Acabou o clarão na entrada da mina: aquela bola branca que piscava vinha da madeira das escoras.",
+			"A marca do machado na árvore agora é um corte de verdade na casca, e cada golpe deixa um diferente."
+		],
+		"title": "Sem clarão na mina"
+	},
+	{
+		"build": 204,
+		"items": [
+			"A lista de servidores mostra os que estão abertos agora, e eles aparecem e somem sozinhos.",
+			"Um servidor pode ter hora marcada para abrir: o cronômetro aparece no começo do jogo e na lista, e na hora ele vira Entrar."
+		],
+		"title": "Servidores ao vivo e com hora marcada"
+	},
+	{
+		"build": 203,
+		"items": [
+			"A construção agora tem três fases: pau a pique, ferro mais cedo e mais barato, e painel no nível 30, além de cinco enfeites. A base que você já tem continua igual.",
+			"O robô minerador vai até o nível 45, com corpo novo, e os veículos começam simples: bicicleta de tronco, trenó e carroça. Quem já tinha um segue com ele.",
+			"Dá para criar galinha, cabra e ovelha, ter um cachorro e caçar os bichos da ilha.",
+			"O mar tem mergulho, pesca com vara e arpão, e corrida de barco. As expedições ficam numa aba do vendedor do cais.",
+			"Chegaram o mercado, as profissões, o laboratório, a energia do vento e do sol, e a antena gigante para montar por partes.",
+			"Faca de pedra, estilingue e lança: armas simples para quem está começando.",
+			"As árvores de longe ficaram mais leves para o computador."
+		],
+		"title": "Três fases e muita coisa nova"
+	},
+	{
+		"build": 202,
+		"items": [
+			"O início do jogo ganhou música, e a ilha ganhou som de mar, vento, folhas, pássaros e, na mina, o da gruta. Tudo tem barra de volume em Som.",
+			"Os baús, a mesa de craft, os canteiros, o poço, o depósito, as árvores de linha e o posto dos lenhadores também usam R para girar ou mover e F para tirar do chão, cada um no que pode.",
+			"Na tela de servidores, entrar, atualizar o jogo e os avisos aparecem num quadro no meio da tela, com a barra do que falta.",
+			"A enxada também gasta e quebra: conserte no ferreiro, na aba Enxada.",
+			"A árvore cai sempre para o lado oposto ao da machadada. Se ali tiver um morro ou uma pedra, ela fica apoiada em cima, sem entrar.",
+			"No Mac, o jogo voltou a abrir: ele fechava sozinho logo no começo."
+		],
+		"title": "Música e som da ilha"
+	}
+]
