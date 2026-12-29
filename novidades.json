@@ -1,5 +1,15 @@
 [
 	{
+		"build": 223,
+		"items": [
+			"Com um baú do lado do outro, abre o que está na sua mira.",
+			"Todo baú guarda o dobro de dinheiro: o pequeno $ 2.000, o pequeno II $ 5.000. Os cofres seguem sem limite.",
+			"A janela não encolhe mais ao entrar no servidor, e o jogo abre do tamanho em que você deixou.",
+			"Em combate não dá para entrar na ilha especial: espere 40 segundos."
+		],
+		"title": "Baús melhores"
+	},
+	{
 		"build": 222,
 		"items": [
 			"Quebrar porta dos outros na picareta demora: madeira 2 minutos, reforçada 4 e pedra 6. Bomba continua rápida.",
@@ -140,13 +150,5 @@
 			"Ao pegar a picareta e o machadinho, cada um avisa uma vez só."
 		],
 		"title": "Animais em pausa"
-	},
-	{
-		"build": 208,
-		"items": [
-			"Acabaram as placas gigantes que cobriam a ilha: eram os passarinhos e os outros bichos aparecendo esticados.",
-			"A música ficou mais baixa."
-		],
-		"title": "Bichos no tamanho certo"
 	}
 ]

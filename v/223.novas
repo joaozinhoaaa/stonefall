@@ -1,0 +1,154 @@
+[
+	{
+		"build": 223,
+		"items": [
+			"Com um baú do lado do outro, abre o que está na sua mira.",
+			"Todo baú guarda o dobro de dinheiro: o pequeno $ 2.000, o pequeno II $ 5.000. Os cofres seguem sem limite.",
+			"A janela não encolhe mais ao entrar no servidor, e o jogo abre do tamanho em que você deixou.",
+			"Em combate não dá para entrar na ilha especial: espere 40 segundos."
+		],
+		"title": "Baús melhores"
+	},
+	{
+		"build": 222,
+		"items": [
+			"Quebrar porta dos outros na picareta demora: madeira 2 minutos, reforçada 4 e pedra 6. Bomba continua rápida.",
+			"Você pode tirar seu baú mesmo com cadeado ou melhorado: o cadeado e a melhoria vão junto com ele.",
+			"Na ilha especial você fica sabendo de mais coisas da sua ilha: quem chegou, o que quebraram e quanto roubaram.",
+			"O rastro do barco na água some mais rápido e não fica comprido."
+		],
+		"title": "Invadir dá trabalho"
+	},
+	{
+		"build": 221,
+		"items": [
+			"Porta, parede, portão e muro de ferro ou painel só quebram com bomba.",
+			"Madeira e pedra aguentam mais golpes, e a picareta gasta batendo na base dos outros.",
+			"O lampião de mão agora é só de quem compra: $ 50 na loja. A mesma tecla acende e apaga.",
+			"Na ilha especial só entra quem passa entre as duas boias. Encostar nelas não leva ninguém.",
+			"Perdeu o barco no mar? Você fica no mar, e não volta mais para casa sozinho.",
+			"A tela de jogar mostra seus últimos servidores e há quanto tempo cada um foi criado.",
+			"A escada cabe entre uma fundação baixa e uma alta.",
+			"A bateria dos robôs não some mais."
+		],
+		"title": "Bases mais fortes"
+	},
+	{
+		"build": 220,
+		"items": [
+			"A fundação sobe e desce conforme a mira, e dá para pôr uma baixa ao lado de uma alta.",
+			"A escada de mão encaixa do lado da fundação e vai até o chão.",
+			"Baú com cadeado: quem invade usa bomba ou tenta o desafio. Sai só 30% do dinheiro.",
+			"A tela de morte diz do que você morreu.",
+			"A mão e a picareta não somem mais depois de sair da água.",
+			"O lampião do cinto voltou a ter cor de dia.",
+			"O vendedor do cais abre sem travar, e o aviso de reinício mostra a contagem."
+		],
+		"title": "Construa na altura que quiser"
+	},
+	{
+		"build": 219,
+		"items": [
+			"Na ilha especial você recebe na hora os avisos da sua ilha: quem chegou, ataque, roubo e vigia.",
+			"Derrubou alguém? O baú com as coisas aparece na hora, aos pés do corpo.",
+			"O barco da ilha especial vem com 40 segundos sem atirar nem apanhar.",
+			"A fogueira apaga sozinha sem ninguém perto e cura devagar quem fica ao lado.",
+			"O aviso de quem roubou você aparece uma vez só.",
+			"Atualizar o jogo ficou mais rápido e não recomeça mais do zero."
+		],
+		"title": "Avisos da sua ilha em qualquer lugar"
+	},
+	{
+		"build": 218,
+		"items": [
+			"O aviso de chão fofo acabou: dá para construir em cima, e o tesouro muda de lugar.",
+			"Flecha com a corda toda: cinco no corpo ou duas na cabeça derrubam quem está sem proteção.",
+			"A faca e a faca de pedra tiram um pouco menos de vida.",
+			"A escotilha só abre quando você olha para ela. Mirou no baú, abre o baú.",
+			"O baú do acampamento diz quanto guarda e por que não melhora.",
+			"A Mesa de Comando vai em cima da fundação ou de um piso da base."
+		],
+		"title": "Construa em qualquer lugar e flecha mais forte"
+	},
+	{
+		"build": 217,
+		"items": [
+			"A fundação aguenta o dobro da parede. Portas, portões e escotilhas aguentam 25% menos.",
+			"O dano da queda conta os metros que você caiu, até onde pousou.",
+			"Os avisos da tela entram em fila e não ficam mais um em cima do outro.",
+			"O navio naufragado aparece entre a ilha principal e a especial, perto de todos."
+		],
+		"title": "Fundação mais forte e avisos em fila"
+	},
+	{
+		"build": 216,
+		"items": [
+			"Fogueira acesa machuca quem sobe nela. Apagada, não.",
+			"A gasolina do barco dura 20% mais: um galão leva o barco de madeira por uns 1.000 metros.",
+			"O dinheiro fica alinhado embaixo da placa e não passa mais da borda.",
+			"Quem vai à ilha especial continua na contagem de jogadores do servidor."
+		],
+		"title": "Fogueira que queima e mais gasolina"
+	},
+	{
+		"build": 215,
+		"items": [
+			"Sair da janela no meio de um golpe solta o botão: a picareta não fica batendo sozinha.",
+			"O boneco da mochila não pisca mais roxo ao abrir."
+		],
+		"title": "Alt+Tab e o boneco da mochila"
+	},
+	{
+		"build": 214,
+		"items": [
+			"Quando o servidor fecha, o jogo volta sozinho para a página inicial e diz o porquê.",
+			"A lista de amigos mostra quem está no menu do jogo.",
+			"A moeda e o número do dinheiro ficam no meio da plaquinha."
+		],
+		"title": "Sala fechada volta para o início"
+	},
+	{
+		"build": 213,
+		"items": [
+			"O ferreiro abre desde o começo, sem precisar seguir as dicas nem liberar a mina."
+		],
+		"title": "Ferreiro aberto para todos"
+	},
+	{
+		"build": 212,
+		"items": [
+			"Entrar no servidor espera menos, e em PC fraco a ilha se monta mais depressa.",
+			"A corrida de barco saiu do jogo por enquanto."
+		],
+		"title": "Entrar no servidor mais rápido"
+	},
+	{
+		"build": 211,
+		"items": [
+			"As madeiras da entrada da mina agora encostam no chão e na pedra.",
+			"Profissão e maestria saem do jogo por enquanto. O que você já subiu fica guardado.",
+			"A contagem do servidor que vai abrir não para mais na tela inicial."
+		],
+		"title": "Entrada da mina arrumada"
+	},
+	{
+		"build": 210,
+		"items": [
+			"Dá para escolher a resolução da tela nas Configurações.",
+			"O tutorial ficou mais curto e na ordem certa: a picareta melhora antes do primeiro robô.",
+			"Construir gasta só material, sem dinheiro. Desmontar devolve metade do material.",
+			"Teclas novas: T constrói, B abre a mochila, E ou F interage e V é a voz. F1 mostra os comandos.",
+			"Cama, fogueira e baú do acampamento agora vão para um espaço normal da barra e da mochila.",
+			"A Ilhota dos Náufragos e a Pedra do Duelo saíram do mapa."
+		],
+		"title": "Resolução, tutorial curto e construir com material"
+	},
+	{
+		"build": 209,
+		"items": [
+			"Os animais soltos das ilhas saem do jogo por enquanto e voltam numa próxima versão.",
+			"Ao pegar a picareta e o machadinho, cada um avisa uma vez só."
+		],
+		"title": "Animais em pausa"
+	}
+]
