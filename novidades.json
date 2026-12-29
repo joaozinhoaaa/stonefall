@@ -1,5 +1,14 @@
 [
 	{
+		"build": 233,
+		"items": [
+			"Passar de barco perto da ilha dos outros não enche mais a tela de avisos. O nome da ilha só aparece quando você chega nela.",
+			"Os nomes das ilhas no horizonte não ficam mais um em cima do outro.",
+			"Chegar numa ilha cheia ficou mais leve."
+		],
+		"title": "Mar tranquilo"
+	},
+	{
 		"build": 232,
 		"items": [
 			"Mais proteção para a economia do servidor. Para quem joga normal, nada muda."
@@ -150,17 +159,5 @@
 			"Atualizar o jogo ficou mais rápido e não recomeça mais do zero."
 		],
 		"title": "Avisos da sua ilha em qualquer lugar"
-	},
-	{
-		"build": 218,
-		"items": [
-			"O aviso de chão fofo acabou: dá para construir em cima, e o tesouro muda de lugar.",
-			"Flecha com a corda toda: cinco no corpo ou duas na cabeça derrubam quem está sem proteção.",
-			"A faca e a faca de pedra tiram um pouco menos de vida.",
-			"A escotilha só abre quando você olha para ela. Mirou no baú, abre o baú.",
-			"O baú do acampamento diz quanto guarda e por que não melhora.",
-			"A Mesa de Comando vai em cima da fundação ou de um piso da base."
-		],
-		"title": "Construa em qualquer lugar e flecha mais forte"
 	}
 ]
