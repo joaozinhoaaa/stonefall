@@ -1,5 +1,17 @@
 [
 	{
+		"build": 218,
+		"items": [
+			"O aviso de chão fofo acabou: dá para construir em cima, e o tesouro muda de lugar.",
+			"Flecha com a corda toda: cinco no corpo ou duas na cabeça derrubam quem está sem proteção.",
+			"A faca e a faca de pedra tiram um pouco menos de vida.",
+			"A escotilha só abre quando você olha para ela. Mirou no baú, abre o baú.",
+			"O baú do acampamento diz quanto guarda e por que não melhora.",
+			"A Mesa de Comando vai em cima da fundação ou de um piso da base."
+		],
+		"title": "Construa em qualquer lugar e flecha mais forte"
+	},
+	{
 		"build": 217,
 		"items": [
 			"A fundação aguenta o dobro da parede. Portas, portões e escotilhas aguentam 25% menos.",
@@ -119,18 +131,5 @@
 			"Um servidor pode ter hora marcada para abrir: o cronômetro aparece no começo do jogo e na lista, e na hora ele vira Entrar."
 		],
 		"title": "Servidores ao vivo e com hora marcada"
-	},
-	{
-		"build": 203,
-		"items": [
-			"A construção agora tem três fases: pau a pique, ferro mais cedo e mais barato, e painel no nível 30, além de cinco enfeites. A base que você já tem continua igual.",
-			"O robô minerador vai até o nível 45, com corpo novo, e os veículos começam simples: bicicleta de tronco, trenó e carroça. Quem já tinha um segue com ele.",
-			"Dá para criar galinha, cabra e ovelha, ter um cachorro e caçar os bichos da ilha.",
-			"O mar tem mergulho, pesca com vara e arpão, e corrida de barco. As expedições ficam numa aba do vendedor do cais.",
-			"Chegaram o mercado, as profissões, o laboratório, a energia do vento e do sol, e a antena gigante para montar por partes.",
-			"Faca de pedra, estilingue e lança: armas simples para quem está começando.",
-			"As árvores de longe ficaram mais leves para o computador."
-		],
-		"title": "Três fases e muita coisa nova"
 	}
 ]
