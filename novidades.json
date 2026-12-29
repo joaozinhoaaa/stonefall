@@ -1,5 +1,14 @@
 [
 	{
+		"build": 211,
+		"items": [
+			"As madeiras da entrada da mina agora encostam no chão e na pedra.",
+			"Profissão e maestria saem do jogo por enquanto. O que você já subiu fica guardado.",
+			"A contagem do servidor que vai abrir não para mais na tela inicial."
+		],
+		"title": "Entrada da mina arrumada"
+	},
+	{
 		"build": 210,
 		"items": [
 			"Dá para escolher a resolução da tela nas Configurações.",
@@ -128,16 +137,5 @@
 			"Três falhas raras que podiam fechar o jogo foram consertadas."
 		],
 		"title": "Tela de servidores e mochila nova"
-	},
-	{
-		"build": 196,
-		"items": [
-			"Quem começa acha a picareta e o machado cruzados no chão: pegar um leva os dois.",
-			"Os avisos de teclas em cima da barra agora vêm numa madeirinha.",
-			"O pano da cama do acampamento perdeu as listras serrilhadas.",
-			"A loja não abre mais por cima da tela de mudas, do ferreiro ou do vendedor do cais.",
-			"Menos clarões brancos do nada: o brilho não passa mais da conta no mar, no metal e nas roupas."
-		],
-		"title": "Picareta e machado juntos"
 	}
 ]
