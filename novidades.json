@@ -1,5 +1,18 @@
 [
 	{
+		"build": 220,
+		"items": [
+			"A fundação sobe e desce conforme a mira, e dá para pôr uma baixa ao lado de uma alta.",
+			"A escada de mão encaixa do lado da fundação e vai até o chão.",
+			"Baú com cadeado: quem invade usa bomba ou tenta o desafio. Sai só 30% do dinheiro.",
+			"A tela de morte diz do que você morreu.",
+			"A mão e a picareta não somem mais depois de sair da água.",
+			"O lampião do cinto voltou a ter cor de dia.",
+			"O vendedor do cais abre sem travar, e o aviso de reinício mostra a contagem."
+		],
+		"title": "Construa na altura que quiser"
+	},
+	{
 		"build": 219,
 		"items": [
 			"Na ilha especial você recebe na hora os avisos da sua ilha: quem chegou, ataque, roubo e vigia.",
@@ -127,13 +140,5 @@
 			"O nome de um servidor pode ter ponto, vírgula, interrogação e cifrão."
 		],
 		"title": "Som mais calmo"
-	},
-	{
-		"build": 205,
-		"items": [
-			"Acabou o clarão na entrada da mina: aquela bola branca que piscava vinha da madeira das escoras.",
-			"A marca do machado na árvore agora é um corte de verdade na casca, e cada golpe deixa um diferente."
-		],
-		"title": "Sem clarão na mina"
 	}
 ]
