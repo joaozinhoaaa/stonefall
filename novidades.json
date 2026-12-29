@@ -1,5 +1,13 @@
 [
 	{
+		"build": 205,
+		"items": [
+			"Acabou o clarão na entrada da mina: aquela bola branca que piscava vinha da madeira das escoras.",
+			"A marca do machado na árvore agora é um corte de verdade na casca, e cada golpe deixa um diferente."
+		],
+		"title": "Sem clarão na mina"
+	},
+	{
 		"build": 204,
 		"items": [
 			"A lista de servidores mostra os que estão abertos agora, e eles aparecem e somem sozinhos.",
@@ -148,14 +156,5 @@
 			"Corrigida a pedra das grutas, que perdia a textura de longe."
 		],
 		"title": "Ferreiro novo"
-	},
-	{
-		"build": 190,
-		"items": [
-			"A árvore cortada mostra madeira de verdade por dentro: anéis finos, casca, rachaduras e a fibra arrancada onde ela quebrou.",
-			"O machado abre um corte fino onde você mira, e os golpes seguintes viram uma cunha funda até a árvore cair.",
-			"A paliçada e a fábrica vistas de longe pesam menos, e as travessas da paliçada não somem mais."
-		],
-		"title": "Machado de verdade"
 	}
 ]
