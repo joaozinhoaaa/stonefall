@@ -1,5 +1,17 @@
 [
 	{
+		"build": 228,
+		"items": [
+			"Novo item: Alerta. Faça na mesa de craft, a partir do nível 10, com 10 madeiras, 2 barras de bronze e 3 esmeraldas, e ponha na Mesa de Comando.",
+			"Com o Alerta na mesa, você fica sabendo na hora se baterem ou quebrarem algo da sua ilha. Sem ele, não chega aviso.",
+			"Bater e quebrar faz barulho: o vigia que ouvir vai até lá e avisa você se vir a pessoa.",
+			"Vigia, guarda e robô quebrado aparecem com nome no mapa. O vigia quebrado espera o conserto ao lado da casa.",
+			"Voltar para o servidor ficou mais rápido: a tela não fica mais parada esperando à toa.",
+			"Ao acordar ou chegar em outra ilha, o boneco já aparece em pé, sem sobra da pose de nado."
+		],
+		"title": "Alerta na Mesa de Comando"
+	},
+	{
 		"build": 227,
 		"items": [
 			"Praça: o Top do Servidor do meio mostra só o saldo. O investido na base ganhou o próprio quadro, na direita.",
@@ -148,12 +160,5 @@
 			"A moeda e o número do dinheiro ficam no meio da plaquinha."
 		],
 		"title": "Sala fechada volta para o início"
-	},
-	{
-		"build": 213,
-		"items": [
-			"O ferreiro abre desde o começo, sem precisar seguir as dicas nem liberar a mina."
-		],
-		"title": "Ferreiro aberto para todos"
 	}
 ]
