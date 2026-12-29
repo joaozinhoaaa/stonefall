@@ -1,5 +1,16 @@
 [
 	{
+		"build": 226,
+		"items": [
+			"Minimapa no barco: mostra a direção e a distância da ilha principal, da especial e da sua. Dá para desligar nas configurações.",
+			"A lança alcança bem mais longe. A faca alcança menos e bate mais devagar.",
+			"O robô lenhador também não trava mais quando você volta de outra ilha.",
+			"Cada vez que você entra no servidor, sua ilha aparece em outro lugar livre em volta.",
+			"Janela de cima: fecha o vão em cima da meia parede. Pegue a ferramenta Janela e mire na mureta."
+		],
+		"title": "Sua ilha muda de lugar"
+	},
+	{
 		"build": 225,
 		"items": [
 			"O robô lenhador não fica mais virando de um lado para o outro na frente do posto.",
@@ -140,14 +151,5 @@
 			"A corrida de barco saiu do jogo por enquanto."
 		],
 		"title": "Entrar no servidor mais rápido"
-	},
-	{
-		"build": 211,
-		"items": [
-			"As madeiras da entrada da mina agora encostam no chão e na pedra.",
-			"Profissão e maestria saem do jogo por enquanto. O que você já subiu fica guardado.",
-			"A contagem do servidor que vai abrir não para mais na tela inicial."
-		],
-		"title": "Entrada da mina arrumada"
 	}
 ]
