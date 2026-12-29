@@ -1,9 +1,18 @@
 [
 	{
+		"build": 212,
+		"items": [
+			"Entrar no servidor espera menos, e em PC fraco a ilha se monta mais depressa.",
+			"A corrida de barco saiu do jogo por enquanto."
+		],
+		"title": "Entrar no servidor mais rápido"
+	},
+	{
 		"build": 211,
 		"items": [
 			"As madeiras da entrada da mina agora encostam no chão e na pedra.",
 			"Profissão e maestria saem do jogo por enquanto. O que você já subiu fica guardado.",
+			"A corrida de barco sai do jogo por enquanto. Os seus tempos ficam guardados.",
 			"A contagem do servidor que vai abrir não para mais na tela inicial."
 		],
 		"title": "Entrada da mina arrumada"
@@ -127,15 +136,5 @@
 			"Bater na terra faz som de terra, e o machado na madeira faz som de madeira: nada de aço e faísca."
 		],
 		"title": "A mira é só sua"
-	},
-	{
-		"build": 197,
-		"items": [
-			"Jogar agora abre a lista de servidores: pesquisa, favoritos, recentes, país, quantos estão jogando e a conexão.",
-			"A mochila e o cadeado ganharam o mesmo visual do baú: madeira, cantoneiras e a cor de cada item.",
-			"O mar ficou mais leve: só entram na conta os barcos que estão na tela.",
-			"Três falhas raras que podiam fechar o jogo foram consertadas."
-		],
-		"title": "Tela de servidores e mochila nova"
 	}
 ]
